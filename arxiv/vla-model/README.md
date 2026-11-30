@@ -1,9 +1,30 @@
 ## Vision Language Action Model
 
-### Updated on 2026.11.29
+### Updated on 2026.11.30
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-11-27**|**CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation**|Yaobo Liang et.al.|[2611.37948v1](http://arxiv.org/abs/2611.37948v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37948)|
+|**2026-11-27**|**Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving**|Daniel Dauner et.al.|[2611.37909v1](http://arxiv.org/abs/2611.37909v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37909)|
+|**2026-11-27**|**Reinforcement Learning for VLAs Requires Updating Only a Single Layer**|Yueru Jia et.al.|[2611.37735v1](http://arxiv.org/abs/2611.37735v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37735)|
+|**2026-11-27**|**How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents**|Gang Yang et.al.|[2611.37509v1](http://arxiv.org/abs/2611.37509v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37509)|
+|**2026-11-27**|**Predicting Body-Part Engagement for Humanoid Loco-Manipulation**|Xinzhe Chen et.al.|[2611.37025v1](http://arxiv.org/abs/2611.37025v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37025)|
+|**2026-11-27**|**Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation**|Jingwei Zhang et.al.|[2611.37013v1](http://arxiv.org/abs/2611.37013v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37013)|
+|**2026-11-27**|**GroundedDream: Aligning Physical Dynamics in World Models for Policy Optimization**|Hui Liu et.al.|[2611.36926v1](http://arxiv.org/abs/2611.36926v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.36926)|
+|**2026-11-27**|**SAGE-3D: Semantic-Aware 3D Representations for Generalizable Vision-Language-Action Models**|Pengxiang Ding et.al.|[2611.36815v1](http://arxiv.org/abs/2611.36815v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.36815)|
+|**2026-11-26**|**How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models**|Pedro Moreira et.al.|[2611.36676v1](http://arxiv.org/abs/2611.36676v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.36676)|
+|**2026-11-26**|**LEAP: Lean as Policy for Verifiable Robot Control**|Weichen Fan et.al.|[2611.36564v1](http://arxiv.org/abs/2611.36564v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.36564)|
+|**2026-11-26**|**Do Navigation VLA Models Ground What They Are Told? An Empirical Audit of Landmark-Vision Alignment in VLN**|Josh Qixuan Sun et.al.|[2611.36423v1](http://arxiv.org/abs/2611.36423v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.36423)|
+|**2026-11-26**|**Grasping in the Dark with In-Hand Proximity: Integrating and Verifying a New Modality in VLAs**|Simon Won-Jin Kim et.al.|[2611.36143v1](http://arxiv.org/abs/2611.36143v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.36143)|
+|**2026-11-26**|**TrailBlazer-R: Speculative Decoding for Autoregressive Vision-Language-Action Models in Robotics**|Haibo Hu et.al.|[2611.36064v1](http://arxiv.org/abs/2611.36064v1)|[link](https://github.com/DanileHaibo/Trailblazer-R)|[αX↑0](https://alphaxiv.org/abs/2611.36064)|
+|**2026-11-26**|**Speculative Action Generation for World Action Models**|Lingkun Xiu et.al.|[2611.36009v1](http://arxiv.org/abs/2611.36009v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.36009)|
+|**2026-11-26**|**AngularFM: Flow Matching on Joint Circles for Robot Manipulation**|Jiahang Tu et.al.|[2611.35721v1](http://arxiv.org/abs/2611.35721v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35721)|
+|**2026-11-26**|**Focus and Follow: Action-Guided Patch Allocation with Temporal Priors for Vision-Language-Action Models**|Yunkai Guo et.al.|[2611.35694v1](http://arxiv.org/abs/2611.35694v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35694)|
+|**2026-11-26**|**What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models**|Yuanzhi He et.al.|[2611.35605v1](http://arxiv.org/abs/2611.35605v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35605)|
+|**2026-11-26**|**SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation**|Hu Fu et.al.|[2611.35591v1](http://arxiv.org/abs/2611.35591v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35591)|
+|**2026-11-26**|**SteerUMI: Robot-Free Human-in-the-Loop Post-Training on Distributed UMI Devices**|Jiafeng Xu et.al.|[2611.35507v1](http://arxiv.org/abs/2611.35507v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35507)|
+|**2026-11-26**|**Benchmarking Without Teaching: Unlearnable Robotic Demonstrations for Vision-Language-Action Models**|Jiaming He et.al.|[2611.35392v1](http://arxiv.org/abs/2611.35392v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35392)|
+|**2026-11-25**|**What Transfers from Judging Grasps? Graded Action Assessment as Pre-Training for Vision-Language-Action Models**|Jayaraman J. Thiagarajan et.al.|[2611.35161v1](http://arxiv.org/abs/2611.35161v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35161)|
 |**2026-11-25**|**Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs**|Agelos Kratimenos et.al.|[2611.34914v1](http://arxiv.org/abs/2611.34914v1)|null|[αX↑3](https://alphaxiv.org/abs/2611.34914)|
 |**2026-11-25**|**A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models**|Yuhao Luo et.al.|[2611.34698v1](http://arxiv.org/abs/2611.34698v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.34698)|
 |**2026-11-25**|**Commit2Drive: Perception-Grounded Language Decisions as Commitments for Trajectory Planning in Vision-Language-Action Driving Models**|Zikai Zhang et.al.|[2611.34614v1](http://arxiv.org/abs/2611.34614v1)|null|[αX↑2](https://alphaxiv.org/abs/2611.34614)|

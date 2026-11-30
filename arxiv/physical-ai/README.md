@@ -1,9 +1,22 @@
 ## Physical AI
 
-### Updated on 2026.11.29
+### Updated on 2026.11.30
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-11-27**|**CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation**|Yaobo Liang et.al.|[2611.37948v1](http://arxiv.org/abs/2611.37948v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37948)|
+|**2026-11-27**|**Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots**|Haihong Hao et.al.|[2611.37799v1](http://arxiv.org/abs/2611.37799v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37799)|
+|**2026-11-27**|**RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation**|Haifeng Zhang et.al.|[2611.37700v1](http://arxiv.org/abs/2611.37700v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37700)|
+|**2026-11-27**|**How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents**|Gang Yang et.al.|[2611.37509v1](http://arxiv.org/abs/2611.37509v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37509)|
+|**2026-11-27**|**ZEGO: Large-Scale Egocentric Human Manipulation Video Curation from Unconstrained Web Videos**|Qiushen Pan et.al.|[2611.37282v1](http://arxiv.org/abs/2611.37282v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37282)|
+|**2026-11-27**|**SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence**|Rui Li et.al.|[2611.36784v1](http://arxiv.org/abs/2611.36784v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.36784)|
+|**2026-11-26**|**Information Value-Based Communications for Remote Inference over Wireless Networks**|Nitisha Singh et.al.|[2611.36456v1](http://arxiv.org/abs/2611.36456v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.36456)|
+|**2026-11-26**|**Ternary Vision Encoders Without the Straight-Through Estimator: Toward Onboard Robot Perception**|Akshat Bhalani et.al.|[2611.36328v1](http://arxiv.org/abs/2611.36328v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.36328)|
+|**2026-11-26**|**EnRealWorld: 4D World Creation as Agentic Engineering**|Zihan Guo et.al.|[2611.36327v1](http://arxiv.org/abs/2611.36327v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.36327)|
+|**2026-11-26**|**Origami as a Real-Image Benchmark for Procedural State-Transition Reasoning**|Ikumi Numaya et.al.|[2611.36124v1](http://arxiv.org/abs/2611.36124v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.36124)|
+|**2026-11-26**|**DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction**|Zhenyu Wei et.al.|[2611.35954v1](http://arxiv.org/abs/2611.35954v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35954)|
+|**2026-11-26**|**Models Matter: Physical Interaction Effects Reveal the Necessary Model Structure for Reliable Contact-Rich Manipulation Learning**|Flroian Voigt et.al.|[2611.35929v1](http://arxiv.org/abs/2611.35929v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35929)|
+|**2026-11-26**|**Information Value-Driven Neurosymbolic Scheduling for Wireless Physical AI Inference**|Nitisha Singh et.al.|[2611.35533v1](http://arxiv.org/abs/2611.35533v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35533)|
 |**2026-11-25**|**AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos**|Yuchen Zhou et.al.|[2611.34347v1](http://arxiv.org/abs/2611.34347v1)|[link](https://github.com/AIRIS-bench/AIRIS)|[🤗👍17](https://huggingface.co/papers/2611.34347) [αX↑1](https://alphaxiv.org/abs/2611.34347)|
 |**2026-11-25**|**DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training**|Sergei Kurchev et.al.|[2611.34287v1](http://arxiv.org/abs/2611.34287v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.34287)|
 |**2026-11-25**|**Triage Before Fine-Tuning: Feasibility-Gated Selection and Monitored Adaptation of Embodied Foundation Models for a Fixed Physical Platform**|Zilin Huang et.al.|[2611.33772v1](http://arxiv.org/abs/2611.33772v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.33772)|
@@ -15,10 +28,10 @@
 |**2026-11-24**|**Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies**|Xuanchen Liu et.al.|[2611.33010v1](http://arxiv.org/abs/2611.33010v1)|[link](https://github.com/iPPLab/robodojo-mirror)|[🤗👍33](https://huggingface.co/papers/2611.33010) [αX↑5](https://alphaxiv.org/abs/2611.33010)|
 |**2026-11-24**|**Embodied Intelligence for Spectrum Map Construction in Low-Altitude Wireless Networks**|Hongtao Liang et.al.|[2611.32799v1](http://arxiv.org/abs/2611.32799v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.32799)|
 |**2026-11-24**|**DiffAnchor: Anchor-Space Diffusion for Monocular 3D Hand Pose Estimation**|Changlong Jiang et.al.|[2611.32513v1](http://arxiv.org/abs/2611.32513v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.32513)|
-|**2026-11-24**|**ActiveBridge: Scaling Active Prior for Robots through Egocentric Perception-Interaction Modeling**|Zixiao Gu et.al.|[2611.32098v1](http://arxiv.org/abs/2611.32098v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.32098)|
+|**2026-11-27**|**ActiveBridge: Scaling Active Prior for Robots through Egocentric Perception-Interaction Modeling**|Zixiao Gu et.al.|[2611.32098v2](http://arxiv.org/abs/2611.32098v2)|null|[αX↑1](https://alphaxiv.org/abs/2611.32098)|
 |**2026-11-24**|**Instant LiDAR: Feed-Forward Gaussian Reconstruction for LiDAR Simulation**|Xin Kang et.al.|[2611.32042v1](http://arxiv.org/abs/2611.32042v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.32042)|
 |**2026-11-24**|**Two-Stage Post-Training for Flow-Based Embodied Foundation Models**|Jiaming Zhang et.al.|[2611.31850v1](http://arxiv.org/abs/2611.31850v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.31850)|
-|**2026-11-24**|**Sparks of Weight-Space Programming for Robot Foundation Models**|Kyle Coelho et.al.|[2611.31715v1](http://arxiv.org/abs/2611.31715v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.31715)|
+|**2026-11-25**|**Weight-Space Programming for Targeted Repair of Robot Foundation Models**|Kyle Coelho et.al.|[2611.31715v2](http://arxiv.org/abs/2611.31715v2)|null|[αX↑0](https://alphaxiv.org/abs/2611.31715)|
 |**2026-11-23**|**OmniV-Bench: Can MLLMs Comprehend Immersive Spatio-temporal Scenes?**|Liu Yang et.al.|[2611.31022v1](http://arxiv.org/abs/2611.31022v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.31022)|
 |**2026-11-23**|**RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments**|Jinkun Liu et.al.|[2611.31002v1](http://arxiv.org/abs/2611.31002v1)|null|[αX↑59](https://alphaxiv.org/abs/2611.31002)|
 |**2026-11-23**|**WorldLeague: Benchmarking Physical Agency**|Xinyang Zhou et.al.|[2611.30989v1](http://arxiv.org/abs/2611.30989v1)|[link](https://github.com/xyangzhou/WorldLeague)|[🤗👍86](https://huggingface.co/papers/2611.30989) [αX↑3](https://alphaxiv.org/abs/2611.30989)|

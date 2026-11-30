@@ -1,9 +1,16 @@
 ## Sim-to-Real
 
-### Updated on 2026.11.29
+### Updated on 2026.11.30
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-11-26**|**LunarGloc: Direct Lunar Global Localization with Renderer in the Loop**|Chee-Kheng Chng et.al.|[2611.36614v1](http://arxiv.org/abs/2611.36614v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.36614)|
+|**2026-11-26**|**Peeled Depth as a Unified Action Interface for Dexterous World Models**|Alara Dirik et.al.|[2611.36535v1](http://arxiv.org/abs/2611.36535v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.36535)|
+|**2026-11-26**|**RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation**|Yifan Luo et.al.|[2611.36418v1](http://arxiv.org/abs/2611.36418v1)|[link](https://github.com/RoboExpand/RoboExpand)|[αX↑0](https://alphaxiv.org/abs/2611.36418)|
+|**2026-11-26**|**ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure**|Jim Yun-Jin Li et.al.|[2611.36394v1](http://arxiv.org/abs/2611.36394v1)|[link](https://github.com/learnsyslab/artreveal)|[αX↑0](https://alphaxiv.org/abs/2611.36394)|
+|**2026-11-26**|**GeArt: Global Explanation-Based Articulated Object Reconstruction**|Haiyan Sun et.al.|[2611.35352v1](http://arxiv.org/abs/2611.35352v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35352)|
+|**2026-11-25**|**VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction**|Jinxian Zhou et.al.|[2611.35328v1](http://arxiv.org/abs/2611.35328v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35328)|
+|**2026-11-25**|**GSETS: Gaussian Smoothed Efficient Transition Sampling for Data-Driven Digital Twin Models**|Ahmad Al-Khateeb et.al.|[2611.35186v1](http://arxiv.org/abs/2611.35186v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35186)|
 |**2026-11-25**|**What a Drop Reveals: Sim-to-Real Material Estimation for Deformable Objects from Video**|Ziyue Peng et.al.|[2611.34894v1](http://arxiv.org/abs/2611.34894v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.34894)|
 |**2026-11-25**|**FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation**|Yujia Zeng et.al.|[2611.34884v1](http://arxiv.org/abs/2611.34884v1)|null|[αX↑4](https://alphaxiv.org/abs/2611.34884)|
 |**2026-11-25**|**Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain**|Yinglei Zhu et.al.|[2611.34569v1](http://arxiv.org/abs/2611.34569v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.34569)|
@@ -12,7 +19,7 @@
 |**2026-11-24**|**At the Limit: Autonomous Vehicle Drifting under Generative Policies**|Jie He et.al.|[2611.33040v1](http://arxiv.org/abs/2611.33040v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.33040)|
 |**2026-11-24**|**AirLeg: A Robust and Accurate Self-Supervised Visual-Inertial-Leg SLAM System**|Kuan Xu et.al.|[2611.32523v1](http://arxiv.org/abs/2611.32523v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.32523)|
 |**2026-11-23**|**One Phase Is Enough: Sim-to-Real Transfer with Direct Visual Reinforcement Learning**|John Marangola et.al.|[2611.31588v1](http://arxiv.org/abs/2611.31588v1)|null|[αX↑2](https://alphaxiv.org/abs/2611.31588)|
-|**2026-11-23**|**Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation**|Jinzhong Gu et.al.|[2611.31098v1](http://arxiv.org/abs/2611.31098v1)|null|[αX↑23](https://alphaxiv.org/abs/2611.31098)|
+|**2026-11-26**|**Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation**|Jinzhong Gu et.al.|[2611.31098v2](http://arxiv.org/abs/2611.31098v2)|null|[αX↑23](https://alphaxiv.org/abs/2611.31098)|
 |**2026-11-23**|**RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments**|Jinkun Liu et.al.|[2611.31002v1](http://arxiv.org/abs/2611.31002v1)|null|[αX↑59](https://alphaxiv.org/abs/2611.31002)|
 |**2026-11-23**|**Bridging Continuous-Time MAPF and Industrial AGV Fleet Coordination with Lazy Priority-Based Search**|Federico Signorile et.al.|[2611.30874v1](http://arxiv.org/abs/2611.30874v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.30874)|
 |**2026-11-23**|**Part-wise Certified State Estimation of Articulated Objects from Passive Stereo**|Orion Desbonnet et.al.|[2611.30646v1](http://arxiv.org/abs/2611.30646v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.30646)|
