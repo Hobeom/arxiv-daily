@@ -1,9 +1,16 @@
 ## Embodied Navigation & Driving
 
-### Updated on 2026.11.30
+### Updated on 2026.12.01
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-11-29**|**RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory**|Zhikai Wang et.al.|[2611.39306v1](http://arxiv.org/abs/2611.39306v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.39306)|
+|**2026-11-28**|**GenLPO: Generation-Informed Local Preference Optimization for Driving World Models**|Xunheng Kuang et.al.|[2611.38965v1](http://arxiv.org/abs/2611.38965v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38965)|
+|**2026-11-28**|**LandV: Multimodal World Modeling for Autonomous Driving via Modality-Aligned Asymmetric Dual-Stream Architecture**|Jiasong Feng et.al.|[2611.38945v1](http://arxiv.org/abs/2611.38945v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38945)|
+|**2026-11-28**|**Bench2Drive-Plan: Bridging Privileged Planner and End-to-End Autonomous Driving under Shared Protocols**|Haoran Liu et.al.|[2611.38920v1](http://arxiv.org/abs/2611.38920v1)|[link](https://github.com/chtholly3/Bench2Drive-Plan)|[αX↑0](https://alphaxiv.org/abs/2611.38920)|
+|**2026-11-28**|**Zero-shot Instance-decomposed 3D Gaussian Splatting using a Parametric Body Model for Pedestrians**|Mahan Rafidashti et.al.|[2611.38675v1](http://arxiv.org/abs/2611.38675v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38675)|
+|**2026-11-27**|**Perception Modules Meet End-to-End Driving**|Fuyang Zhang et.al.|[2611.38219v1](http://arxiv.org/abs/2611.38219v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38219)|
+|**2026-11-26**|**CoHiD: Confidence-Aware Hyperbolic Image-to-LiDAR Distillation for LiDAR Representation Learning**|Kaushik Roy et.al.|[2611.38061v1](http://arxiv.org/abs/2611.38061v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38061)|
 |**2026-11-27**|**Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots**|Haihong Hao et.al.|[2611.37799v1](http://arxiv.org/abs/2611.37799v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37799)|
 |**2026-11-27**|**GLANCE-LT: Human Planning-Aware Modelling for Long-Term Pedestrian Crossing Prediction**|Leonardo Vinkestijn et.al.|[2611.37512v1](http://arxiv.org/abs/2611.37512v1)|[link](https://github.com/Leonardovink/GLANCE-LT-Human-Planning-Aware-Modelling-for-Long-Term-Pedestrian-Crossing-Prediction)|[αX↑0](https://alphaxiv.org/abs/2611.37512)|
 |**2026-11-27**|**What to Reinforce: Long-Horizon Value-Guided Preference Optimization for Test-Time Adaptation in Vision-Language Navigation**|Zihao Zhang et.al.|[2611.37434v1](http://arxiv.org/abs/2611.37434v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37434)|
@@ -21,10 +28,10 @@
 |**2026-11-25**|**DhakaSense: A Multimodal Driving Dataset and Benchmark for Dense, Heterogeneous Traffic in Dhaka**|Mollah Md Saif et.al.|[2611.35184v1](http://arxiv.org/abs/2611.35184v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35184)|
 |**2026-11-25**|**J3PA: A Predictive Approach to Self-Supervised 3D Representation Learning on Point Clouds**|Pauline Nässlander et.al.|[2611.35165v1](http://arxiv.org/abs/2611.35165v1)|[link](https://github.com/PaulineNasslander/J3PA)|[αX↑1](https://alphaxiv.org/abs/2611.35165)|
 |**2026-11-25**|**EmbedAnythingAV: Towards Omnimodal Embeddings for Autonomous Driving**|Philip Jacobson et.al.|[2611.35159v1](http://arxiv.org/abs/2611.35159v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.35159)|
-|**2026-11-27**|**Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution**|Yusen Feng et.al.|[2611.34655v2](http://arxiv.org/abs/2611.34655v2)|null|[αX↑2](https://alphaxiv.org/abs/2611.34655)|
+|**2026-11-27**|**Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution**|Yusen Feng et.al.|[2611.34655v2](http://arxiv.org/abs/2611.34655v2)|null|[αX↑3](https://alphaxiv.org/abs/2611.34655)|
 |**2026-11-25**|**Commit2Drive: Perception-Grounded Language Decisions as Commitments for Trajectory Planning in Vision-Language-Action Driving Models**|Zikai Zhang et.al.|[2611.34614v1](http://arxiv.org/abs/2611.34614v1)|null|[αX↑2](https://alphaxiv.org/abs/2611.34614)|
 |**2026-11-25**|**Compact Vision-Language Navigation in Continuous Environmentsvia On-Policy Training and Route-Bearing Output**|Reshad Ul Karim et.al.|[2611.34561v1](http://arxiv.org/abs/2611.34561v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.34561)|
-|**2026-11-25**|**Recoverability policy editing for closed-loop safety in autonomous driving**|Yang Guan et.al.|[2611.34403v1](http://arxiv.org/abs/2611.34403v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.34403)|
+|**2026-11-25**|**Recoverability policy editing for closed-loop safety in autonomous driving**|Yang Guan et.al.|[2611.34403v1](http://arxiv.org/abs/2611.34403v1)|null|[αX↑4](https://alphaxiv.org/abs/2611.34403)|
 |**2026-11-25**|**Embodied-VGGT: Preserving Reliable Local Geometry for Long-Sequence Reconstruction**|Yiheng Han et.al.|[2611.33964v1](http://arxiv.org/abs/2611.33964v1)|[link](https://github.com/Ang-Sheep/Embodied-VGGT)|[αX↑1](https://alphaxiv.org/abs/2611.33964)|
 |**2026-11-25**|**GeoTex: Geometry-as-Texture Encoding and History-Grounded 4D Occupancy Forecasting**|Shijun Guo et.al.|[2611.33693v1](http://arxiv.org/abs/2611.33693v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.33693)|
 |**2026-11-25**|**Fine-Grained Ego-Vehicle Action Recognition from Driving Video**|Zhipeng Bao et.al.|[2611.33654v1](http://arxiv.org/abs/2611.33654v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.33654)|
@@ -34,7 +41,7 @@
 |**2026-11-24**|**GeoVLDrive: Geometry-Grounded Vision-Language Reasoning for Autonomous Driving**|JiaHui Huang et.al.|[2611.32510v1](http://arxiv.org/abs/2611.32510v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.32510)|
 |**2026-11-24**|**CodeWAM: A Code World Action Model for End-to-End Autonomous Driving**|Zhisheng Chen et.al.|[2611.32483v1](http://arxiv.org/abs/2611.32483v1)|[link](https://github.com/Zhisheng-researcher/CodeWAM)|[αX↑0](https://alphaxiv.org/abs/2611.32483)|
 |**2026-11-24**|**OmniPersist: Persistent Dynamic World Modeling via Coupled Panoramic Evolution**|Zhilu Zhang et.al.|[2611.32473v1](http://arxiv.org/abs/2611.32473v1)|[link](https://github.com/cszhilu1998/OmniPersist)|[🤗👍2](https://huggingface.co/papers/2611.32473) [αX↑1](https://alphaxiv.org/abs/2611.32473)|
-|**2026-11-24**|**Verify then Steer: Progress Hallucination-Aware Recovery for Continuous Vision-and-Language Navigation**|Jiewen Hou et.al.|[2611.32400v1](http://arxiv.org/abs/2611.32400v1)|null|[αX↑3](https://alphaxiv.org/abs/2611.32400)|
+|**2026-11-24**|**Verify then Steer: Progress Hallucination-Aware Recovery for Continuous Vision-and-Language Navigation**|Jiewen Hou et.al.|[2611.32400v1](http://arxiv.org/abs/2611.32400v1)|null|[αX↑5](https://alphaxiv.org/abs/2611.32400)|
 |**2026-11-24**|**NativeDrive: Native Multimodal Foundations for Autonomous Driving**|Zehua Fan et.al.|[2611.32216v1](http://arxiv.org/abs/2611.32216v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.32216)|
 |**2026-11-24**|**Instant LiDAR: Feed-Forward Gaussian Reconstruction for LiDAR Simulation**|Xin Kang et.al.|[2611.32042v1](http://arxiv.org/abs/2611.32042v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.32042)|
 |**2026-11-24**|**VLG-Drive: Unifying Vision-Language and Geometric Priors for Autonomous Driving**|Junge Zhang et.al.|[2611.31952v1](http://arxiv.org/abs/2611.31952v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.31952)|
