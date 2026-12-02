@@ -1,6 +1,6 @@
 ## World Models
 
-### Updated on 2026.12.01
+### Updated on 2026.12.02
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
