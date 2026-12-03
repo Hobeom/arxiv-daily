@@ -1,9 +1,46 @@
 ## Vision Language Action Model
 
-### Updated on 2026.12.02
+### Updated on 2026.12.03
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-02**|**Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action**|Zuoxu Wang et.al.|[2612.04141v1](http://arxiv.org/abs/2612.04141v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04141)|
+|**2026-12-02**|**SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation**|Zhen Li et.al.|[2612.04110v1](http://arxiv.org/abs/2612.04110v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04110)|
+|**2026-12-02**|**PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation**|Fei Ni et.al.|[2612.04051v1](http://arxiv.org/abs/2612.04051v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04051)|
+|**2026-12-02**|**Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models**|Xuan Dong et.al.|[2612.03897v1](http://arxiv.org/abs/2612.03897v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03897)|
+|**2026-12-02**|**Noise-Space Safety Corrector for Vision-Language-Action Models**|Dohyun Kim et.al.|[2612.03665v1](http://arxiv.org/abs/2612.03665v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03665)|
+|**2026-12-02**|**LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning**|Ji Woong Kim et.al.|[2612.03534v1](http://arxiv.org/abs/2612.03534v1)|null|[αX↑6](https://alphaxiv.org/abs/2612.03534)|
+|**2026-12-02**|**SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models**|Lufang Chiang et.al.|[2612.03522v1](http://arxiv.org/abs/2612.03522v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03522)|
+|**2026-12-02**|**AeroChrono: A Geometry-Guided Temporal Vision-Language-Action Model for Fine-Grained UAV Flight**|Kaibo Yang et.al.|[2612.03337v1](http://arxiv.org/abs/2612.03337v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03337)|
+|**2026-12-02**|**Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models**|Xiwen Chen et.al.|[2612.03325v1](http://arxiv.org/abs/2612.03325v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.03325)|
+|**2026-12-02**|**RCVA: Reality-Consistent Visual Augmentation for Trajectory-Compatible Task Transfer and Instruction Grounding in VLA Models**|Shijie Zhou et.al.|[2612.03293v1](http://arxiv.org/abs/2612.03293v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03293)|
+|**2026-12-02**|**MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation**|Xiwen Chen et.al.|[2612.03290v1](http://arxiv.org/abs/2612.03290v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.03290)|
+|**2026-12-02**|**Not Where You Think: Which Steps Matter to Robot Policies**|Haoyun Yang et.al.|[2612.03212v1](http://arxiv.org/abs/2612.03212v1)|[link](https://github.com/FlowerNeverFade/Not-Where-You-Think)|[αX↑0](https://alphaxiv.org/abs/2612.03212)|
+|**2026-12-02**|**AUC-CoT: Action-Uncertainty-Conditioned Chain-of-Thought Reasoning for Vision-Language-Action Models**|Sehee Kweon et.al.|[2612.03209v1](http://arxiv.org/abs/2612.03209v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03209)|
+|**2026-12-02**|**Language-Guided Vision-Token Selection for Communication-Efficient Split Inference of Vision-Language-Action Models**|Takumi Majima et.al.|[2612.03186v1](http://arxiv.org/abs/2612.03186v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03186)|
+|**2026-12-02**|**InterTrojan: Interaction-Aware Backdoor Attacks on Multi-Agent Vision-Language-Action Systems**|Haotian Zhou et.al.|[2612.03110v1](http://arxiv.org/abs/2612.03110v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03110)|
+|**2026-12-02**|**When Vision Falters: Vision-Language-Action Control for Indoor UAVs**|Zhouyi Zheng et.al.|[2612.03092v1](http://arxiv.org/abs/2612.03092v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03092)|
+|**2026-12-02**|**SafeRoute-MoE: Safety-Criticality-Aware Deterministic Routing for Real-Time Driving Vision-Language-Action Models**|Zikun Guo et.al.|[2612.03080v1](http://arxiv.org/abs/2612.03080v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03080)|
+|**2026-12-02**|**Scaling Gain Estimator: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models**|Yangchenchen Jin et.al.|[2612.02941v1](http://arxiv.org/abs/2612.02941v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.02941)|
+|**2026-12-01**|**Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving**|Milan Ganai et.al.|[2612.02720v1](http://arxiv.org/abs/2612.02720v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.02720)|
+|**2026-12-01**|**Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations**|Weiwei Gu et.al.|[2612.02385v1](http://arxiv.org/abs/2612.02385v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.02385)|
+|**2026-12-01**|**SAGE-LabBench: A Hierarchical Benchmark for Bimanual Manipulation in Scientific Laboratory Workflows**|Hongtao Zhang et.al.|[2612.01851v1](http://arxiv.org/abs/2612.01851v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01851)|
+|**2026-12-01**|**Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation**|Shuyang Hao et.al.|[2612.01845v1](http://arxiv.org/abs/2612.01845v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01845)|
+|**2026-12-01**|**Trailblazer: Speculative Trajectory Decoding for Faster Autoregressive Driving VLAs**|Haibo Hu et.al.|[2612.01806v1](http://arxiv.org/abs/2612.01806v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01806)|
+|**2026-12-01**|**Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches**|Michal Johnson et.al.|[2612.01746v1](http://arxiv.org/abs/2612.01746v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01746)|
+|**2026-12-01**|**ProLA: Proprioception-Aware Low-Rank Adaptation for Vision-Language-Action Models**|Josep Marques et.al.|[2612.01526v1](http://arxiv.org/abs/2612.01526v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.01526)|
+|**2026-12-01**|**PONIX: Pseudo-Task-Free Continual Adaptation of Vision-Language-Action Models**|Minseok Kim et.al.|[2612.01467v1](http://arxiv.org/abs/2612.01467v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01467)|
+|**2026-12-01**|**CoMeT-VLA: Towards Compact Driving Decisions through Trajectory Feedback**|Haonan Zhang et.al.|[2612.01352v1](http://arxiv.org/abs/2612.01352v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01352)|
+|**2026-12-01**|**Consecutive Action Chunks Generation for Vision-Language-Action Models**|Xiaojie Zhang et.al.|[2612.01298v1](http://arxiv.org/abs/2612.01298v1)|[link](https://github.com/sunny-udp-658/Consecutive-Action-Chunks-Project)|[αX↑0](https://alphaxiv.org/abs/2612.01298)|
+|**2026-12-01**|**When Attribute Cues Bypass Prohibitions: Evaluating Constraint Adherence in Vision-Language-Action Models**|Yafei Ou et.al.|[2612.01192v1](http://arxiv.org/abs/2612.01192v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01192)|
+|**2026-12-01**|**AlignVLA: Action and Progress Alignment for Robust Vision-Language-Action Models**|JunLin Cui et.al.|[2612.01027v1](http://arxiv.org/abs/2612.01027v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01027)|
+|**2026-12-01**|**SpikeFlowVLA: Vision-Language-Action Modeling with Logic-Gated Spiking Flow Matching**|Guoying Sun et.al.|[2612.00997v1](http://arxiv.org/abs/2612.00997v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.00997)|
+|**2026-12-01**|**Can VLMs Reason When to Stop for Human Safety?**|Ryo Hachiuma et.al.|[2612.00917v1](http://arxiv.org/abs/2612.00917v1)|null|[🤗👍7](https://huggingface.co/papers/2612.00917) [αX↑0](https://alphaxiv.org/abs/2612.00917)|
+|**2026-11-30**|**MIKU: Training-Free Adaptation of Vision-Language-Action Models via Retrieval-Augmented Flow Steering**|Kaneyoshi Hiratsuka et.al.|[2612.00519v1](http://arxiv.org/abs/2612.00519v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.00519)|
+|**2026-11-30**|**Says Left, Reaches Right: Language and Action Diverge in a Hybrid VLA**|Aadi Palnitkar et.al.|[2611.41640v1](http://arxiv.org/abs/2611.41640v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.41640)|
+|**2026-11-30**|**SkilledVLA: Integrating Classical Skills into Vision-Language-Action Models**|Rumi Loghmani et.al.|[2611.41634v1](http://arxiv.org/abs/2611.41634v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.41634)|
+|**2026-11-30**|**Look Before You Jump In: A Closed-Loop Benchmark of Household Hazards for VLM Agents and VLAs**|Tianze Chang et.al.|[2611.41406v1](http://arxiv.org/abs/2611.41406v1)|[link](https://github.com/TrustAIRLab/LBJ-Bench)|[αX↑1](https://alphaxiv.org/abs/2611.41406)|
+|**2026-11-30**|**HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation**|Jiajun Fu et.al.|[2611.41337v1](http://arxiv.org/abs/2611.41337v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.41337)|
 |**2026-11-29**|**Flow2Act: Learning to Act through Geometrically Grounded Motion Anticipation**|Lijun Guo et.al.|[2611.39834v1](http://arxiv.org/abs/2611.39834v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.39834)|
 |**2026-11-29**|**Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models**|Xueyang Guo et.al.|[2611.39685v1](http://arxiv.org/abs/2611.39685v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.39685)|
 |**2026-11-29**|**AWAM-0: Agentic World Action Model for Embodied Intelligence**|Ruiqi Song et.al.|[2611.39553v1](http://arxiv.org/abs/2611.39553v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.39553)|
