@@ -1,17 +1,39 @@
 ## Vision Language Action Model
 
-### Updated on 2026.12.03
+### Updated on 2026.12.04
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-03**|**Introspective Features for Failure Prediction in Vision-Language-Action Models**|Ziyao Shangguan et.al.|[2612.06308v1](http://arxiv.org/abs/2612.06308v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06308)|
+|**2026-12-03**|**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**|Xinyue Zhu et.al.|[2612.06252v1](http://arxiv.org/abs/2612.06252v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06252)|
+|**2026-12-03**|**S $^2$ Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**|Jiahang Bai et.al.|[2612.06133v1](http://arxiv.org/abs/2612.06133v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06133)|
+|**2026-12-03**|**Exploration through Splicing**|Itay Hazan et.al.|[2612.06076v1](http://arxiv.org/abs/2612.06076v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06076)|
+|**2026-12-03**|**Scaling Neural Network Verification with Distributed $αβ$ -CROWN**|Lei Huang et.al.|[2612.06067v1](http://arxiv.org/abs/2612.06067v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06067)|
+|**2026-12-03**|**DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models**|Lin Sha et.al.|[2612.06007v1](http://arxiv.org/abs/2612.06007v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06007)|
+|**2026-12-03**|**Next-WAM: Any-to-any World Action Model for Robotic Manipulation**|Dongming Wu et.al.|[2612.05971v1](http://arxiv.org/abs/2612.05971v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05971)|
+|**2026-12-03**|**Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models**|Simon Sukup et.al.|[2612.05733v1](http://arxiv.org/abs/2612.05733v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05733)|
+|**2026-12-03**|**ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice**|Junyu Lu et.al.|[2612.05720v1](http://arxiv.org/abs/2612.05720v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05720)|
+|**2026-12-03**|**When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT**|Aniello Raffaele Patrone et.al.|[2612.05650v1](http://arxiv.org/abs/2612.05650v1)|[link](https://github.com/nellopai/pusht-vla)|[αX↑0](https://alphaxiv.org/abs/2612.05650)|
+|**2026-12-03**|**Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements**|Jiaqian Zhu et.al.|[2612.05635v1](http://arxiv.org/abs/2612.05635v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05635)|
+|**2026-12-03**|**Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval**|Takuma Tsukakoshi et.al.|[2612.05625v1](http://arxiv.org/abs/2612.05625v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05625)|
+|**2026-12-03**|**CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation**|Qiwei Li et.al.|[2612.05268v1](http://arxiv.org/abs/2612.05268v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05268)|
+|**2026-12-03**|**StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation**|Mingtong Dai et.al.|[2612.05221v1](http://arxiv.org/abs/2612.05221v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05221)|
+|**2026-12-03**|**Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL**|Shohei Kamiguchi et.al.|[2612.05206v1](http://arxiv.org/abs/2612.05206v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05206)|
+|**2026-12-03**|**JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models**|Zhengxin Li et.al.|[2612.05108v1](http://arxiv.org/abs/2612.05108v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05108)|
+|**2026-12-03**|**PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision**|Taiga Ohbe et.al.|[2612.05027v1](http://arxiv.org/abs/2612.05027v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05027)|
+|**2026-12-03**|**Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents**|Lei Ye et.al.|[2612.05002v1](http://arxiv.org/abs/2612.05002v1)|[link](https://github.com/Harbara-Ai/ManipISA)|[αX↑1](https://alphaxiv.org/abs/2612.05002)|
+|**2026-12-03**|**System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots**|Kin Chit Chao et.al.|[2612.04953v1](http://arxiv.org/abs/2612.04953v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04953)|
+|**2026-12-03**|**Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA**|Canyu Chen et.al.|[2612.04922v1](http://arxiv.org/abs/2612.04922v1)|[link](https://github.com/Mashiroln/curious_vla)|[αX↑0](https://alphaxiv.org/abs/2612.04922)|
+|**2026-12-03**|**PAT: A Local Physical Agent That Teaches Its Own VLA**|Juyi Lin et.al.|[2612.04896v1](http://arxiv.org/abs/2612.04896v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04896)|
+|**2026-12-02**|**Look or Wait: Dispersion-Gated Sensor Acquisition for Driving Vision-Language-Action Models**|Cigdem Kokenoz et.al.|[2612.04672v1](http://arxiv.org/abs/2612.04672v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04672)|
 |**2026-12-02**|**Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action**|Zuoxu Wang et.al.|[2612.04141v1](http://arxiv.org/abs/2612.04141v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04141)|
 |**2026-12-02**|**SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation**|Zhen Li et.al.|[2612.04110v1](http://arxiv.org/abs/2612.04110v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04110)|
 |**2026-12-02**|**PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation**|Fei Ni et.al.|[2612.04051v1](http://arxiv.org/abs/2612.04051v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04051)|
-|**2026-12-02**|**Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models**|Xuan Dong et.al.|[2612.03897v1](http://arxiv.org/abs/2612.03897v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03897)|
+|**2026-12-03**|**Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models**|Xuan Dong et.al.|[2612.03897v2](http://arxiv.org/abs/2612.03897v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.03897)|
 |**2026-12-02**|**Noise-Space Safety Corrector for Vision-Language-Action Models**|Dohyun Kim et.al.|[2612.03665v1](http://arxiv.org/abs/2612.03665v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03665)|
 |**2026-12-02**|**LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning**|Ji Woong Kim et.al.|[2612.03534v1](http://arxiv.org/abs/2612.03534v1)|null|[αX↑6](https://alphaxiv.org/abs/2612.03534)|
 |**2026-12-02**|**SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models**|Lufang Chiang et.al.|[2612.03522v1](http://arxiv.org/abs/2612.03522v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03522)|
-|**2026-12-02**|**AeroChrono: A Geometry-Guided Temporal Vision-Language-Action Model for Fine-Grained UAV Flight**|Kaibo Yang et.al.|[2612.03337v1](http://arxiv.org/abs/2612.03337v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03337)|
+|**2026-12-03**|**AeroChrono: A Geometry-Guided Temporal Vision-Language-Action Model for Fine-Grained UAV Flight**|Kaibo Yang et.al.|[2612.03337v2](http://arxiv.org/abs/2612.03337v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.03337)|
 |**2026-12-02**|**Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models**|Xiwen Chen et.al.|[2612.03325v1](http://arxiv.org/abs/2612.03325v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.03325)|
 |**2026-12-02**|**RCVA: Reality-Consistent Visual Augmentation for Trajectory-Compatible Task Transfer and Instruction Grounding in VLA Models**|Shijie Zhou et.al.|[2612.03293v1](http://arxiv.org/abs/2612.03293v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03293)|
 |**2026-12-02**|**MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation**|Xiwen Chen et.al.|[2612.03290v1](http://arxiv.org/abs/2612.03290v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.03290)|

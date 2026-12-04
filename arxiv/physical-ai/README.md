@@ -1,9 +1,21 @@
 ## Physical AI
 
-### Updated on 2026.12.03
+### Updated on 2026.12.04
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-03**|**Agentic Policies: A Tutorial**|Benjamin A. Christie et.al.|[2612.06301v1](http://arxiv.org/abs/2612.06301v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06301)|
+|**2026-12-03**|**SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning**|Aditya Dutt et.al.|[2612.06289v1](http://arxiv.org/abs/2612.06289v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06289)|
+|**2026-12-03**|**QAPT: Question-Aware Path Tracing for Vision-Language Models**|Jiahui Fan et.al.|[2612.06237v1](http://arxiv.org/abs/2612.06237v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06237)|
+|**2026-12-03**|**LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts**|Bofang Jia et.al.|[2612.06147v1](http://arxiv.org/abs/2612.06147v1)|[link](https://github.com/BofangJia/LoopEngine)|[αX↑0](https://alphaxiv.org/abs/2612.06147)|
+|**2026-12-03**|**SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning**|Haoxiang Ma et.al.|[2612.06090v1](http://arxiv.org/abs/2612.06090v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06090)|
+|**2026-12-03**|**Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots**|Shiyu Huang et.al.|[2612.05701v1](http://arxiv.org/abs/2612.05701v1)|[link](https://github.com/Roban-AI/levels-of-embodied-intelligence)|[αX↑0](https://alphaxiv.org/abs/2612.05701)|
+|**2026-12-03**|**CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation**|Qiwei Li et.al.|[2612.05268v1](http://arxiv.org/abs/2612.05268v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05268)|
+|**2026-12-03**|**StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation**|Mingtong Dai et.al.|[2612.05221v1](http://arxiv.org/abs/2612.05221v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05221)|
+|**2026-12-03**|**Learning Reusable Actions from Demonstrations via Sparse Coding**|Yeonwoo Seo et.al.|[2612.05023v1](http://arxiv.org/abs/2612.05023v1)|[link](https://github.com/yws0322/reusable-actions)|[αX↑0](https://alphaxiv.org/abs/2612.05023)|
+|**2026-12-03**|**PingParty: Real-Time Coordination of Embodied Agent Teams**|Yunwei Jiang et.al.|[2612.04935v1](http://arxiv.org/abs/2612.04935v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04935)|
+|**2026-12-03**|**TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing**|Baojun Guo et.al.|[2612.04906v1](http://arxiv.org/abs/2612.04906v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04906)|
+|**2026-12-03**|**WiFo-MiWorld: Multimodal Sensing and Communication World Model with Wireless Foundation Model**|Xuanyu Liu et.al.|[2612.04901v1](http://arxiv.org/abs/2612.04901v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.04901)|
 |**2026-12-02**|**EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments**|Chengyang Li et.al.|[2612.04362v1](http://arxiv.org/abs/2612.04362v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.04362)|
 |**2026-12-02**|**Praxis-1: From Video Pretraining to Robot Control**|Aarush Gupta et.al.|[2612.04352v1](http://arxiv.org/abs/2612.04352v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.04352)|
 |**2026-12-02**|**Complete3D: Unified 3D Scene Reconstruction and Completion**|Zirui Wang et.al.|[2612.03578v1](http://arxiv.org/abs/2612.03578v1)|[link](https://github.com/Ziruiwang409/Complete3D)|[αX↑0](https://alphaxiv.org/abs/2612.03578)|
@@ -414,7 +426,9 @@
 |**2026-07-08**|**RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies**|Tianxing Chen et.al.|[2607.04434v3](http://arxiv.org/abs/2607.04434v3)|[link](https://github.com/RoboDojo-Benchmark/RoboDojo)|[🤗👍15](https://huggingface.co/papers/2607.04434) [αX↑290](https://alphaxiv.org/abs/2607.04434)|
 |**2026-07-05**|**ACE-Brain-0.5: A Unified Embodied Foundational Model for Physical Agentic AI**|ACE-Brain Team et.al.|[2607.04426v1](http://arxiv.org/abs/2607.04426v1)|null|[αX↑29](https://alphaxiv.org/abs/2607.04426)|
 |**2026-07-04**|**WSA $_1$ : a 3D-Centric World-Spatial-Action Model for Generalizable Robot Control**|Jiahao Jiang et.al.|[2607.03941v1](http://arxiv.org/abs/2607.03941v1)|null|[αX↑16](https://alphaxiv.org/abs/2607.03941)|
+|**2026-12-03**|**ObjRetarget: An Object-Aware Motion Retargeting Framework with Anthropomorphic Arm Constraints and Polyhedral Hand Modeling**|Yuanchuan Lai et.al.|[2607.03828v2](http://arxiv.org/abs/2607.03828v2)|null|[αX↑10](https://alphaxiv.org/abs/2607.03828)|
 |**2026-07-03**|**Embodied Operators and Benchmarking: Toward Reusable and Deployable Embodied Intelligence Systems**|Junwu Xiong et.al.|[2607.03283v1](http://arxiv.org/abs/2607.03283v1)|null|[αX↑14](https://alphaxiv.org/abs/2607.03283)|
+|**2026-06-30**|**One Video, One World: Turning Monocular Video into Physical 4D Scenes**|Junhao Chen et.al.|[2606.31388v1](http://arxiv.org/abs/2606.31388v1)|null|[αX↑21](https://alphaxiv.org/abs/2606.31388)|
 |**2026-07-09**|**The Surprising Effectiveness of Video Diffusion Models for Hand Motion Reconstruction**|Yuxi Wang et.al.|[2606.30308v2](http://arxiv.org/abs/2606.30308v2)|[link](https://github.com/NTUYWANG103/ViDiHand)|[🤗👍8](https://huggingface.co/papers/2606.30308) [αX↑27](https://alphaxiv.org/abs/2606.30308)|
 |**2026-06-24**|**Causal-rCM: A Unified Teacher-Forcing and Self-Forcing Open Recipe for Autoregressive Diffusion Distillation in Streaming Video Generation and Interactive World Models**|Kaiwen Zheng et.al.|[2606.25473v1](http://arxiv.org/abs/2606.25473v1)|[link](https://github.com/NVlabs/rcm)|[🤗👍25](https://huggingface.co/papers/2606.25473) [αX↑46](https://alphaxiv.org/abs/2606.25473)|
 |**2026-06-15**|**SafeDojo: Safe Reinforcement Learning for VLA via Interactive World Model**|Kai Tang et.al.|[2606.20698v1](http://arxiv.org/abs/2606.20698v1)|null|[αX↑15](https://alphaxiv.org/abs/2606.20698)|
@@ -464,6 +478,7 @@
 |**2026-02-03**|**Modular Safety Guardrails Are Necessary for Foundation-Model-Enabled Robots in the Real World**|Joonkyung Kim et.al.|[2602.04056v1](http://arxiv.org/abs/2602.04056v1)|null|[αX↑5](https://alphaxiv.org/abs/2602.04056)|
 |**2026-01-21**|**Rethinking Video Generation Model for the Embodied World**|Yufan Deng et.al.|[2601.15282v1](http://arxiv.org/abs/2601.15282v1)|[link](https://github.com/DAGroup-PKU/ReVidgen/)|[🤗👍44](https://huggingface.co/papers/2601.15282) [αX↑87](https://alphaxiv.org/abs/2601.15282)|
 |**2026-01-20**|**RoboBrain 2.5: Depth in Sight, Time in Mind**|Huajie Tan et.al.|[2601.14352v1](http://arxiv.org/abs/2601.14352v1)|[link](https://github.com/FlagOpen/RoboBrain2.5)|[🤗👍11](https://huggingface.co/papers/2601.14352) [αX↑60](https://alphaxiv.org/abs/2601.14352)|
+|**2026-03-13**|**EgoGrasp: World-Space Hand-Object Interaction Estimation from Egocentric Videos**|Hongming Fu et.al.|[2601.01050v2](http://arxiv.org/abs/2601.01050v2)|[link](https://github.com/MINT-SJTU/EgoGrasp)|[αX↑30](https://alphaxiv.org/abs/2601.01050)|
 |**2025-12-22**|**VLNVerse: A Benchmark for Vision-Language Navigation with Versatile, Embodied, Realistic Simulation and Evaluation**|Sihao Lin et.al.|[2512.19021v1](http://arxiv.org/abs/2512.19021v1)|[link](https://github.com/william13077/IAmGoodNavigator)|[αX↑17](https://alphaxiv.org/abs/2512.19021)|
 |**2026-02-27**|**Robust Finetuning of Vision-Language-Action Robot Policies via Parameter Merging**|Yajat Yadav et.al.|[2512.08333v3](http://arxiv.org/abs/2512.08333v3)|[link](https://github.com/yajatyadav/retain)|[αX↑50](https://alphaxiv.org/abs/2512.08333)|
 |**2026-03-26**|**Unified Camera Positional Encoding for Controlled Video Generation**|Cheng Zhang et.al.|[2512.07237v2](http://arxiv.org/abs/2512.07237v2)|[link](https://github.com/chengzhag/UCPE)|[αX↑33](https://alphaxiv.org/abs/2512.07237)|
