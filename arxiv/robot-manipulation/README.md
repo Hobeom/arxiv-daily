@@ -5,16 +5,16 @@
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
 |**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Zuhao Liu et.al.|[2612.06306v1](http://arxiv.org/abs/2612.06306v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06306)|
-|**2026-12-03**|**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**|Xinyue Zhu et.al.|[2612.06252v1](http://arxiv.org/abs/2612.06252v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06252)|
+|**2026-12-03**|**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**|Xinyue Zhu et.al.|[2612.06252v1](http://arxiv.org/abs/2612.06252v1)|null|[αX↑11](https://alphaxiv.org/abs/2612.06252)|
 |**2026-12-03**|**StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion**|David Müller et.al.|[2612.06111v1](http://arxiv.org/abs/2612.06111v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06111)|
-|**2026-12-03**|**SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning**|Haoxiang Ma et.al.|[2612.06090v1](http://arxiv.org/abs/2612.06090v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06090)|
-|**2026-12-03**|**SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation**|Zhiyuan Zhang et.al.|[2612.06044v1](http://arxiv.org/abs/2612.06044v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06044)|
-|**2026-12-03**|**Fast-RUA: Post-Training a Real-Time Robot-Use Agent**|Yanjiang Guo et.al.|[2612.06021v1](http://arxiv.org/abs/2612.06021v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.06021)|
-|**2026-12-03**|**Next-WAM: Any-to-any World Action Model for Robotic Manipulation**|Dongming Wu et.al.|[2612.05971v1](http://arxiv.org/abs/2612.05971v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05971)|
+|**2026-12-03**|**SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning**|Haoxiang Ma et.al.|[2612.06090v1](http://arxiv.org/abs/2612.06090v1)|null|[αX↑4](https://alphaxiv.org/abs/2612.06090)|
+|**2026-12-03**|**SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation**|Zhiyuan Zhang et.al.|[2612.06044v1](http://arxiv.org/abs/2612.06044v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.06044)|
+|**2026-12-03**|**Fast-RUA: Post-Training a Real-Time Robot-Use Agent**|Yanjiang Guo et.al.|[2612.06021v1](http://arxiv.org/abs/2612.06021v1)|null|[αX↑5](https://alphaxiv.org/abs/2612.06021)|
+|**2026-12-03**|**Next-WAM: Any-to-any World Action Model for Robotic Manipulation**|Dongming Wu et.al.|[2612.05971v1](http://arxiv.org/abs/2612.05971v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.05971)|
 |**2026-12-03**|**Quantity-Aware Planning and Grasping for Efficient Multi-Food Packing**|Prashant Kumar et.al.|[2612.05857v1](http://arxiv.org/abs/2612.05857v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05857)|
 |**2026-12-03**|**Learning Task Completion: Unified Training for VLA and Egocentric Video**|Binjie Zhang et.al.|[2612.05789v1](http://arxiv.org/abs/2612.05789v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05789)|
 |**2026-12-03**|**DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning**|Ruiqiang Wang et.al.|[2612.05756v1](http://arxiv.org/abs/2612.05756v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05756)|
-|**2026-12-03**|**What Transfers to Action: Linking VLM Capabilities to VLA Performance**|Pengyu Yan et.al.|[2612.05699v1](http://arxiv.org/abs/2612.05699v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05699)|
+|**2026-12-03**|**What Transfers to Action: Linking VLM Capabilities to VLA Performance**|Pengyu Yan et.al.|[2612.05699v1](http://arxiv.org/abs/2612.05699v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.05699)|
 |**2026-12-03**|**Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors**|Gangyang Li et.al.|[2612.05666v1](http://arxiv.org/abs/2612.05666v1)|[link](https://github.com/BAAI-AETHER/Thor2)|[αX↑0](https://alphaxiv.org/abs/2612.05666)|
 |**2026-12-03**|**Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements**|Jiaqian Zhu et.al.|[2612.05635v1](http://arxiv.org/abs/2612.05635v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05635)|
 |**2026-12-03**|**UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning**|Yuan Fang et.al.|[2612.05265v1](http://arxiv.org/abs/2612.05265v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05265)|

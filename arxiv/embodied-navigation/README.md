@@ -4,13 +4,13 @@
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
-|**2026-12-03**|**LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers**|Haodi Weng et.al.|[2612.06316v1](http://arxiv.org/abs/2612.06316v1)|[link](https://github.com/AFARI-Research/LoopDrive)|[αX↑0](https://alphaxiv.org/abs/2612.06316)|
+|**2026-12-03**|**LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers**|Haodi Weng et.al.|[2612.06316v1](http://arxiv.org/abs/2612.06316v1)|[link](https://github.com/AFARI-Research/LoopDrive)|[αX↑8](https://alphaxiv.org/abs/2612.06316)|
 |**2026-12-03**|**A Hybrid Vision Framework for Autonomous Driving in the FIRA Urban Challenge**|Walter Iran Amador Valenzuela et.al.|[2612.06035v1](http://arxiv.org/abs/2612.06035v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06035)|
 |**2026-12-03**|**DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models**|Lin Sha et.al.|[2612.06007v1](http://arxiv.org/abs/2612.06007v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06007)|
 |**2026-12-03**|**Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation**|Yingnan Guo et.al.|[2612.05977v1](http://arxiv.org/abs/2612.05977v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05977)|
 |**2026-12-03**|**DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs**|Qianlong Yang et.al.|[2612.05634v1](http://arxiv.org/abs/2612.05634v1)|[link](https://github.com/msls38/DriveSink)|[αX↑0](https://alphaxiv.org/abs/2612.05634)|
 |**2026-12-03**|**World as Interface: Unlocking Frontier Agents for Embodied Navigation through Interactive 3D Worlds**|Haifei Liu et.al.|[2612.05553v1](http://arxiv.org/abs/2612.05553v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05553)|
-|**2026-12-03**|**MDGS: Leveraging Temporal Consistency through Motion Dictionary Learning for Dynamic Gaussian Splatting**|The Hiep Nguyen et.al.|[2612.05465v1](http://arxiv.org/abs/2612.05465v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05465)|
+|**2026-12-03**|**MDGS: Leveraging Temporal Consistency through Motion Dictionary Learning for Dynamic Gaussian Splatting**|The Hiep Nguyen et.al.|[2612.05465v1](http://arxiv.org/abs/2612.05465v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.05465)|
 |**2026-12-03**|**UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving**|Yuxiang Yang et.al.|[2612.05416v1](http://arxiv.org/abs/2612.05416v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05416)|
 |**2026-12-03**|**NavBrain-VLN: A Self-Evolving and Collaborative System for Vision-Language Navigation**|Yunjie Wang et.al.|[2612.05398v1](http://arxiv.org/abs/2612.05398v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05398)|
 |**2026-12-03**|**StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting**|Ye Wu et.al.|[2612.05243v1](http://arxiv.org/abs/2612.05243v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05243)|
