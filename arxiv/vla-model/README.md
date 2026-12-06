@@ -5,12 +5,12 @@
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
 |**2026-12-03**|**Introspective Features for Failure Prediction in Vision-Language-Action Models**|Ziyao Shangguan et.al.|[2612.06308v1](http://arxiv.org/abs/2612.06308v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06308)|
-|**2026-12-03**|**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**|Xinyue Zhu et.al.|[2612.06252v1](http://arxiv.org/abs/2612.06252v1)|null|[αX↑11](https://alphaxiv.org/abs/2612.06252)|
+|**2026-12-03**|**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**|Xinyue Zhu et.al.|[2612.06252v1](http://arxiv.org/abs/2612.06252v1)|null|[αX↑18](https://alphaxiv.org/abs/2612.06252)|
 |**2026-12-03**|**S $^2$ Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**|Jiahang Bai et.al.|[2612.06133v1](http://arxiv.org/abs/2612.06133v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06133)|
 |**2026-12-03**|**Exploration through Splicing**|Itay Hazan et.al.|[2612.06076v1](http://arxiv.org/abs/2612.06076v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06076)|
 |**2026-12-03**|**Scaling Neural Network Verification with Distributed $αβ$ -CROWN**|Lei Huang et.al.|[2612.06067v1](http://arxiv.org/abs/2612.06067v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06067)|
 |**2026-12-03**|**DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models**|Lin Sha et.al.|[2612.06007v1](http://arxiv.org/abs/2612.06007v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06007)|
-|**2026-12-03**|**Next-WAM: Any-to-any World Action Model for Robotic Manipulation**|Dongming Wu et.al.|[2612.05971v1](http://arxiv.org/abs/2612.05971v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.05971)|
+|**2026-12-03**|**Next-WAM: Any-to-any World Action Model for Robotic Manipulation**|Dongming Wu et.al.|[2612.05971v1](http://arxiv.org/abs/2612.05971v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.05971)|
 |**2026-12-03**|**Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models**|Simon Sukup et.al.|[2612.05733v1](http://arxiv.org/abs/2612.05733v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05733)|
 |**2026-12-03**|**ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice**|Junyu Lu et.al.|[2612.05720v1](http://arxiv.org/abs/2612.05720v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05720)|
 |**2026-12-03**|**When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT**|Aniello Raffaele Patrone et.al.|[2612.05650v1](http://arxiv.org/abs/2612.05650v1)|[link](https://github.com/nellopai/pusht-vla)|[αX↑0](https://alphaxiv.org/abs/2612.05650)|

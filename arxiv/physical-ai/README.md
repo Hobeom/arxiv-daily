@@ -4,11 +4,11 @@
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
-|**2026-12-03**|**Agentic Policies: A Tutorial**|Benjamin A. Christie et.al.|[2612.06301v1](http://arxiv.org/abs/2612.06301v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.06301)|
-|**2026-12-03**|**SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning**|Aditya Dutt et.al.|[2612.06289v1](http://arxiv.org/abs/2612.06289v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06289)|
+|**2026-12-03**|**Agentic Policies: A Tutorial**|Benjamin A. Christie et.al.|[2612.06301v1](http://arxiv.org/abs/2612.06301v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.06301)|
+|**2026-12-03**|**SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning**|Aditya Dutt et.al.|[2612.06289v1](http://arxiv.org/abs/2612.06289v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.06289)|
 |**2026-12-03**|**QAPT: Question-Aware Path Tracing for Vision-Language Models**|Jiahui Fan et.al.|[2612.06237v1](http://arxiv.org/abs/2612.06237v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06237)|
 |**2026-12-03**|**LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts**|Bofang Jia et.al.|[2612.06147v1](http://arxiv.org/abs/2612.06147v1)|[link](https://github.com/BofangJia/LoopEngine)|[αX↑1](https://alphaxiv.org/abs/2612.06147)|
-|**2026-12-03**|**SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning**|Haoxiang Ma et.al.|[2612.06090v1](http://arxiv.org/abs/2612.06090v1)|null|[αX↑4](https://alphaxiv.org/abs/2612.06090)|
+|**2026-12-03**|**SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning**|Haoxiang Ma et.al.|[2612.06090v1](http://arxiv.org/abs/2612.06090v1)|null|[αX↑6](https://alphaxiv.org/abs/2612.06090)|
 |**2026-12-03**|**Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots**|Shiyu Huang et.al.|[2612.05701v1](http://arxiv.org/abs/2612.05701v1)|[link](https://github.com/Roban-AI/levels-of-embodied-intelligence)|[αX↑0](https://alphaxiv.org/abs/2612.05701)|
 |**2026-12-03**|**CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation**|Qiwei Li et.al.|[2612.05268v1](http://arxiv.org/abs/2612.05268v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05268)|
 |**2026-12-03**|**StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation**|Mingtong Dai et.al.|[2612.05221v1](http://arxiv.org/abs/2612.05221v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05221)|
