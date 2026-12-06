@@ -1,6 +1,6 @@
 ## Vision Language Action Model
 
-### Updated on 2026.12.05
+### Updated on 2026.12.06
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -31,7 +31,7 @@
 |**2026-12-02**|**PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation**|Fei Ni et.al.|[2612.04051v1](http://arxiv.org/abs/2612.04051v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04051)|
 |**2026-12-03**|**Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models**|Xuan Dong et.al.|[2612.03897v2](http://arxiv.org/abs/2612.03897v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.03897)|
 |**2026-12-02**|**Noise-Space Safety Corrector for Vision-Language-Action Models**|Dohyun Kim et.al.|[2612.03665v1](http://arxiv.org/abs/2612.03665v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03665)|
-|**2026-12-02**|**LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning**|Ji Woong Kim et.al.|[2612.03534v1](http://arxiv.org/abs/2612.03534v1)|null|[αX↑30](https://alphaxiv.org/abs/2612.03534)|
+|**2026-12-02**|**LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning**|Ji Woong Kim et.al.|[2612.03534v1](http://arxiv.org/abs/2612.03534v1)|null|[αX↑42](https://alphaxiv.org/abs/2612.03534)|
 |**2026-12-02**|**SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models**|Lufang Chiang et.al.|[2612.03522v1](http://arxiv.org/abs/2612.03522v1)|null|[🤗👍1](https://huggingface.co/papers/2612.03522) [αX↑0](https://alphaxiv.org/abs/2612.03522)|
 |**2026-12-03**|**AeroChrono: A Geometry-Guided Temporal Vision-Language-Action Model for Fine-Grained UAV Flight**|Kaibo Yang et.al.|[2612.03337v2](http://arxiv.org/abs/2612.03337v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.03337)|
 |**2026-12-02**|**Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models**|Xiwen Chen et.al.|[2612.03325v1](http://arxiv.org/abs/2612.03325v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.03325)|

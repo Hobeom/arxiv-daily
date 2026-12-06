@@ -1,6 +1,6 @@
 ## World Models
 
-### Updated on 2026.12.05
+### Updated on 2026.12.06
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -62,7 +62,7 @@
 |**2026-12-02**|**RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos**|Jiayi Wu et.al.|[2612.03019v1](http://arxiv.org/abs/2612.03019v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03019)|
 |**2026-12-02**|**EnterCity: Observation-Grounded Generation of Enterable Cities with Shared BIM Interfaces**|Jiahui Sun et.al.|[2612.02984v1](http://arxiv.org/abs/2612.02984v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.02984)|
 |**2026-12-01**|**CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models**|Junyuan Xiao et.al.|[2612.02452v1](http://arxiv.org/abs/2612.02452v1)|null|[🤗👍39](https://huggingface.co/papers/2612.02452) [αX↑2](https://alphaxiv.org/abs/2612.02452)|
-|**2026-12-01**|**DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation**|Junbin Xie et.al.|[2612.01411v1](http://arxiv.org/abs/2612.01411v1)|[link](https://github.com/simple-icons/simple-icons)|[αX↑0](https://alphaxiv.org/abs/2612.01411)|
+|**2026-12-01**|**DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation**|Junbin Xie et.al.|[2612.01411v1](http://arxiv.org/abs/2612.01411v1)|[link](https://github.com/simple-icons/simple-icons)|[αX↑2](https://alphaxiv.org/abs/2612.01411)|
 |**2026-12-01**|**Code World Models: Architectures, Capabilities, and Evaluation**|Yuqi Li et.al.|[2612.01249v1](http://arxiv.org/abs/2612.01249v1)|[link](https://github.com/jettbrains/-L-)|[αX↑0](https://alphaxiv.org/abs/2612.01249)|
 |**2026-12-01**|**FaB-Fly: Foresight and Backtracking for Aerial Vision-and-Language Navigation**|Masanari Oi et.al.|[2612.01211v1](http://arxiv.org/abs/2612.01211v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01211)|
 |**2026-12-01**|**Video-PiD: One-Step High Resolution Streaming Pixel Diffusion Renderer for Video World Models**|Xijun Wang et.al.|[2612.01206v1](http://arxiv.org/abs/2612.01206v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.01206)|
@@ -71,7 +71,7 @@
 |**2026-12-01**|**From Sim to Real and Back: A Physics Simulator for FIRST Tech Challenge**|Lening Li et.al.|[2612.00691v1](http://arxiv.org/abs/2612.00691v1)|[link](https://github.com/Springphy-AI/ftc-sim)|[αX↑0](https://alphaxiv.org/abs/2612.00691)|
 |**2026-12-03**|**Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering**|Hongjin Chen et.al.|[2611.41729v3](http://arxiv.org/abs/2611.41729v3)|null|[αX↑1](https://alphaxiv.org/abs/2611.41729)|
 |**2026-11-30**|**Which Configuration Can Do the Job? Certified Capability Prediction for Modular Robots That Split and Merge**|Liam Bray et.al.|[2611.41702v1](http://arxiv.org/abs/2611.41702v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.41702)|
-|**2026-11-30**|**Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data**|Randall Balestriero et.al.|[2611.41696v1](http://arxiv.org/abs/2611.41696v1)|[link](https://github.com/galilai-group/platonic-reasoning)|[αX↑404](https://alphaxiv.org/abs/2611.41696)|
+|**2026-11-30**|**Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data**|Randall Balestriero et.al.|[2611.41696v1](http://arxiv.org/abs/2611.41696v1)|[link](https://github.com/galilai-group/platonic-reasoning)|[αX↑444](https://alphaxiv.org/abs/2611.41696)|
 |**2026-11-30**|**Multi-Modal Trajectory Optimization via Training-Free Reverse Diffusion**|Tianyu Liu et.al.|[2611.41370v1](http://arxiv.org/abs/2611.41370v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.41370)|
 |**2026-11-30**|**Evolving Loop Programs: Discovering How Frozen Transformers Should Loop**|Yang Chen et.al.|[2611.41108v1](http://arxiv.org/abs/2611.41108v1)|[link](https://github.com/vibe-hust/elp_code)|[αX↑0](https://alphaxiv.org/abs/2611.41108)|
 |**2026-11-30**|**GOALPOST: Where Does the Planning Gain from Test-Time Adaptation Come From?**|Peng Zou et.al.|[2611.41101v1](http://arxiv.org/abs/2611.41101v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.41101)|

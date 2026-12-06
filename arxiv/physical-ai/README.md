@@ -1,6 +1,6 @@
 ## Physical AI
 
-### Updated on 2026.12.05
+### Updated on 2026.12.06
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -16,17 +16,17 @@
 |**2026-12-03**|**PingParty: Real-Time Coordination of Embodied Agent Teams**|Yunwei Jiang et.al.|[2612.04935v1](http://arxiv.org/abs/2612.04935v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04935)|
 |**2026-12-03**|**TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing**|Baojun Guo et.al.|[2612.04906v1](http://arxiv.org/abs/2612.04906v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04906)|
 |**2026-12-03**|**WiFo-MiWorld: Multimodal Sensing and Communication World Model with Wireless Foundation Model**|Xuanyu Liu et.al.|[2612.04901v1](http://arxiv.org/abs/2612.04901v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.04901)|
-|**2026-12-02**|**EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments**|Chengyang Li et.al.|[2612.04362v1](http://arxiv.org/abs/2612.04362v1)|[link](https://github.com/MirroS-Lab/EmbodiVerse)|[🤗👍215](https://huggingface.co/papers/2612.04362) [αX↑23](https://alphaxiv.org/abs/2612.04362)|
+|**2026-12-02**|**EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments**|Chengyang Li et.al.|[2612.04362v1](http://arxiv.org/abs/2612.04362v1)|[link](https://github.com/MirroS-Lab/EmbodiVerse)|[🤗👍215](https://huggingface.co/papers/2612.04362) [αX↑33](https://alphaxiv.org/abs/2612.04362)|
 |**2026-12-02**|**Praxis-1: From Video Pretraining to Robot Control**|Aarush Gupta et.al.|[2612.04352v1](http://arxiv.org/abs/2612.04352v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.04352)|
-|**2026-12-02**|**Complete3D: Unified 3D Scene Reconstruction and Completion**|Zirui Wang et.al.|[2612.03578v1](http://arxiv.org/abs/2612.03578v1)|[link](https://github.com/Ziruiwang409/Complete3D)|[αX↑0](https://alphaxiv.org/abs/2612.03578)|
+|**2026-12-02**|**Complete3D: Unified 3D Scene Reconstruction and Completion**|Zirui Wang et.al.|[2612.03578v1](http://arxiv.org/abs/2612.03578v1)|[link](https://github.com/Ziruiwang409/Complete3D)|[αX↑1](https://alphaxiv.org/abs/2612.03578)|
 |**2026-12-02**|**On Orbital Stability of a Neuromorphic Controlled Pendulum**|Dongjun Wu et.al.|[2612.03506v1](http://arxiv.org/abs/2612.03506v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03506)|
-|**2026-12-02**|**UA-WAM: Unified Action Representation For World Action Model**|Dong Fang et.al.|[2612.03374v1](http://arxiv.org/abs/2612.03374v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.03374)|
+|**2026-12-02**|**UA-WAM: Unified Action Representation For World Action Model**|Dong Fang et.al.|[2612.03374v1](http://arxiv.org/abs/2612.03374v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.03374)|
 |**2026-12-02**|**Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models**|Xiwen Chen et.al.|[2612.03325v1](http://arxiv.org/abs/2612.03325v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.03325)|
-|**2026-12-02**|**Mid-JEPA: Learning Representations and Control through Multiscale Goal Decomposition**|Jiazhe Hu et.al.|[2612.03235v1](http://arxiv.org/abs/2612.03235v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.03235)|
+|**2026-12-02**|**Mid-JEPA: Learning Representations and Control through Multiscale Goal Decomposition**|Jiazhe Hu et.al.|[2612.03235v1](http://arxiv.org/abs/2612.03235v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.03235)|
 |**2026-12-01**|**Towards Self-Supervised, Generalizable and Decomposable 4D Driving Scene Reconstruction**|James Tu et.al.|[2612.02742v1](http://arxiv.org/abs/2612.02742v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.02742)|
-|**2026-12-01**|**WASD: Writing Agents Steer Dreams**|Xi Lin et.al.|[2612.02446v1](http://arxiv.org/abs/2612.02446v1)|[link](https://github.com/WASD-TASL/WASD-TASL.github.io)|[αX↑5](https://alphaxiv.org/abs/2612.02446)|
+|**2026-12-01**|**WASD: Writing Agents Steer Dreams**|Xi Lin et.al.|[2612.02446v1](http://arxiv.org/abs/2612.02446v1)|[link](https://github.com/WASD-TASL/WASD-TASL.github.io)|[αX↑7](https://alphaxiv.org/abs/2612.02446)|
 |**2026-12-02**|**Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence**|Xinghang Li et.al.|[2612.01730v2](http://arxiv.org/abs/2612.01730v2)|null|[αX↑2](https://alphaxiv.org/abs/2612.01730)|
-|**2026-12-02**|**LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation**|Tengjie Zhu et.al.|[2612.01678v2](http://arxiv.org/abs/2612.01678v2)|null|[αX↑7](https://alphaxiv.org/abs/2612.01678)|
+|**2026-12-02**|**LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation**|Tengjie Zhu et.al.|[2612.01678v2](http://arxiv.org/abs/2612.01678v2)|null|[αX↑9](https://alphaxiv.org/abs/2612.01678)|
 |**2026-12-01**|**Explaining Knowledge Utilization in Heterogeneous GNNs for 3D Semantic Scene Graphs**|Tim Stelzner et.al.|[2612.01472v1](http://arxiv.org/abs/2612.01472v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01472)|
 |**2026-12-01**|**ORCAs: Orchestrated Coding Agents for Scalable Demonstration Generation via Planning Program Synthesis**|Makoto Sato et.al.|[2612.00846v1](http://arxiv.org/abs/2612.00846v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.00846)|
 |**2026-12-01**|**Reciprocal World-Action Pretraining for Action-Only Control Across Embodiments**|Lixuan He et.al.|[2612.00657v1](http://arxiv.org/abs/2612.00657v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.00657)|
@@ -38,11 +38,11 @@
 |**2026-11-30**|**AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly**|Lian Fu et.al.|[2611.40798v1](http://arxiv.org/abs/2611.40798v1)|[link](https://github.com/AlayaLab/AgentAssemble)|[🤗👍8](https://huggingface.co/papers/2611.40798) [αX↑1](https://alphaxiv.org/abs/2611.40798)|
 |**2026-11-30**|**Towards Agentic Embodied Intelligence**|Shengjun Zhang et.al.|[2611.40518v1](http://arxiv.org/abs/2611.40518v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.40518)|
 |**2026-11-30**|**RoboMATCH: Monitoring-Augmented Task and Control Hierarchy for Adaptive Multi-Timescale Coordination in Generalist Robot Manipulation**|Zihan Yang et.al.|[2611.40428v1](http://arxiv.org/abs/2611.40428v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.40428)|
-|**2026-12-02**|**Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds**|Chang Dong et.al.|[2611.39809v2](http://arxiv.org/abs/2611.39809v2)|null|[αX↑5](https://alphaxiv.org/abs/2611.39809)|
-|**2026-11-29**|**AWAM-0: Agentic World Action Model for Embodied Intelligence**|Ruiqi Song et.al.|[2611.39553v1](http://arxiv.org/abs/2611.39553v1)|null|[αX↑2](https://alphaxiv.org/abs/2611.39553)|
+|**2026-12-02**|**Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds**|Chang Dong et.al.|[2611.39809v2](http://arxiv.org/abs/2611.39809v2)|null|[αX↑6](https://alphaxiv.org/abs/2611.39809)|
+|**2026-11-29**|**AWAM-0: Agentic World Action Model for Embodied Intelligence**|Ruiqi Song et.al.|[2611.39553v1](http://arxiv.org/abs/2611.39553v1)|null|[αX↑3](https://alphaxiv.org/abs/2611.39553)|
 |**2026-11-29**|**LoGo: Look-to-Go via Task-Aware Active Perception for End-to-End Legged Mobility**|Dapeng Jia et.al.|[2611.39475v1](http://arxiv.org/abs/2611.39475v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.39475)|
 |**2026-11-29**|**UAV-CinePilot: Can Embodied Foundation Models Master Autonomous Aerial Cinematography?**|Xiangdong Li et.al.|[2611.39384v1](http://arxiv.org/abs/2611.39384v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.39384)|
-|**2026-11-29**|**Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction**|Ahmet Berke Gokmen et.al.|[2611.39249v1](http://arxiv.org/abs/2611.39249v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.39249)|
+|**2026-11-29**|**Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction**|Ahmet Berke Gokmen et.al.|[2611.39249v1](http://arxiv.org/abs/2611.39249v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.39249)|
 |**2026-11-28**|**A multi-domain physical AI agent for operating energy systems**|Yoon Pyo Lee et.al.|[2611.39146v1](http://arxiv.org/abs/2611.39146v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.39146)|
 |**2026-11-28**|**Grounded Deliberations Help Multi-Robot Teams Collaborate on High-Stakes Tasks**|Mohammadreza Teymoorianfard et.al.|[2611.39127v1](http://arxiv.org/abs/2611.39127v1)|[link](https://github.com/umass-aisec/Huddle)|[αX↑2](https://alphaxiv.org/abs/2611.39127)|
 |**2026-11-28**|**ProgressFlip: Learning Frame-Level Relative Progress for Long-Horizon Tasks from Human Interventions**|Qiuyi Gu et.al.|[2611.38804v1](http://arxiv.org/abs/2611.38804v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38804)|
@@ -50,7 +50,7 @@
 |**2026-11-28**|**MARCH: Morphable Affine Robot with Cellular Hierarchy**|Eric Lewis et.al.|[2611.38555v1](http://arxiv.org/abs/2611.38555v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38555)|
 |**2026-11-28**|**SafeCasa: A Benchmark Dataset for Physical Safety in Household Robotic Manipulation**|Yunsu Kim et.al.|[2611.38430v1](http://arxiv.org/abs/2611.38430v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38430)|
 |**2026-11-24**|**Watch, Don't Glance: A Procedurally Generated Video Benchmark for Temporal Geometric and Physical Reasoning**|Hamza Hanif et.al.|[2611.38033v1](http://arxiv.org/abs/2611.38033v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38033)|
-|**2026-11-27**|**CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation**|Yaobo Liang et.al.|[2611.37948v1](http://arxiv.org/abs/2611.37948v1)|null|[αX↑19](https://alphaxiv.org/abs/2611.37948)|
+|**2026-11-27**|**CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation**|Yaobo Liang et.al.|[2611.37948v1](http://arxiv.org/abs/2611.37948v1)|null|[αX↑20](https://alphaxiv.org/abs/2611.37948)|
 |**2026-11-27**|**Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots**|Haihong Hao et.al.|[2611.37799v1](http://arxiv.org/abs/2611.37799v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37799)|
 |**2026-11-27**|**RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation**|Haifeng Zhang et.al.|[2611.37700v1](http://arxiv.org/abs/2611.37700v1)|null|[αX↑3](https://alphaxiv.org/abs/2611.37700)|
 |**2026-11-27**|**How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents**|Gang Yang et.al.|[2611.37509v1](http://arxiv.org/abs/2611.37509v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.37509)|
@@ -112,7 +112,7 @@
 |**2026-11-17**|**Network-Exposed Configuration Attacks on LLM-Controlled Social Robots**|Stanley Akingbola et.al.|[2611.22761v1](http://arxiv.org/abs/2611.22761v1)|[link](https://github.com/akingbolastanley1998-byte/reachy-personality-injection)|[αX↑0](https://alphaxiv.org/abs/2611.22761)|
 |**2026-11-17**|**Perception into Imagination: Executable Memory for World Models**|Xianyao Li et.al.|[2611.22294v1](http://arxiv.org/abs/2611.22294v1)|null|[αX↑2](https://alphaxiv.org/abs/2611.22294)|
 |**2026-11-17**|**Big Brains, Tiny Board: Pupavision, an Agentic Physical AI Instrument for Monitoring Drosophila Pupariation and Lifecycle Transitions**|Joel Sadler et.al.|[2611.22136v1](http://arxiv.org/abs/2611.22136v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.22136)|
-|**2026-11-16**|**ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters**|Ruixi Yu et.al.|[2611.21607v1](http://arxiv.org/abs/2611.21607v1)|null|[🤗👍28](https://huggingface.co/papers/2611.21607) [αX↑159](https://alphaxiv.org/abs/2611.21607)|
+|**2026-11-16**|**ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters**|Ruixi Yu et.al.|[2611.21607v1](http://arxiv.org/abs/2611.21607v1)|null|[🤗👍28](https://huggingface.co/papers/2611.21607) [αX↑160](https://alphaxiv.org/abs/2611.21607)|
 |**2026-11-15**|**DoF-Query Transformer for Adaptive Fusion of Egocentric Vision and Forearm HD-sEMG in Continuous Hand Kinematics**|Jiahang Liu et.al.|[2611.20196v1](http://arxiv.org/abs/2611.20196v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.20196)|
 |**2026-11-15**|**EgoSwarm: Learning Decentralized Robot Swarm Intelligence from Human Swarm Demonstrations**|Ziqiang Liu et.al.|[2611.20100v1](http://arxiv.org/abs/2611.20100v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.20100)|
 |**2026-11-20**|**Pros4D: Modeling Evolving 4D Worlds in Latent Space for Dynamic Spatial Reasoning**|Rongxin Gao et.al.|[2611.19803v3](http://arxiv.org/abs/2611.19803v3)|[link](https://github.com/Pros4D/pros4d.github.io)|[αX↑10](https://alphaxiv.org/abs/2611.19803)|
