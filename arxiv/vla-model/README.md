@@ -1,9 +1,16 @@
 ## Vision Language Action Model
 
-### Updated on 2026.12.06
+### Updated on 2026.12.07
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-04**|**LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation**|Bo Zhan et.al.|[2612.07734v1](http://arxiv.org/abs/2612.07734v1)|[link](https://github.com/aitu-tech/LiteVA)|[αX↑0](https://alphaxiv.org/abs/2612.07734)|
+|**2026-12-04**|**AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models**|Shichao Fan et.al.|[2612.07450v1](http://arxiv.org/abs/2612.07450v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.07450)|
+|**2026-12-04**|**Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models**|Zixuan Huang et.al.|[2612.07033v1](http://arxiv.org/abs/2612.07033v1)|[link](https://github.com/theSleepyPig/Sight-RLT-web)|[αX↑0](https://alphaxiv.org/abs/2612.07033)|
+|**2026-12-04**|**Clutch: Reasoning by Consequence with Selective Chain-of-Thought for Driving VLAs**|Jacob Yeung et.al.|[2612.06901v1](http://arxiv.org/abs/2612.06901v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06901)|
+|**2026-12-04**|**GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models**|Zhuolun Zhong et.al.|[2612.06802v1](http://arxiv.org/abs/2612.06802v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06802)|
+|**2026-12-03**|**Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models**|Jintao Cheng et.al.|[2612.06518v1](http://arxiv.org/abs/2612.06518v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06518)|
+|**2026-12-03**|**$Ψ_{0.1}$ : A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation**|Hongyi Jing et.al.|[2612.06431v1](http://arxiv.org/abs/2612.06431v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06431)|
 |**2026-12-03**|**Introspective Features for Failure Prediction in Vision-Language-Action Models**|Ziyao Shangguan et.al.|[2612.06308v1](http://arxiv.org/abs/2612.06308v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06308)|
 |**2026-12-03**|**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**|Xinyue Zhu et.al.|[2612.06252v1](http://arxiv.org/abs/2612.06252v1)|null|[αX↑18](https://alphaxiv.org/abs/2612.06252)|
 |**2026-12-03**|**S $^2$ Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**|Jiahang Bai et.al.|[2612.06133v1](http://arxiv.org/abs/2612.06133v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06133)|
@@ -14,7 +21,7 @@
 |**2026-12-03**|**Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models**|Simon Sukup et.al.|[2612.05733v1](http://arxiv.org/abs/2612.05733v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05733)|
 |**2026-12-03**|**ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice**|Junyu Lu et.al.|[2612.05720v1](http://arxiv.org/abs/2612.05720v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05720)|
 |**2026-12-03**|**When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT**|Aniello Raffaele Patrone et.al.|[2612.05650v1](http://arxiv.org/abs/2612.05650v1)|[link](https://github.com/nellopai/pusht-vla)|[αX↑0](https://alphaxiv.org/abs/2612.05650)|
-|**2026-12-03**|**Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements**|Jiaqian Zhu et.al.|[2612.05635v1](http://arxiv.org/abs/2612.05635v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05635)|
+|**2026-12-04**|**Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements**|Jiaqian Zhu et.al.|[2612.05635v2](http://arxiv.org/abs/2612.05635v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.05635)|
 |**2026-12-03**|**Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval**|Takuma Tsukakoshi et.al.|[2612.05625v1](http://arxiv.org/abs/2612.05625v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05625)|
 |**2026-12-03**|**CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation**|Qiwei Li et.al.|[2612.05268v1](http://arxiv.org/abs/2612.05268v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05268)|
 |**2026-12-03**|**StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation**|Mingtong Dai et.al.|[2612.05221v1](http://arxiv.org/abs/2612.05221v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05221)|
@@ -31,7 +38,7 @@
 |**2026-12-02**|**PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation**|Fei Ni et.al.|[2612.04051v1](http://arxiv.org/abs/2612.04051v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04051)|
 |**2026-12-03**|**Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models**|Xuan Dong et.al.|[2612.03897v2](http://arxiv.org/abs/2612.03897v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.03897)|
 |**2026-12-02**|**Noise-Space Safety Corrector for Vision-Language-Action Models**|Dohyun Kim et.al.|[2612.03665v1](http://arxiv.org/abs/2612.03665v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03665)|
-|**2026-12-02**|**LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning**|Ji Woong Kim et.al.|[2612.03534v1](http://arxiv.org/abs/2612.03534v1)|null|[αX↑42](https://alphaxiv.org/abs/2612.03534)|
+|**2026-12-02**|**LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning**|Ji Woong Kim et.al.|[2612.03534v1](http://arxiv.org/abs/2612.03534v1)|null|[αX↑49](https://alphaxiv.org/abs/2612.03534)|
 |**2026-12-02**|**SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models**|Lufang Chiang et.al.|[2612.03522v1](http://arxiv.org/abs/2612.03522v1)|null|[🤗👍1](https://huggingface.co/papers/2612.03522) [αX↑0](https://alphaxiv.org/abs/2612.03522)|
 |**2026-12-03**|**AeroChrono: A Geometry-Guided Temporal Vision-Language-Action Model for Fine-Grained UAV Flight**|Kaibo Yang et.al.|[2612.03337v2](http://arxiv.org/abs/2612.03337v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.03337)|
 |**2026-12-02**|**Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models**|Xiwen Chen et.al.|[2612.03325v1](http://arxiv.org/abs/2612.03325v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.03325)|
