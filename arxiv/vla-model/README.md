@@ -1,9 +1,20 @@
 ## Vision Language Action Model
 
-### Updated on 2026.12.07
+### Updated on 2026.12.08
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-05**|**RoboMOPD: Interaction-Efficient Multi-Teacher On-Policy Distillation for Flow-Based Vision-Language-Action Models**|Xinyu Zhou et.al.|[2612.09185v1](http://arxiv.org/abs/2612.09185v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.09185)|
+|**2026-12-05**|**THING: Driving Frozen Vision-Based Robot Policies by Active Touch**|Shahram Najam Syed et.al.|[2612.09138v1](http://arxiv.org/abs/2612.09138v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.09138)|
+|**2026-12-05**|**PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations**|Guowei Wang et.al.|[2612.09076v1](http://arxiv.org/abs/2612.09076v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.09076)|
+|**2026-12-05**|**TopoDex: Topology-Structured Action Generation for Dexterous Vision-Language-Action Models**|Mengzhe Wang et.al.|[2612.08770v1](http://arxiv.org/abs/2612.08770v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.08770)|
+|**2026-12-05**|**One Look Is All You Need: Robot Manipulation Without Memorization, 93.8% on LIBERO-PRO**|Aarav Jaisingh et.al.|[2612.08663v1](http://arxiv.org/abs/2612.08663v1)|[link](https://github.com/Aarav-111/Humanoid-Operating-System/tree/main/Benchmarks/LIBERO-PRO/K9D-v2)|[αX↑0](https://alphaxiv.org/abs/2612.08663)|
+|**2026-12-05**|**DETOX: Runtime Defense for Vision-Language-Action Models under Attack**|Sangho Yun et.al.|[2612.08621v1](http://arxiv.org/abs/2612.08621v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.08621)|
+|**2026-12-05**|**RoVLA: Hierarchical Ground-and-Align Post-Training for Video-Pretrained VLAs**|Shuaiyang Xie et.al.|[2612.08606v1](http://arxiv.org/abs/2612.08606v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.08606)|
+|**2026-12-05**|**Mixed-Initiative Hierarchical Robot Control with Procedural Memory**|Yinpei Dai et.al.|[2612.08595v1](http://arxiv.org/abs/2612.08595v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.08595)|
+|**2026-12-05**|**EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation**|Dake Zhong et.al.|[2612.08581v1](http://arxiv.org/abs/2612.08581v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.08581)|
+|**2026-12-04**|**EgoHome: Benchmarking Fine-Grained Egocentric Annotations across Temporal Granularities**|Jeremy Dohmann et.al.|[2612.08218v1](http://arxiv.org/abs/2612.08218v1)|[link](https://github.com/perceptron-ai-inc/egohome_public_release)|[αX↑0](https://alphaxiv.org/abs/2612.08218)|
+|**2026-12-04**|**Rigid 3D Object Alignment: Optimization vs. Feed-Forward Prediction**|Ostap Khomenko et.al.|[2612.08181v1](http://arxiv.org/abs/2612.08181v1)|[link](https://github.com/MacPaw/rigid-3d-alignment)|[αX↑0](https://alphaxiv.org/abs/2612.08181)|
 |**2026-12-04**|**LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation**|Bo Zhan et.al.|[2612.07734v1](http://arxiv.org/abs/2612.07734v1)|[link](https://github.com/aitu-tech/LiteVA)|[αX↑0](https://alphaxiv.org/abs/2612.07734)|
 |**2026-12-04**|**AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models**|Shichao Fan et.al.|[2612.07450v1](http://arxiv.org/abs/2612.07450v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.07450)|
 |**2026-12-04**|**Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models**|Zixuan Huang et.al.|[2612.07033v1](http://arxiv.org/abs/2612.07033v1)|[link](https://github.com/theSleepyPig/Sight-RLT-web)|[αX↑0](https://alphaxiv.org/abs/2612.07033)|
@@ -12,14 +23,14 @@
 |**2026-12-03**|**Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models**|Jintao Cheng et.al.|[2612.06518v1](http://arxiv.org/abs/2612.06518v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06518)|
 |**2026-12-03**|**$Ψ_{0.1}$ : A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation**|Hongyi Jing et.al.|[2612.06431v1](http://arxiv.org/abs/2612.06431v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06431)|
 |**2026-12-03**|**Introspective Features for Failure Prediction in Vision-Language-Action Models**|Ziyao Shangguan et.al.|[2612.06308v1](http://arxiv.org/abs/2612.06308v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06308)|
-|**2026-12-03**|**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**|Xinyue Zhu et.al.|[2612.06252v1](http://arxiv.org/abs/2612.06252v1)|null|[αX↑18](https://alphaxiv.org/abs/2612.06252)|
+|**2026-12-03**|**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**|Xinyue Zhu et.al.|[2612.06252v1](http://arxiv.org/abs/2612.06252v1)|null|[αX↑58](https://alphaxiv.org/abs/2612.06252)|
 |**2026-12-03**|**S $^2$ Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**|Jiahang Bai et.al.|[2612.06133v1](http://arxiv.org/abs/2612.06133v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06133)|
 |**2026-12-03**|**Exploration through Splicing**|Itay Hazan et.al.|[2612.06076v1](http://arxiv.org/abs/2612.06076v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06076)|
 |**2026-12-03**|**Scaling Neural Network Verification with Distributed $αβ$ -CROWN**|Lei Huang et.al.|[2612.06067v1](http://arxiv.org/abs/2612.06067v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06067)|
-|**2026-12-03**|**DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models**|Lin Sha et.al.|[2612.06007v1](http://arxiv.org/abs/2612.06007v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06007)|
-|**2026-12-03**|**Next-WAM: Any-to-any World Action Model for Robotic Manipulation**|Dongming Wu et.al.|[2612.05971v1](http://arxiv.org/abs/2612.05971v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.05971)|
+|**2026-12-03**|**DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models**|Lin Sha et.al.|[2612.06007v1](http://arxiv.org/abs/2612.06007v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.06007)|
+|**2026-12-03**|**Next-WAM: Any-to-any World Action Model for Robotic Manipulation**|Dongming Wu et.al.|[2612.05971v1](http://arxiv.org/abs/2612.05971v1)|null|[αX↑6](https://alphaxiv.org/abs/2612.05971)|
 |**2026-12-03**|**Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models**|Simon Sukup et.al.|[2612.05733v1](http://arxiv.org/abs/2612.05733v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05733)|
-|**2026-12-03**|**ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice**|Junyu Lu et.al.|[2612.05720v1](http://arxiv.org/abs/2612.05720v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05720)|
+|**2026-12-03**|**ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice**|Junyu Lu et.al.|[2612.05720v1](http://arxiv.org/abs/2612.05720v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.05720)|
 |**2026-12-03**|**When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT**|Aniello Raffaele Patrone et.al.|[2612.05650v1](http://arxiv.org/abs/2612.05650v1)|[link](https://github.com/nellopai/pusht-vla)|[αX↑0](https://alphaxiv.org/abs/2612.05650)|
 |**2026-12-04**|**Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements**|Jiaqian Zhu et.al.|[2612.05635v2](http://arxiv.org/abs/2612.05635v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.05635)|
 |**2026-12-03**|**Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval**|Takuma Tsukakoshi et.al.|[2612.05625v1](http://arxiv.org/abs/2612.05625v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05625)|

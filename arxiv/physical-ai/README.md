@@ -1,20 +1,24 @@
 ## Physical AI
 
-### Updated on 2026.12.07
+### Updated on 2026.12.08
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-05**|**SEER: State-Estimated Event-Triggered Replanning for Frozen Robot Foundation Models**|Jiaqian Zhu et.al.|[2612.09158v1](http://arxiv.org/abs/2612.09158v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.09158)|
+|**2026-12-05**|**SteeringRSI: Self-Improving Steering for Persistent Deployment of Generalist Robot Policies**|Zhuo Li et.al.|[2612.08756v1](http://arxiv.org/abs/2612.08756v1)|[link](https://github.com/RIP4KOBE/SteeringRSI)|[αX↑0](https://alphaxiv.org/abs/2612.08756)|
+|**2026-12-05**|**Dynamic Airspace: A Benchmark for 4D Semantic Occupancy Generation for UAV**|Wenli Nong et.al.|[2612.08574v1](http://arxiv.org/abs/2612.08574v1)|[link](https://github.com/zlsbksdxl/DynamicAirspace)|[αX↑0](https://alphaxiv.org/abs/2612.08574)|
+|**2026-12-05**|**World-P $^3$ : Plan, Place, and Prompt for Entity-Consistent World Video Generation**|Zaiwang Gu et.al.|[2612.08479v1](http://arxiv.org/abs/2612.08479v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.08479)|
 |**2026-12-04**|**Robot morphology bridges task intent and robot-native action for embodied intelligence**|Yunpeng Wang et.al.|[2612.07456v1](http://arxiv.org/abs/2612.07456v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.07456)|
 |**2026-12-04**|**M $^3$ -Bench: Can Vision-Language Models Read Assembly Manuals Like Humans?**|Qi Zheng et.al.|[2612.07229v1](http://arxiv.org/abs/2612.07229v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.07229)|
 |**2026-12-03**|**Isaac 0.5: Percepts Scale Control**|Perceptron Team et.al.|[2612.07098v1](http://arxiv.org/abs/2612.07098v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.07098)|
 |**2026-12-04**|**Being Before Seeing: Persistent Video Worlds on Geometric Scaffolds**|Yi-Hua Huang et.al.|[2612.07009v1](http://arxiv.org/abs/2612.07009v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.07009)|
 |**2026-12-03**|**Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models**|Jintao Cheng et.al.|[2612.06518v1](http://arxiv.org/abs/2612.06518v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06518)|
 |**2026-12-03**|**Personalization Without the Person: A Scoping Review of Physical AI in Assistive and Rehabilitative Systems**|Melika Barjesteh Vaezi et.al.|[2612.06472v1](http://arxiv.org/abs/2612.06472v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06472)|
-|**2026-12-03**|**Agentic Policies: A Tutorial**|Benjamin A. Christie et.al.|[2612.06301v1](http://arxiv.org/abs/2612.06301v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.06301)|
+|**2026-12-03**|**Agentic Policies: A Tutorial**|Benjamin A. Christie et.al.|[2612.06301v1](http://arxiv.org/abs/2612.06301v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.06301)|
 |**2026-12-03**|**SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning**|Aditya Dutt et.al.|[2612.06289v1](http://arxiv.org/abs/2612.06289v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.06289)|
-|**2026-12-03**|**QAPT: Question-Aware Path Tracing for Vision-Language Models**|Jiahui Fan et.al.|[2612.06237v1](http://arxiv.org/abs/2612.06237v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.06237)|
-|**2026-12-03**|**LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts**|Bofang Jia et.al.|[2612.06147v1](http://arxiv.org/abs/2612.06147v1)|[link](https://github.com/BofangJia/LoopEngine)|[αX↑1](https://alphaxiv.org/abs/2612.06147)|
-|**2026-12-03**|**SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning**|Haoxiang Ma et.al.|[2612.06090v1](http://arxiv.org/abs/2612.06090v1)|null|[αX↑6](https://alphaxiv.org/abs/2612.06090)|
+|**2026-12-03**|**QAPT: Question-Aware Path Tracing for Vision-Language Models**|Jiahui Fan et.al.|[2612.06237v1](http://arxiv.org/abs/2612.06237v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.06237)|
+|**2026-12-03**|**LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts**|Bofang Jia et.al.|[2612.06147v1](http://arxiv.org/abs/2612.06147v1)|[link](https://github.com/BofangJia/LoopEngine)|[αX↑2](https://alphaxiv.org/abs/2612.06147)|
+|**2026-12-03**|**SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning**|Haoxiang Ma et.al.|[2612.06090v1](http://arxiv.org/abs/2612.06090v1)|[link](https://github.com/Sage-PhysicalAI/SageVLA-A-series)|[🤗👍6](https://huggingface.co/papers/2612.06090) [αX↑10](https://alphaxiv.org/abs/2612.06090)|
 |**2026-12-04**|**Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots**|Shiyu Huang et.al.|[2612.05701v2](http://arxiv.org/abs/2612.05701v2)|[link](https://github.com/Roban-AI/levels-of-embodied-intelligence)|[αX↑0](https://alphaxiv.org/abs/2612.05701)|
 |**2026-12-03**|**CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation**|Qiwei Li et.al.|[2612.05268v1](http://arxiv.org/abs/2612.05268v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05268)|
 |**2026-12-03**|**StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation**|Mingtong Dai et.al.|[2612.05221v1](http://arxiv.org/abs/2612.05221v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05221)|
@@ -22,9 +26,9 @@
 |**2026-12-03**|**PingParty: Real-Time Coordination of Embodied Agent Teams**|Yunwei Jiang et.al.|[2612.04935v1](http://arxiv.org/abs/2612.04935v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04935)|
 |**2026-12-03**|**TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing**|Baojun Guo et.al.|[2612.04906v1](http://arxiv.org/abs/2612.04906v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04906)|
 |**2026-12-03**|**WiFo-MiWorld: Multimodal Sensing and Communication World Model with Wireless Foundation Model**|Xuanyu Liu et.al.|[2612.04901v1](http://arxiv.org/abs/2612.04901v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.04901)|
-|**2026-12-02**|**EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments**|Chengyang Li et.al.|[2612.04362v1](http://arxiv.org/abs/2612.04362v1)|[link](https://github.com/MirroS-Lab/EmbodiVerse)|[🤗👍215](https://huggingface.co/papers/2612.04362) [αX↑42](https://alphaxiv.org/abs/2612.04362)|
+|**2026-12-02**|**EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments**|Chengyang Li et.al.|[2612.04362v1](http://arxiv.org/abs/2612.04362v1)|[link](https://github.com/MirroS-Lab/EmbodiVerse)|[🤗👍209](https://huggingface.co/papers/2612.04362) [αX↑42](https://alphaxiv.org/abs/2612.04362)|
 |**2026-12-02**|**Praxis-1: From Video Pretraining to Robot Control**|Aarush Gupta et.al.|[2612.04352v1](http://arxiv.org/abs/2612.04352v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.04352)|
-|**2026-12-02**|**Complete3D: Unified 3D Scene Reconstruction and Completion**|Zirui Wang et.al.|[2612.03578v1](http://arxiv.org/abs/2612.03578v1)|[link](https://github.com/Ziruiwang409/Complete3D)|[αX↑2](https://alphaxiv.org/abs/2612.03578)|
+|**2026-12-02**|**Complete3D: Unified 3D Scene Reconstruction and Completion**|Zirui Wang et.al.|[2612.03578v1](http://arxiv.org/abs/2612.03578v1)|[link](https://github.com/Ziruiwang409/Complete3D)|[🤗👍2](https://huggingface.co/papers/2612.03578) [αX↑2](https://alphaxiv.org/abs/2612.03578)|
 |**2026-12-02**|**On Orbital Stability of a Neuromorphic Controlled Pendulum**|Dongjun Wu et.al.|[2612.03506v1](http://arxiv.org/abs/2612.03506v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03506)|
 |**2026-12-02**|**UA-WAM: Unified Action Representation For World Action Model**|Dong Fang et.al.|[2612.03374v1](http://arxiv.org/abs/2612.03374v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.03374)|
 |**2026-12-02**|**Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models**|Xiwen Chen et.al.|[2612.03325v1](http://arxiv.org/abs/2612.03325v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.03325)|
@@ -41,7 +45,7 @@
 |**2026-11-30**|**TracksTo4DGS: Feed-Forward 4D Gaussian Splatting from Dense Tracks**|Leo Segre et.al.|[2612.00210v1](http://arxiv.org/abs/2612.00210v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.00210)|
 |**2026-11-30**|**LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control**|Shu Han et.al.|[2611.41903v1](http://arxiv.org/abs/2611.41903v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.41903)|
 |**2026-12-01**|**RoboBuilder: A Precision Assembly Benchmark for Robot Foundation Models**|Vineet Bhat et.al.|[2611.41336v2](http://arxiv.org/abs/2611.41336v2)|null|[αX↑0](https://alphaxiv.org/abs/2611.41336)|
-|**2026-11-30**|**AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly**|Lian Fu et.al.|[2611.40798v1](http://arxiv.org/abs/2611.40798v1)|[link](https://github.com/AlayaLab/AgentAssemble)|[🤗👍8](https://huggingface.co/papers/2611.40798) [αX↑1](https://alphaxiv.org/abs/2611.40798)|
+|**2026-11-30**|**AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly**|Lian Fu et.al.|[2611.40798v1](http://arxiv.org/abs/2611.40798v1)|[link](https://github.com/AlayaLab/AgentAssemble)|[🤗👍9](https://huggingface.co/papers/2611.40798) [αX↑1](https://alphaxiv.org/abs/2611.40798)|
 |**2026-11-30**|**Towards Agentic Embodied Intelligence**|Shengjun Zhang et.al.|[2611.40518v1](http://arxiv.org/abs/2611.40518v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.40518)|
 |**2026-11-30**|**RoboMATCH: Monitoring-Augmented Task and Control Hierarchy for Adaptive Multi-Timescale Coordination in Generalist Robot Manipulation**|Zihan Yang et.al.|[2611.40428v1](http://arxiv.org/abs/2611.40428v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.40428)|
 |**2026-12-02**|**Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds**|Chang Dong et.al.|[2611.39809v2](http://arxiv.org/abs/2611.39809v2)|null|[αX↑6](https://alphaxiv.org/abs/2611.39809)|
