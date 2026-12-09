@@ -4,6 +4,19 @@
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-08**|**Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models**|Sweta Jena et.al.|[2612.13645v1](http://arxiv.org/abs/2612.13645v1)|[link](https://github.com/sweta-98/RSAI_VLA_interp)|[αX↑0](https://alphaxiv.org/abs/2612.13645)|
+|**2026-12-08**|**VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms**|Chen Wu et.al.|[2612.13613v1](http://arxiv.org/abs/2612.13613v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.13613)|
+|**2026-12-08**|**VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models**|Zijing Hu et.al.|[2612.13611v1](http://arxiv.org/abs/2612.13611v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.13611)|
+|**2026-12-08**|**PhysGuide: Steering Robotic Actions through Active Physical Perception**|Xiyu Zhu et.al.|[2612.13239v1](http://arxiv.org/abs/2612.13239v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.13239)|
+|**2026-12-08**|**Structured Experience Distillation for VLA Self-Improvement**|Yuchen Yang et.al.|[2612.12927v1](http://arxiv.org/abs/2612.12927v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.12927)|
+|**2026-12-08**|**RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model**|Zhiyuan Zhang et.al.|[2612.12818v1](http://arxiv.org/abs/2612.12818v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.12818)|
+|**2026-12-08**|**PhaseTex: Phase-Guided Multi-View Texture Attacks on Vision-Language-Action Models**|Haichao Wang et.al.|[2612.12638v1](http://arxiv.org/abs/2612.12638v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.12638)|
+|**2026-12-08**|**ProxyPilot: Render-Aware Physical Adversarial Patches for Robot Policies**|Chence Yang et.al.|[2612.12375v1](http://arxiv.org/abs/2612.12375v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.12375)|
+|**2026-12-08**|**Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models**|Xinying Yi et.al.|[2612.12304v1](http://arxiv.org/abs/2612.12304v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.12304)|
+|**2026-12-07**|**WrenchVLA: Learning Direct Wrench Control from Motion Demonstrations**|Yannik Blei et.al.|[2612.12116v1](http://arxiv.org/abs/2612.12116v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.12116)|
+|**2026-12-07**|**Fully On-Board: Real-Time Multimodal VLA Navigation on Embedded Hardware**|Peter Böhm et.al.|[2612.12066v1](http://arxiv.org/abs/2612.12066v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.12066)|
+|**2026-12-07**|**Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving**|Arash Akbari et.al.|[2612.12009v1](http://arxiv.org/abs/2612.12009v1)|[link](https://github.com/GlanceDrive/...)|[αX↑0](https://alphaxiv.org/abs/2612.12009)|
+|**2026-12-07**|**PhysQuant: A Study of Quantitative Physical Understanding, Control, and Planning in Vision-Language-Action Models**|Phu Loc Nguyen et.al.|[2612.11964v1](http://arxiv.org/abs/2612.11964v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.11964)|
 |**2026-12-07**|**SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation**|Bin Wang et.al.|[2612.11628v1](http://arxiv.org/abs/2612.11628v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.11628)|
 |**2026-12-07**|**GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation**|Yohan Abeysinghe et.al.|[2612.11564v1](http://arxiv.org/abs/2612.11564v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.11564)|
 |**2026-12-07**|**Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World**|Kuangji Zuo et.al.|[2612.11498v1](http://arxiv.org/abs/2612.11498v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.11498)|
@@ -26,7 +39,7 @@
 |**2026-12-06**|**Fully autonomous long-horizon robotic in vivo surgery enabled by structural priors and embodied foundation model**|Yanran Wei et.al.|[2612.09684v1](http://arxiv.org/abs/2612.09684v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.09684)|
 |**2026-12-06**|**Credit Where Credit Is Due: Milestone-Guided Reinforcement Learning for Vision-Language-Action Models**|Changhua Xu et.al.|[2612.09598v1](http://arxiv.org/abs/2612.09598v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.09598)|
 |**2026-12-06**|**Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models**|Huy Hoang Nguyen et.al.|[2612.09378v1](http://arxiv.org/abs/2612.09378v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.09378)|
-|**2026-12-05**|**RoboMOPD: Interaction-Efficient Multi-Teacher On-Policy Distillation for Flow-Based Vision-Language-Action Models**|Xinyu Zhou et.al.|[2612.09185v1](http://arxiv.org/abs/2612.09185v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.09185)|
+|**2026-12-05**|**RoboMOPD: Interaction-Efficient Multi-Teacher On-Policy Distillation for Flow-Based Vision-Language-Action Models**|Xinyu Zhou et.al.|[2612.09185v1](http://arxiv.org/abs/2612.09185v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.09185)|
 |**2026-12-05**|**THING: Driving Frozen Vision-Based Robot Policies by Active Touch**|Shahram Najam Syed et.al.|[2612.09138v1](http://arxiv.org/abs/2612.09138v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.09138)|
 |**2026-12-05**|**PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations**|Guowei Wang et.al.|[2612.09076v1](http://arxiv.org/abs/2612.09076v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.09076)|
 |**2026-12-05**|**TopoDex: Topology-Structured Action Generation for Dexterous Vision-Language-Action Models**|Mengzhe Wang et.al.|[2612.08770v1](http://arxiv.org/abs/2612.08770v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.08770)|
