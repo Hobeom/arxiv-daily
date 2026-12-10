@@ -1,9 +1,14 @@
 ## Sim-to-Real
 
-### Updated on 2026.12.09
+### Updated on 2026.12.10
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-09**|**AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction**|Haoxuan Li et.al.|[2612.15179v1](http://arxiv.org/abs/2612.15179v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15179)|
+|**2026-12-09**|**PIGS: Sparse-View Urban Asset Mining with Pretrained Geometry and Promptable Segmentation**|Zuan Gu et.al.|[2612.14645v1](http://arxiv.org/abs/2612.14645v1)|[link](https://github.com/GzaIcebreak/PIGS)|[αX↑0](https://alphaxiv.org/abs/2612.14645)|
+|**2026-12-09**|**Adaptive Sensing for Cooperative Multi-Agent Reinforcement Learning**|Sehyeok Kang et.al.|[2612.14359v1](http://arxiv.org/abs/2612.14359v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14359)|
+|**2026-12-09**|**SLA-TriMix: A RoboSynChallenge Technical Report**|Yinuo Ge et.al.|[2612.14281v1](http://arxiv.org/abs/2612.14281v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14281)|
+|**2026-12-08**|**RobotDLSS: Sim-to-Real Rendering from Reference Images**|Xinyu Zhang et.al.|[2612.14021v1](http://arxiv.org/abs/2612.14021v1)|[link](https://github.com/allenai/RobotDLSS)|[αX↑1](https://alphaxiv.org/abs/2612.14021)|
 |**2026-12-08**|**Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models**|Byungjun Kim et.al.|[2612.13701v1](http://arxiv.org/abs/2612.13701v1)|[link](https://github.com/twin-in-the-loop/twin-in-the-loop)|[αX↑1](https://alphaxiv.org/abs/2612.13701)|
 |**2026-12-08**|**CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation**|Hangtian Hu et.al.|[2612.13474v1](http://arxiv.org/abs/2612.13474v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.13474)|
 |**2026-12-08**|**Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents**|Yunze Liu et.al.|[2612.13193v1](http://arxiv.org/abs/2612.13193v1)|null|[αX↑4](https://alphaxiv.org/abs/2612.13193)|
@@ -15,7 +20,7 @@
 |**2026-12-08**|**Kinex: One Self-Improving Agent for Every Robot**|Chenxiao Gao et.al.|[2612.12448v1](http://arxiv.org/abs/2612.12448v1)|[link](https://github.com/stacx-lab/kinex)|[αX↑0](https://alphaxiv.org/abs/2612.12448)|
 |**2026-12-08**|**AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing**|Jason Chen et.al.|[2612.12289v1](http://arxiv.org/abs/2612.12289v1)|[link](https://github.com/jasoon-chen/AgentMimic)|[αX↑0](https://alphaxiv.org/abs/2612.12289)|
 |**2026-12-07**|**Rehearse, Then Act: Safe, Constrained Long-Horizon Manipulation with a Digital Twin**|Jaeyoun Choi et.al.|[2612.12095v1](http://arxiv.org/abs/2612.12095v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.12095)|
-|**2026-12-07**|**Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World**|Kuangji Zuo et.al.|[2612.11498v1](http://arxiv.org/abs/2612.11498v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.11498)|
+|**2026-12-07**|**Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World**|Kuangji Zuo et.al.|[2612.11498v1](http://arxiv.org/abs/2612.11498v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.11498)|
 |**2026-12-07**|**OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination**|Xuhang Chen et.al.|[2612.10940v1](http://arxiv.org/abs/2612.10940v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.10940)|
 |**2026-12-07**|**AffordArt: Generating Interaction-Ready Articulated 3D Assets for Robotic Manipulation**|Yuhan Gao et.al.|[2612.10836v1](http://arxiv.org/abs/2612.10836v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.10836)|
 |**2026-12-07**|**SparCity: Grounding 3D Generative Priors with Sparse Satellite Observations for Training-Free City-Scale Gaussian Splatting**|Yixiao Wang et.al.|[2612.10655v1](http://arxiv.org/abs/2612.10655v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.10655)|
@@ -23,12 +28,12 @@
 |**2026-12-07**|**LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator**|Hongyu Yan et.al.|[2612.10559v1](http://arxiv.org/abs/2612.10559v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.10559)|
 |**2026-12-06**|**ActuatorTwin: Physics-Guided Actuator Modeling for Sim-to-Real Transfer and Diagnosis**|Chun Yuan et.al.|[2612.10060v1](http://arxiv.org/abs/2612.10060v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.10060)|
 |**2026-12-06**|**RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench**|Jia-Peng Zhang et.al.|[2612.09980v1](http://arxiv.org/abs/2612.09980v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.09980)|
-|**2026-12-06**|**Pinpointing Targets Beyond Line of Sight: Zero-Shot Wi-Fi Grounding for VLM Navigation**|Lihao Wang et.al.|[2612.09771v1](http://arxiv.org/abs/2612.09771v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.09771)|
+|**2026-12-06**|**Pinpointing Targets Beyond Line of Sight: Zero-Shot Wi-Fi Grounding for VLM Navigation**|Lihao Wang et.al.|[2612.09771v1](http://arxiv.org/abs/2612.09771v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.09771)|
 |**2026-12-05**|**Swim-out-of-Sim: Precise and Robust Underwater Manipulation with Sim-to-Real Controller**|Juhyun Jung et.al.|[2612.09232v1](http://arxiv.org/abs/2612.09232v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.09232)|
 |**2026-12-08**|**From Foresight to Insight: Grounding Robotic Manipulation in Physical Dynamics**|Zican Hu et.al.|[2612.09072v2](http://arxiv.org/abs/2612.09072v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.09072)|
 |**2026-12-05**|**SpatialNav: Revisit-Aware Spatial Exploration with Active Viewpoint Generation for Zero-Shot Object Navigation**|Jingzhi Huang et.al.|[2612.08660v1](http://arxiv.org/abs/2612.08660v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.08660)|
 |**2026-12-04**|**A Twin Knows What Pixels Don't: Video Generators as Physically Grounded Robot World Models**|Chen Chen et.al.|[2612.08422v1](http://arxiv.org/abs/2612.08422v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.08422)|
-|**2026-12-03**|**Building New York City with Agents**|Zizhang Li et.al.|[2612.07444v1](http://arxiv.org/abs/2612.07444v1)|[link](https://github.com/danderfer/Comp_Sci_Sem_2)|[αX↑22](https://alphaxiv.org/abs/2612.07444)|
+|**2026-12-03**|**Building New York City with Agents**|Zizhang Li et.al.|[2612.07444v1](http://arxiv.org/abs/2612.07444v1)|[link](https://github.com/danderfer/Comp_Sci_Sem_2)|[αX↑29](https://alphaxiv.org/abs/2612.07444)|
 |**2026-12-04**|**3D gaussian splatting in construction - fundamentals and applications**|Niels Bartels et.al.|[2612.07166v1](http://arxiv.org/abs/2612.07166v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.07166)|
 |**2026-12-04**|**SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders**|Adrian Liu et.al.|[2612.07034v1](http://arxiv.org/abs/2612.07034v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.07034)|
 |**2026-12-04**|**EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model**|Yitong Li et.al.|[2612.07016v1](http://arxiv.org/abs/2612.07016v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.07016)|
@@ -38,7 +43,7 @@
 |**2026-12-03**|**Z-Twin: From Anatomy Atlas to Physics Simulation of the Human Body - Contracting Soft-Tissue Muscles Produce Functional Movement**|Tim Unger et.al.|[2612.05768v1](http://arxiv.org/abs/2612.05768v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05768)|
 |**2026-12-03**|**UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning**|Yuan Fang et.al.|[2612.05265v1](http://arxiv.org/abs/2612.05265v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.05265)|
 |**2026-12-03**|**Robust Site-Specific Learning for Cellular Positioning Using Digital Twins**|Canan Cebeci et.al.|[2612.04913v1](http://arxiv.org/abs/2612.04913v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.04913)|
-|**2026-12-02**|**EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments**|Chengyang Li et.al.|[2612.04362v1](http://arxiv.org/abs/2612.04362v1)|[link](https://github.com/MirroS-Lab/EmbodiVerse)|[🤗👍210](https://huggingface.co/papers/2612.04362) [αX↑62](https://alphaxiv.org/abs/2612.04362)|
+|**2026-12-02**|**EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments**|Chengyang Li et.al.|[2612.04362v1](http://arxiv.org/abs/2612.04362v1)|[link](https://github.com/MirroS-Lab/EmbodiVerse)|[🤗👍211](https://huggingface.co/papers/2612.04362) [αX↑70](https://alphaxiv.org/abs/2612.04362)|
 |**2026-12-02**|**What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid**|Ariel Bowen Hu et.al.|[2612.03747v1](http://arxiv.org/abs/2612.03747v1)|[link](https://github.com/menloresearch/cyclotron)|[αX↑0](https://alphaxiv.org/abs/2612.03747)|
 |**2026-12-02**|**Real-to-Sim-to-Real Apple Picking: Targeted Domain Randomization via System Identification**|Abhinav Jain et.al.|[2612.03552v1](http://arxiv.org/abs/2612.03552v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03552)|
 |**2026-12-02**|**Toward Explainable Causal Digital Twins for Task-Oriented RAN Optimization**|Shaowen Xiong et.al.|[2612.03535v1](http://arxiv.org/abs/2612.03535v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03535)|
