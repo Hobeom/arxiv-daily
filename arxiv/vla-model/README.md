@@ -1,12 +1,12 @@
 ## Vision Language Action Model
 
-### Updated on 2026.12.11
+### Updated on 2026.12.12
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
 |**2026-12-10**|**Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation**|Le Liu et.al.|[2612.17206v1](http://arxiv.org/abs/2612.17206v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17206)|
 |**2026-12-10**|**DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models**|Diyuan Hou et.al.|[2612.17024v1](http://arxiv.org/abs/2612.17024v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17024)|
-|**2026-12-10**|**MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos**|Weiyu Zhao et.al.|[2612.16918v1](http://arxiv.org/abs/2612.16918v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16918)|
+|**2026-12-10**|**MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos**|Weiyu Zhao et.al.|[2612.16918v1](http://arxiv.org/abs/2612.16918v1)|[link](https://github.com/Weiyu0726/MiDiVLA)|[🤗👍35](https://huggingface.co/papers/2612.16918) [αX↑0](https://alphaxiv.org/abs/2612.16918)|
 |**2026-12-10**|**Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control**|Yeonseok Lee et.al.|[2612.16461v1](http://arxiv.org/abs/2612.16461v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16461)|
 |**2026-12-10**|**FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models**|Shenli Zheng et.al.|[2612.16444v1](http://arxiv.org/abs/2612.16444v1)|[link](https://github.com/leoboynju/focalroute)|[αX↑0](https://alphaxiv.org/abs/2612.16444)|
 |**2026-12-10**|**GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models**|Haijier Chen et.al.|[2612.16438v1](http://arxiv.org/abs/2612.16438v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16438)|
@@ -17,7 +17,7 @@
 |**2026-12-09**|**Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models**|Fei Wang et.al.|[2612.15873v1](http://arxiv.org/abs/2612.15873v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15873)|
 |**2026-12-09**|**FoosBench: A Real-Robot Adversarial Benchmark**|Adidev Jhunjhunwala et.al.|[2612.15836v1](http://arxiv.org/abs/2612.15836v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15836)|
 |**2026-12-09**|**Efficient Real-World RL Post-Training in OOD Environments**|Fan Yang et.al.|[2612.15351v1](http://arxiv.org/abs/2612.15351v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15351)|
-|**2026-12-09**|**Steer-S1: Scaling World-Action Models via Steerability Pretraining**|Hanyang Yu et.al.|[2612.15277v1](http://arxiv.org/abs/2612.15277v1)|[link](https://github.com/hanyangyu1021/Steer-S1)|[αX↑1](https://alphaxiv.org/abs/2612.15277)|
+|**2026-12-09**|**Steer-S1: Scaling World-Action Models via Steerability Pretraining**|Hanyang Yu et.al.|[2612.15277v1](http://arxiv.org/abs/2612.15277v1)|[link](https://github.com/hanyangyu1021/Steer-S1)|[🤗👍0](https://huggingface.co/papers/2612.15277) [αX↑1](https://alphaxiv.org/abs/2612.15277)|
 |**2026-12-09**|**GeoAuto: Output-Level Geometry Supervision for Driving VLAs**|Feng Qiao et.al.|[2612.15210v1](http://arxiv.org/abs/2612.15210v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15210)|
 |**2026-12-09**|**PRESAGE: Predictive RErouting for Safe Action GEneration**|Gabriel Peixoto de Carvalho et.al.|[2612.14886v1](http://arxiv.org/abs/2612.14886v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14886)|
 |**2026-12-09**|**FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models**|Andrey Moskalenko et.al.|[2612.14847v1](http://arxiv.org/abs/2612.14847v1)|[link](https://github.com/emb-ai/FairACT)|[αX↑0](https://alphaxiv.org/abs/2612.14847)|
@@ -32,7 +32,7 @@
 |**2026-12-08**|**GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models**|Kumar Manas et.al.|[2612.14078v1](http://arxiv.org/abs/2612.14078v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14078)|
 |**2026-12-08**|**Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models**|Sweta Jena et.al.|[2612.13645v1](http://arxiv.org/abs/2612.13645v1)|[link](https://github.com/sweta-98/RSAI_VLA_interp)|[αX↑0](https://alphaxiv.org/abs/2612.13645)|
 |**2026-12-08**|**VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms**|Chen Wu et.al.|[2612.13613v1](http://arxiv.org/abs/2612.13613v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.13613)|
-|**2026-12-08**|**VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models**|Zijing Hu et.al.|[2612.13611v1](http://arxiv.org/abs/2612.13611v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.13611)|
+|**2026-12-08**|**VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models**|Zijing Hu et.al.|[2612.13611v1](http://arxiv.org/abs/2612.13611v1)|[link](https://github.com/hu-zijing/VAGA)|[🤗👍2](https://huggingface.co/papers/2612.13611) [αX↑0](https://alphaxiv.org/abs/2612.13611)|
 |**2026-12-08**|**PhysGuide: Steering Robotic Actions through Active Physical Perception**|Xiyu Zhu et.al.|[2612.13239v1](http://arxiv.org/abs/2612.13239v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.13239)|
 |**2026-12-08**|**Structured Experience Distillation for VLA Self-Improvement**|Yuchen Yang et.al.|[2612.12927v1](http://arxiv.org/abs/2612.12927v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.12927)|
 |**2026-12-08**|**RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model**|Zhiyuan Zhang et.al.|[2612.12818v1](http://arxiv.org/abs/2612.12818v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.12818)|

@@ -1,6 +1,6 @@
 ## Humanoid & Locomotion
 
-### Updated on 2026.12.11
+### Updated on 2026.12.12
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -8,7 +8,7 @@
 |**2026-12-10**|**Model-Based Reinforcement Learning Through Hybrid Transitions**|Noam Smilovich et.al.|[2612.17195v1](http://arxiv.org/abs/2612.17195v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17195)|
 |**2026-12-10**|**Learning When to Stiffen: Online Spine Impedance Scheduling for Quadrupedal Bounding**|Yue Wang et.al.|[2612.16946v1](http://arxiv.org/abs/2612.16946v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16946)|
 |**2026-12-10**|**BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion**|Yiwen Wang et.al.|[2612.16671v1](http://arxiv.org/abs/2612.16671v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16671)|
-|**2026-12-10**|**Flow Model Post-Training as Representation Distribution Matching**|Lan Feng et.al.|[2612.16508v1](http://arxiv.org/abs/2612.16508v1)|[link](https://github.com/vita-epfl/FlowRDM)|[αX↑0](https://alphaxiv.org/abs/2612.16508)|
+|**2026-12-10**|**Flow Model Post-Training as Representation Distribution Matching**|Lan Feng et.al.|[2612.16508v1](http://arxiv.org/abs/2612.16508v1)|[link](https://github.com/vita-epfl/FlowRDM)|[🤗👍1](https://huggingface.co/papers/2612.16508) [αX↑0](https://alphaxiv.org/abs/2612.16508)|
 |**2026-12-10**|**TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback**|Tianyu Xiong et.al.|[2612.16392v1](http://arxiv.org/abs/2612.16392v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16392)|
 |**2026-12-10**|**STARFlow Policy: Learning Robot Actions with Normalizing Flows**|Ruichen Deng et.al.|[2612.16334v1](http://arxiv.org/abs/2612.16334v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16334)|
 |**2026-12-10**|**Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video**|Maxim Mednikov et.al.|[2612.16265v1](http://arxiv.org/abs/2612.16265v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16265)|
@@ -16,7 +16,7 @@
 |**2026-12-10**|**Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation**|Tongye Xu et.al.|[2612.16207v1](http://arxiv.org/abs/2612.16207v1)|[link](https://github.com/Nangongyeee/Emelia)|[αX↑0](https://alphaxiv.org/abs/2612.16207)|
 |**2026-12-10**|**OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation**|Keqi Zhu et.al.|[2612.16075v1](http://arxiv.org/abs/2612.16075v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16075)|
 |**2026-12-10**|**BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy**|Zhen Yang et.al.|[2612.16041v1](http://arxiv.org/abs/2612.16041v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16041)|
-|**2026-12-09**|**FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions**|Daniel Zou et.al.|[2612.15683v1](http://arxiv.org/abs/2612.15683v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15683)|
+|**2026-12-09**|**FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions**|Daniel Zou et.al.|[2612.15683v1](http://arxiv.org/abs/2612.15683v1)|null|[🤗👍8](https://huggingface.co/papers/2612.15683) [αX↑0](https://alphaxiv.org/abs/2612.15683)|
 |**2026-12-09**|**LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze**|Fan Yang et.al.|[2612.15247v1](http://arxiv.org/abs/2612.15247v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.15247)|
 |**2026-12-09**|**Contact Mechanics of Highly Deformable and Dynamic Robots via Strain-Based Modeling**|Anup Teejo Mathew et.al.|[2612.15202v1](http://arxiv.org/abs/2612.15202v1)|[link](https://github.com/GVSRobotics/sorosimpp)|[αX↑0](https://alphaxiv.org/abs/2612.15202)|
 |**2026-12-09**|**AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots**|Karam Daaboul et.al.|[2612.15111v1](http://arxiv.org/abs/2612.15111v1)|[link](https://github.com/Algoryx/agxcave)|[αX↑0](https://alphaxiv.org/abs/2612.15111)|
@@ -658,6 +658,7 @@
 |**2026-09-26**|**RECAST: Recasting Vision-Language Semantics into an Actionable Cost Map for Robot Navigation**|Incheol Cho et.al.|[2609.32595v1](http://arxiv.org/abs/2609.32595v1)|null|[αX↑9](https://alphaxiv.org/abs/2609.32595)|
 |**2026-09-26**|**FutureRay: Control-Aligned Future Range for Agile Quadruped Navigation**|Tianhao Zang et.al.|[2609.32158v1](http://arxiv.org/abs/2609.32158v1)|null|[αX↑1](https://alphaxiv.org/abs/2609.32158)|
 |**2026-09-26**|**GAUGE: Planner-Conditioned Active Calibration of Opaque Quadruped Velocity Interfaces**|Tianhao Zang et.al.|[2609.32154v1](http://arxiv.org/abs/2609.32154v1)|null|[αX↑3](https://alphaxiv.org/abs/2609.32154)|
+|**2026-10-19**|**Humanoid Badminton: Learning Dynamic Racket Skills from Limited Human Motion Data**|Jingzhi Cui et.al.|[2609.31840v2](http://arxiv.org/abs/2609.31840v2)|null|[αX↑30](https://alphaxiv.org/abs/2609.31840)|
 |**2026-09-25**|**Generate, Track, Improve: Perceptive Multi-Skill Humanoid Locomotion with RL-Fine-Tuned Motion Generators**|Zachary Olkin et.al.|[2609.31577v1](http://arxiv.org/abs/2609.31577v1)|null|[αX↑24](https://alphaxiv.org/abs/2609.31577)|
 |**2026-09-25**|**CognitiveReality: Robot-Agnostic Semantic Gaussian Mapping with an LLM Agent for Immersive Collaborative VR Teleoperation**|Timofei Kozlov et.al.|[2609.31418v1](http://arxiv.org/abs/2609.31418v1)|null|[αX↑3](https://alphaxiv.org/abs/2609.31418)|
 |**2026-09-25**|**Quadruped Obstacle Avoidance and Footstep Planning with Distributed Low-cost Time-of-Flight Sensors**|Giammarco Caroleo et.al.|[2609.31008v1](http://arxiv.org/abs/2609.31008v1)|null|[αX↑3](https://alphaxiv.org/abs/2609.31008)|

@@ -1,6 +1,6 @@
 ## Sim-to-Real
 
-### Updated on 2026.12.11
+### Updated on 2026.12.12
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -15,7 +15,7 @@
 |**2026-12-09**|**PIGS: Sparse-View Urban Asset Mining with Pretrained Geometry and Promptable Segmentation**|Zuan Gu et.al.|[2612.14645v1](http://arxiv.org/abs/2612.14645v1)|[link](https://github.com/GzaIcebreak/PIGS)|[αX↑0](https://alphaxiv.org/abs/2612.14645)|
 |**2026-12-09**|**Adaptive Sensing for Cooperative Multi-Agent Reinforcement Learning**|Sehyeok Kang et.al.|[2612.14359v1](http://arxiv.org/abs/2612.14359v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14359)|
 |**2026-12-09**|**SLA-TriMix: A RoboSynChallenge Technical Report**|Yinuo Ge et.al.|[2612.14281v1](http://arxiv.org/abs/2612.14281v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14281)|
-|**2026-12-08**|**RobotDLSS: Sim-to-Real Rendering from Reference Images**|Xinyu Zhang et.al.|[2612.14021v1](http://arxiv.org/abs/2612.14021v1)|[link](https://github.com/allenai/RobotDLSS)|[🤗👍2](https://huggingface.co/papers/2612.14021) [αX↑13](https://alphaxiv.org/abs/2612.14021)|
+|**2026-12-08**|**RobotDLSS: Sim-to-Real Rendering from Reference Images**|Xinyu Zhang et.al.|[2612.14021v1](http://arxiv.org/abs/2612.14021v1)|[link](https://github.com/allenai/RobotDLSS)|[🤗👍3](https://huggingface.co/papers/2612.14021) [αX↑13](https://alphaxiv.org/abs/2612.14021)|
 |**2026-12-08**|**Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models**|Byungjun Kim et.al.|[2612.13701v1](http://arxiv.org/abs/2612.13701v1)|[link](https://github.com/twin-in-the-loop/twin-in-the-loop)|[αX↑2](https://alphaxiv.org/abs/2612.13701)|
 |**2026-12-08**|**CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation**|Hangtian Hu et.al.|[2612.13474v1](http://arxiv.org/abs/2612.13474v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.13474)|
 |**2026-12-08**|**Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents**|Yunze Liu et.al.|[2612.13193v1](http://arxiv.org/abs/2612.13193v1)|null|[αX↑20](https://alphaxiv.org/abs/2612.13193)|
@@ -424,6 +424,7 @@
 |**2026-09-19**|**"Dear LLaVA, Please Drive": A Depth-Aware Vision-Language Agent for Closed-Loop Robotic Control**|Sebastian Berger et.al.|[2609.22925v1](http://arxiv.org/abs/2609.22925v1)|null|[αX↑2](https://alphaxiv.org/abs/2609.22925)|
 |**2026-09-18**|**KnowDemo: Knowledge-Guided Robot Demonstration Generation from Human Videos**|Zhiyuan Gao et.al.|[2609.21229v1](http://arxiv.org/abs/2609.21229v1)|null|[αX↑0](https://alphaxiv.org/abs/2609.21229)|
 |**2026-10-05**|**DEXTERA: From a Single Image to Deployable Dexterous Manipulation via Real-to-Sim-to-Real**|Jin Wu et.al.|[2609.21045v2](http://arxiv.org/abs/2609.21045v2)|null|[αX↑10](https://alphaxiv.org/abs/2609.21045)|
+|**2026-09-16**|**Track, Articulate, Act: Generating Articulation from Casual Human Videos**|Jiaming Zhang et.al.|[2609.19119v1](http://arxiv.org/abs/2609.19119v1)|[link](https://github.com/brains-bots-n-behavior/track-articulate-act)|[αX↑12](https://alphaxiv.org/abs/2609.19119)|
 |**2026-09-16**|**TacBPM: A Tactile-conditioned Behavior Prior Model for Dexterous Reorientation**|Jie Yin et.al.|[2609.18174v1](http://arxiv.org/abs/2609.18174v1)|null|[αX↑13](https://alphaxiv.org/abs/2609.18174)|
 |**2026-09-15**|**Adaptive-MHE : A Sampling-Based Adaptive MPC for Legged Loco-Manipulation via Moving Horizon Estimation**|Hossein Keshavarz et.al.|[2609.17832v1](http://arxiv.org/abs/2609.17832v1)|null|[αX↑1](https://alphaxiv.org/abs/2609.17832)|
 |**2026-09-12**|**Learning In-Hand Object Reaching to General 6D Poses**|Junxiao Lin et.al.|[2609.13761v1](http://arxiv.org/abs/2609.13761v1)|null|[αX↑11](https://alphaxiv.org/abs/2609.13761)|
@@ -450,6 +451,7 @@
 |**2026-10-08**|**Recover, Discover, Plan: Learning Skills and Concepts from Robot Failures**|Bowen Li et.al.|[2606.18328v2](http://arxiv.org/abs/2606.18328v2)|null|[αX↑17](https://alphaxiv.org/abs/2606.18328)|
 |**2026-06-11**|**Mana: Dexterous Manipulation of Articulated Tools**|Zhao-Heng Yin et.al.|[2606.13677v1](http://arxiv.org/abs/2606.13677v1)|null|[αX↑47](https://alphaxiv.org/abs/2606.13677)|
 |**2026-11-02**|**DuoBench: A Reproducible Benchmark for Bimanual Manipulation in Simulation and the Real World**|Tobias Jülg et.al.|[2606.11901v2](http://arxiv.org/abs/2606.11901v2)|[link](https://github.com/RobotControlStack/rcs_duobench)|[αX↑13](https://alphaxiv.org/abs/2606.11901)|
+|**2026-06-08**|**ReCoVLA: VLM-Guided Reward Compilation for Failure Recovery in Vision-Language-Action Policies**|Haodi Hu et.al.|[2606.09630v1](http://arxiv.org/abs/2606.09630v1)|null|[αX↑20](https://alphaxiv.org/abs/2606.09630)|
 |**2026-06-03**|**GRAIL: Generating Humanoid Loco-Manipulation from 3D Assets and Video Priors**|Tianyi Xie et.al.|[2606.05160v1](http://arxiv.org/abs/2606.05160v1)|[link](https://github.com/NVlabs/GRAIL)|[🤗👍8](https://huggingface.co/papers/2606.05160) [αX↑64](https://alphaxiv.org/abs/2606.05160)|
 |**2026-06-13**|**WAM-Nav: Asymmetric Latent World-Action Modeling for Unified Visual Navigation**|Ning Yang et.al.|[2606.04907v2](http://arxiv.org/abs/2606.04907v2)|null|[αX↑27](https://alphaxiv.org/abs/2606.04907)|
 |**2026-04-13**|**DexWorldModel: Causal Latent World Modeling towards Automated Learning of Embodied Tasks**|Yueci Deng et.al.|[2604.16484v1](http://arxiv.org/abs/2604.16484v1)|null|[αX↑13](https://alphaxiv.org/abs/2604.16484)|
@@ -457,6 +459,7 @@
 |**2026-04-13**|**ViserDex: Visual Sim-to-Real for Robust Dexterous In-hand Reorientation**|Arjun Bhardwaj et.al.|[2604.11138v1](http://arxiv.org/abs/2604.11138v1)|null|[αX↑0](https://alphaxiv.org/abs/2604.11138)|
 |**2026-04-10**|**SIM1: Physics-Aligned Simulator as Zero-Shot Data Scaler in Deformable Worlds**|Yunsong Zhou et.al.|[2604.08544v2](http://arxiv.org/abs/2604.08544v2)|[link](https://github.com/InternRobotics/SIM1)|[🤗👍16](https://huggingface.co/papers/2604.08544) [αX↑27](https://alphaxiv.org/abs/2604.08544)|
 |**2026-09-09**|**Sumo: Dynamic and Generalizable Whole-Body Loco-Manipulation**|John Z. Zhang et.al.|[2604.08508v3](http://arxiv.org/abs/2604.08508v3)|[link](https://github.com/rai-opensource/sumo)|[αX↑20](https://alphaxiv.org/abs/2604.08508)|
+|**2026-04-08**|**Precise Aggressive Aerial Maneuvers with Sensorimotor Policies**|Tianyue Wu et.al.|[2604.05828v2](http://arxiv.org/abs/2604.05828v2)|null|[αX↑14](https://alphaxiv.org/abs/2604.05828)|
 |**2026-05-15**|**FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control**|Donghu Kim et.al.|[2604.04539v2](http://arxiv.org/abs/2604.04539v2)|[link](https://github.com/Holiday-Robot/FlashSAC)|[αX↑61](https://alphaxiv.org/abs/2604.04539)|
 |**2026-07-02**|**CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation**|Letian Fu et.al.|[2603.22435v2](http://arxiv.org/abs/2603.22435v2)|null|[αX↑121](https://alphaxiv.org/abs/2603.22435)|
 |**2026-03-13**|**Learning Athletic Humanoid Tennis Skills from Imperfect Human Motion Data**|Zhikai Zhang et.al.|[2603.12686v1](http://arxiv.org/abs/2603.12686v1)|[link](https://github.com/GalaxyGeneralRobotics/LATENT)|[αX↑51](https://alphaxiv.org/abs/2603.12686)|
@@ -469,6 +472,7 @@
 |**2026-02-20**|**CLOT: Closed-Loop Global Motion Tracking for Whole-Body Humanoid Teleoperation**|Tengjie Zhu et.al.|[2602.15060v2](http://arxiv.org/abs/2602.15060v2)|[link](https://github.com/google/nerfies)|[αX↑21](https://alphaxiv.org/abs/2602.15060)|
 |**2026-02-12**|**Humanoid Manipulation Interface: Humanoid Whole-Body Manipulation from Robot-Free Demonstrations**|Ruiqian Nai et.al.|[2602.06643v2](http://arxiv.org/abs/2602.06643v2)|null|[αX↑56](https://alphaxiv.org/abs/2602.06643)|
 |**2026-06-01**|**AGILE: Hand-Object Interaction Reconstruction from Video via Agentic Generation**|Jin-Chuan Shi et.al.|[2602.04672v4](http://arxiv.org/abs/2602.04672v4)|[link](https://github.com/francoischalifour/medium-zoom)|[αX↑27](https://alphaxiv.org/abs/2602.04672)|
+|**2026-07-18**|**SoMA: A Real-to-Sim Neural Simulator for Robotic Soft-body Manipulation**|Mu Huang et.al.|[2602.02402v2](http://arxiv.org/abs/2602.02402v2)|[link](https://github.com/Wrioste/SoMA)|[🤗👍32](https://huggingface.co/papers/2602.02402) [αX↑11](https://alphaxiv.org/abs/2602.02402)|
 |**2026-01-23**|**Collision-Free Humanoid Traversal in Cluttered Indoor Scenes**|Han Xue et.al.|[2601.16035v2](http://arxiv.org/abs/2601.16035v2)|[link](https://github.com/GalaxyGeneralRobotics/Click-and-Traverse)|[αX↑43](https://alphaxiv.org/abs/2601.16035)|
 |**2026-09-07**|**Agile and Generalized Legged Locomotion via Attention-Based Neural Map Encoding**|Chong Zhang et.al.|[2601.08485v3](http://arxiv.org/abs/2601.08485v3)|[link](https://github.com/Kitjesen/ame2)|[αX↑45](https://alphaxiv.org/abs/2601.08485)|
 |**2026-01-09**|**Closing the Reality Gap: Zero-Shot Sim-to-Real Deployment for Dexterous Force-Based Grasping and Manipulation**|Zhe Zhao et.al.|[2601.02778v2](http://arxiv.org/abs/2601.02778v2)|null|[αX↑31](https://alphaxiv.org/abs/2601.02778)|

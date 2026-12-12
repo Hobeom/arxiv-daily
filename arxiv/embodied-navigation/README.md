@@ -1,6 +1,6 @@
 ## Embodied Navigation & Driving
 
-### Updated on 2026.12.11
+### Updated on 2026.12.12
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -518,9 +518,11 @@
 |**2026-06-13**|**CausalDrive: Real-time Causal World Models for Autonomous Driving**|Tianyi Yan et.al.|[2606.15341v1](http://arxiv.org/abs/2606.15341v1)|null|[αX↑37](https://alphaxiv.org/abs/2606.15341)|
 |**2026-06-05**|**Think Like a Pilot: Fine-Grained Long-Horizon UAV Navigation**|Xiangyi Zheng et.al.|[2606.06836v1](http://arxiv.org/abs/2606.06836v1)|[link](https://github.com/buaa-colalab/FLIGHT)|[αX↑12](https://alphaxiv.org/abs/2606.06836)|
 |**2026-06-09**|**Discrete-WAM: Unified Discrete Vision-Action Token Editing for World-Policy Learning**|Ziyang Yao et.al.|[2606.05645v2](http://arxiv.org/abs/2606.05645v2)|null|[🤗👍2](https://huggingface.co/papers/2606.05645) [αX↑31](https://alphaxiv.org/abs/2606.05645)|
+|**2026-06-02**|**GN0: Toward a Unified Paradigm for Generation, Evaluation, and Policy Learning in Visual-Language Navigation**|Xinhai Li et.al.|[2606.03682v1](http://arxiv.org/abs/2606.03682v1)|null|[αX↑17](https://alphaxiv.org/abs/2606.03682)|
 |**2026-11-12**|**NVIDIA OmniDreams: Real-Time Generative World Model for Closed-Loop Autonomous Vehicle Simulation**|Aarti Basant et.al.|[2606.03159v4](http://arxiv.org/abs/2606.03159v4)|[link](https://github.com/nv-tlabs/omni-dreams)|[🤗👍23](https://huggingface.co/papers/2606.03159) [αX↑90](https://alphaxiv.org/abs/2606.03159)|
 |**2026-05-31**|**Towards Interactive Video World Modeling: Frontiers, Challenges, Benchmarks, and Future Trends**|Jiuming Liu et.al.|[2606.01164v1](http://arxiv.org/abs/2606.01164v1)|[link](https://github.com/liujiuming123/Awesome-Interactive-World-Model)|[αX↑28](https://alphaxiv.org/abs/2606.01164)|
 |**2026-10-06**|**StressDream: Steering Video World Models for Robust Policy Evaluation and Improvement**|Junwon Seo et.al.|[2606.00267v2](http://arxiv.org/abs/2606.00267v2)|[link](https://github.com/CMU-IntentLab/StressDream)|[🤗👍2](https://huggingface.co/papers/2606.00267) [αX↑16](https://alphaxiv.org/abs/2606.00267)|
+|**2026-05-25**|**Bridging the 2D-3D Gap: A Hierarchical Semantic-Geometric Map for Vision Language Navigation**|Kailing Li et.al.|[2606.00095v1](http://arxiv.org/abs/2606.00095v1)|[link](https://github.com/Teacher-Tom/HSGM_public)|[αX↑12](https://alphaxiv.org/abs/2606.00095)|
 |**2026-05-29**|**nuReasoning: A Reasoning-Centric Dataset and Benchmark for Long-Tail Autonomous Driving**|Zhiyu Huang et.al.|[2605.31572v1](http://arxiv.org/abs/2605.31572v1)|null|[αX↑38](https://alphaxiv.org/abs/2605.31572)|
 |**2026-05-27**|**DriveWAM: Video Generative Priors Enable Scalable World-Action Modeling for Autonomous Driving**|Chen Shi et.al.|[2605.28544v1](http://arxiv.org/abs/2605.28544v1)|null|[αX↑42](https://alphaxiv.org/abs/2605.28544)|
 |**2026-05-26**|**Uni-LaViRA: Language-Vision-Robot Actions Translation for Unified Embodied Navigation**|Hongyu Ding et.al.|[2605.27582v1](http://arxiv.org/abs/2605.27582v1)|null|[αX↑15](https://alphaxiv.org/abs/2605.27582)|
@@ -542,6 +544,7 @@
 |**2026-03-31**|**SparseDriveV2: Scoring is All You Need for End-to-End Autonomous Driving**|Wenchao Sun et.al.|[2603.29163v1](http://arxiv.org/abs/2603.29163v1)|[link](https://github.com/swc-17/SparseDriveV2)|[αX↑62](https://alphaxiv.org/abs/2603.29163)|
 |**2026-07-04**|**Video Generation Models as World Models: Efficient Paradigms, Architectures and Algorithms**|Muyang He et.al.|[2603.28489v3](http://arxiv.org/abs/2603.28489v3)|[link](https://github.com/Isaachhh/Efficient-VWM-Survey)|[🤗👍30](https://huggingface.co/papers/2603.28489) [αX↑50](https://alphaxiv.org/abs/2603.28489)|
 |**2026-03-30**|**$AutoDrive\text{-}P^3$ : Unified Chain of Perception-Prediction-Planning Thought via Reinforcement Fine-Tuning**|Yuqi Ye et.al.|[2603.28116v1](http://arxiv.org/abs/2603.28116v1)|[link](https://github.com/haha-yuki-haha/AutoDrive-P3)|[αX↑23](https://alphaxiv.org/abs/2603.28116)|
+|**2026-04-22**|**CARLA-Air: Fly Drones Inside a CARLA World -- A Unified Infrastructure for Air-Ground Embodied Intelligence**|Tianle Zeng et.al.|[2603.28032v2](http://arxiv.org/abs/2603.28032v2)|[link](https://github.com/louiszengCN/CarlaAir)|[🤗👍340](https://huggingface.co/papers/2603.28032) [αX↑31](https://alphaxiv.org/abs/2603.28032)|
 |**2026-04-01**|**DreamerAD: Efficient Reinforcement Learning via Latent World Model for Autonomous Driving**|Pengxuan Yang et.al.|[2603.24587v2](http://arxiv.org/abs/2603.24587v2)|null|[αX↑44](https://alphaxiv.org/abs/2603.24587)|
 |**2026-10-18**|**Latent-WAM: Latent World Action Modeling for End-to-End Autonomous Driving**|Linbo Wang et.al.|[2603.24581v2](http://arxiv.org/abs/2603.24581v2)|[link](https://github.com/yukki555/Latent-WAM)|[αX↑68](https://alphaxiv.org/abs/2603.24581)|
 |**2026-03-16**|**Bridging Scene Generation and Planning: Driving with World Model via Unifying Vision and Motion Representation**|Xingtai Gui et.al.|[2603.14948v1](http://arxiv.org/abs/2603.14948v1)|[link](https://github.com/TabGuigui/WorldDrive)|[αX↑25](https://alphaxiv.org/abs/2603.14948)|
@@ -549,6 +552,7 @@
 |**2026-02-25**|**MindDriver: Introducing Progressive Multimodal Reasoning for Autonomous Driving**|Lingjun Zhang et.al.|[2602.21952v1](http://arxiv.org/abs/2602.21952v1)|[link](https://github.com/hotdogcheesewhite/MindDriver)|[αX↑20](https://alphaxiv.org/abs/2602.21952)|
 |**2026-02-24**|**VGGDrive: Empowering Vision-Language Models with Cross-View Geometric Grounding for Autonomous Driving**|Jie Wang et.al.|[2602.20794v1](http://arxiv.org/abs/2602.20794v1)|[link](https://github.com/WJ-CV/VGGDrive)|[αX↑46](https://alphaxiv.org/abs/2602.20794)|
 |**2026-03-26**|**MeanFuser: Fast One-Step Multi-Modal Trajectory Generation and Adaptive Reconstruction via MeanFlow for End-to-End Autonomous Driving**|Junli Wang et.al.|[2602.20060v2](http://arxiv.org/abs/2602.20060v2)|[link](https://github.com/wjl2244/MeanFuser)|[αX↑34](https://alphaxiv.org/abs/2602.20060)|
+|**2026-02-11**|**ResWorld: Temporal Residual World Model for End-to-End Autonomous Driving**|Jinqing Zhang et.al.|[2602.10884v1](http://arxiv.org/abs/2602.10884v1)|[link](https://github.com/mengtan00/ResWorld.git)|[αX↑11](https://alphaxiv.org/abs/2602.10884)|
 |**2026-02-05**|**Sparse Video Generation Propels Real-World Beyond-the-View Vision-Language Navigation**|Hai Zhang et.al.|[2602.05827v1](http://arxiv.org/abs/2602.05827v1)|[link](https://github.com/opendrivelab/sparsevideonav)|[🤗👍17](https://huggingface.co/papers/2602.05827) [αX↑24](https://alphaxiv.org/abs/2602.05827)|
 |**2026-07-02**|**Drive-JEPA: Video JEPA Meets Multimodal Trajectory Distillation for End-to-End Driving**|Linhan Wang et.al.|[2601.22032v2](http://arxiv.org/abs/2601.22032v2)|[link](https://github.com/linhanwang/Drive-JEPA)|[🤗👍3](https://huggingface.co/papers/2601.22032) [αX↑81](https://alphaxiv.org/abs/2601.22032)|
 |**2026-01-25**|**Masked Depth Modeling for Spatial Perception**|Bin Tan et.al.|[2601.17895v1](http://arxiv.org/abs/2601.17895v1)|[link](https://github.com/Robbyant/lingbot-depth)|[🤗👍26](https://huggingface.co/papers/2601.17895) [αX↑95](https://alphaxiv.org/abs/2601.17895)|
