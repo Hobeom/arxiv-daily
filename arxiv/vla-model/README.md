@@ -1,12 +1,12 @@
 ## Vision Language Action Model
 
-### Updated on 2026.12.12
+### Updated on 2026.12.13
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
 |**2026-12-10**|**Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation**|Le Liu et.al.|[2612.17206v1](http://arxiv.org/abs/2612.17206v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17206)|
 |**2026-12-10**|**DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models**|Diyuan Hou et.al.|[2612.17024v1](http://arxiv.org/abs/2612.17024v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17024)|
-|**2026-12-10**|**MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos**|Weiyu Zhao et.al.|[2612.16918v1](http://arxiv.org/abs/2612.16918v1)|[link](https://github.com/Weiyu0726/MiDiVLA)|[🤗👍35](https://huggingface.co/papers/2612.16918) [αX↑0](https://alphaxiv.org/abs/2612.16918)|
+|**2026-12-10**|**MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos**|Weiyu Zhao et.al.|[2612.16918v1](http://arxiv.org/abs/2612.16918v1)|[link](https://github.com/Weiyu0726/MiDiVLA)|[🤗👍35](https://huggingface.co/papers/2612.16918) [αX↑1](https://alphaxiv.org/abs/2612.16918)|
 |**2026-12-10**|**Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control**|Yeonseok Lee et.al.|[2612.16461v1](http://arxiv.org/abs/2612.16461v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16461)|
 |**2026-12-10**|**FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models**|Shenli Zheng et.al.|[2612.16444v1](http://arxiv.org/abs/2612.16444v1)|[link](https://github.com/leoboynju/focalroute)|[αX↑0](https://alphaxiv.org/abs/2612.16444)|
 |**2026-12-10**|**GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models**|Haijier Chen et.al.|[2612.16438v1](http://arxiv.org/abs/2612.16438v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16438)|
@@ -16,17 +16,17 @@
 |**2026-12-10**|**Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models**|Sohyun An et.al.|[2612.15996v1](http://arxiv.org/abs/2612.15996v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15996)|
 |**2026-12-09**|**Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models**|Fei Wang et.al.|[2612.15873v1](http://arxiv.org/abs/2612.15873v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15873)|
 |**2026-12-09**|**FoosBench: A Real-Robot Adversarial Benchmark**|Adidev Jhunjhunwala et.al.|[2612.15836v1](http://arxiv.org/abs/2612.15836v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15836)|
-|**2026-12-09**|**Efficient Real-World RL Post-Training in OOD Environments**|Fan Yang et.al.|[2612.15351v1](http://arxiv.org/abs/2612.15351v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15351)|
-|**2026-12-09**|**Steer-S1: Scaling World-Action Models via Steerability Pretraining**|Hanyang Yu et.al.|[2612.15277v1](http://arxiv.org/abs/2612.15277v1)|[link](https://github.com/hanyangyu1021/Steer-S1)|[🤗👍0](https://huggingface.co/papers/2612.15277) [αX↑1](https://alphaxiv.org/abs/2612.15277)|
+|**2026-12-09**|**Efficient Real-World RL Post-Training in OOD Environments**|Fan Yang et.al.|[2612.15351v1](http://arxiv.org/abs/2612.15351v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.15351)|
+|**2026-12-09**|**Steer-S1: Scaling World-Action Models via Steerability Pretraining**|Hanyang Yu et.al.|[2612.15277v1](http://arxiv.org/abs/2612.15277v1)|[link](https://github.com/hanyangyu1021/Steer-S1)|[🤗👍0](https://huggingface.co/papers/2612.15277) [αX↑2](https://alphaxiv.org/abs/2612.15277)|
 |**2026-12-09**|**GeoAuto: Output-Level Geometry Supervision for Driving VLAs**|Feng Qiao et.al.|[2612.15210v1](http://arxiv.org/abs/2612.15210v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15210)|
 |**2026-12-09**|**PRESAGE: Predictive RErouting for Safe Action GEneration**|Gabriel Peixoto de Carvalho et.al.|[2612.14886v1](http://arxiv.org/abs/2612.14886v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14886)|
-|**2026-12-09**|**FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models**|Andrey Moskalenko et.al.|[2612.14847v1](http://arxiv.org/abs/2612.14847v1)|[link](https://github.com/emb-ai/FairACT)|[αX↑0](https://alphaxiv.org/abs/2612.14847)|
+|**2026-12-09**|**FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models**|Andrey Moskalenko et.al.|[2612.14847v1](http://arxiv.org/abs/2612.14847v1)|[link](https://github.com/emb-ai/FairACT)|[αX↑1](https://alphaxiv.org/abs/2612.14847)|
 |**2026-12-09**|**FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation**|Zizhe Wang et.al.|[2612.14717v1](http://arxiv.org/abs/2612.14717v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14717)|
 |**2026-12-09**|**GeoAct: Explicit Geometric Action Decoding for Vision-Language-Action Models**|Jiahui Zhang et.al.|[2612.14599v1](http://arxiv.org/abs/2612.14599v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14599)|
-|**2026-12-09**|**InteractVLA: Self-Improving Autonomous Driving through Imagined Interaction**|Pin Tang et.al.|[2612.14504v1](http://arxiv.org/abs/2612.14504v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14504)|
+|**2026-12-09**|**InteractVLA: Self-Improving Autonomous Driving through Imagined Interaction**|Pin Tang et.al.|[2612.14504v1](http://arxiv.org/abs/2612.14504v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.14504)|
 |**2026-12-09**|**Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation**|Jiacong Zhou et.al.|[2612.14495v1](http://arxiv.org/abs/2612.14495v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14495)|
-|**2026-12-09**|**Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers**|Linglin Jing et.al.|[2612.14407v1](http://arxiv.org/abs/2612.14407v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14407)|
-|**2026-12-09**|**Dataset as Policy: Generalizing Dexterity through Agentic Composition**|Jingliang Li et.al.|[2612.14378v1](http://arxiv.org/abs/2612.14378v1)|[link](https://github.com/Lorenzo-0-0/DaP)|[αX↑4](https://alphaxiv.org/abs/2612.14378)|
+|**2026-12-09**|**Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers**|Linglin Jing et.al.|[2612.14407v1](http://arxiv.org/abs/2612.14407v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.14407)|
+|**2026-12-09**|**Dataset as Policy: Generalizing Dexterity through Agentic Composition**|Jingliang Li et.al.|[2612.14378v1](http://arxiv.org/abs/2612.14378v1)|[link](https://github.com/Lorenzo-0-0/DaP)|[αX↑16](https://alphaxiv.org/abs/2612.14378)|
 |**2026-12-09**|**RayWrist: Geometry-Guided Wrist-Token Completion for Frozen Vision-Language-Action Models**|Seunghun Baek et.al.|[2612.14342v1](http://arxiv.org/abs/2612.14342v1)|[link](https://github.com/seunghub/RayWrist-page)|[αX↑1](https://alphaxiv.org/abs/2612.14342)|
 |**2026-12-09**|**Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model**|Xin Liu et.al.|[2612.14139v1](http://arxiv.org/abs/2612.14139v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14139)|
 |**2026-12-08**|**GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models**|Kumar Manas et.al.|[2612.14078v1](http://arxiv.org/abs/2612.14078v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14078)|
@@ -41,11 +41,11 @@
 |**2026-12-08**|**Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models**|Xinying Yi et.al.|[2612.12304v1](http://arxiv.org/abs/2612.12304v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.12304)|
 |**2026-12-07**|**WrenchVLA: Learning Direct Wrench Control from Motion Demonstrations**|Yannik Blei et.al.|[2612.12116v1](http://arxiv.org/abs/2612.12116v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.12116)|
 |**2026-12-07**|**Fully On-Board: Real-Time Multimodal VLA Navigation on Embedded Hardware**|Peter Böhm et.al.|[2612.12066v1](http://arxiv.org/abs/2612.12066v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.12066)|
-|**2026-12-07**|**Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving**|Arash Akbari et.al.|[2612.12009v1](http://arxiv.org/abs/2612.12009v1)|[link](https://github.com/GlanceDrive/...)|[αX↑2](https://alphaxiv.org/abs/2612.12009)|
+|**2026-12-07**|**Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving**|Arash Akbari et.al.|[2612.12009v1](http://arxiv.org/abs/2612.12009v1)|[link](https://github.com/GlanceDrive/...)|[αX↑3](https://alphaxiv.org/abs/2612.12009)|
 |**2026-12-07**|**PhysQuant: A Study of Quantitative Physical Understanding, Control, and Planning in Vision-Language-Action Models**|Phu Loc Nguyen et.al.|[2612.11964v1](http://arxiv.org/abs/2612.11964v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.11964)|
 |**2026-12-07**|**SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation**|Bin Wang et.al.|[2612.11628v1](http://arxiv.org/abs/2612.11628v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.11628)|
 |**2026-12-07**|**GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation**|Yohan Abeysinghe et.al.|[2612.11564v1](http://arxiv.org/abs/2612.11564v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.11564)|
-|**2026-12-07**|**Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World**|Kuangji Zuo et.al.|[2612.11498v1](http://arxiv.org/abs/2612.11498v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.11498)|
+|**2026-12-07**|**Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World**|Kuangji Zuo et.al.|[2612.11498v1](http://arxiv.org/abs/2612.11498v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.11498)|
 |**2026-12-07**|**From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics**|Yanzhuo Fu et.al.|[2612.11385v1](http://arxiv.org/abs/2612.11385v1)|[link](https://github.com/Victor287-gif/IAG)|[αX↑0](https://alphaxiv.org/abs/2612.11385)|
 |**2026-12-07**|**AnyWM: One World Model Reads Any VLA's Trajectory to Anticipate Hidden Motion**|Chongkei Chang et.al.|[2612.11135v1](http://arxiv.org/abs/2612.11135v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.11135)|
 |**2026-12-07**|**ActionTTT: Geometry-Grounded Test-Time Training for Driving Action Models**|YiZhan Qu et.al.|[2612.11112v1](http://arxiv.org/abs/2612.11112v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.11112)|

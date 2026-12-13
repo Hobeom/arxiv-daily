@@ -1,10 +1,10 @@
 ## Embodied Navigation & Driving
 
-### Updated on 2026.12.12
+### Updated on 2026.12.13
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
-|**2026-12-10**|**Boosting Driving World Models with LiDAR Supervision**|Stéphane Eilles-Chan Way et.al.|[2612.17126v1](http://arxiv.org/abs/2612.17126v1)|[link](https://github.com/stephecw/JoLI)|[αX↑0](https://alphaxiv.org/abs/2612.17126)|
+|**2026-12-10**|**Boosting Driving World Models with LiDAR Supervision**|Stéphane Eilles-Chan Way et.al.|[2612.17126v1](http://arxiv.org/abs/2612.17126v1)|[link](https://github.com/stephecw/JoLI)|[αX↑1](https://alphaxiv.org/abs/2612.17126)|
 |**2026-12-10**|**SL-MAP: Leveraging Subjective Logic for Hierarchical HD Map Assessment in Autonomous Driving**|Stefan Orf et.al.|[2612.16599v1](http://arxiv.org/abs/2612.16599v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16599)|
 |**2026-12-10**|**Adaptive Fast-Slow UAV Navigation with Scene Complexity Awareness**|Feinan Cheng et.al.|[2612.16456v1](http://arxiv.org/abs/2612.16456v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16456)|
 |**2026-12-10**|**DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing**|Zirui Li et.al.|[2612.16385v1](http://arxiv.org/abs/2612.16385v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.16385)|
@@ -14,7 +14,7 @@
 |**2026-12-09**|**GeoAuto: Output-Level Geometry Supervision for Driving VLAs**|Feng Qiao et.al.|[2612.15210v1](http://arxiv.org/abs/2612.15210v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15210)|
 |**2026-12-09**|**See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving**|Ying Yuan et.al.|[2612.14725v1](http://arxiv.org/abs/2612.14725v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14725)|
 |**2026-12-09**|**SRCE: Sensor-Relative Context Encoding for Ultra-Sparse LiDAR Object Detection**|Xin Zhao et.al.|[2612.14576v1](http://arxiv.org/abs/2612.14576v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14576)|
-|**2026-12-09**|**InteractVLA: Self-Improving Autonomous Driving through Imagined Interaction**|Pin Tang et.al.|[2612.14504v1](http://arxiv.org/abs/2612.14504v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14504)|
+|**2026-12-09**|**InteractVLA: Self-Improving Autonomous Driving through Imagined Interaction**|Pin Tang et.al.|[2612.14504v1](http://arxiv.org/abs/2612.14504v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.14504)|
 |**2026-12-09**|**PRUDENT-Nav: A Deliberative Harness for Reliable Lifelong Embodied Navigation**|Mingjie Han et.al.|[2612.14496v1](http://arxiv.org/abs/2612.14496v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14496)|
 |**2026-12-10**|**R2V-LiDARGen: Cross-Embodiment LiDAR Generation from Roadside Infrastructure to Vehicles**|Runyi Huang et.al.|[2612.14275v2](http://arxiv.org/abs/2612.14275v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.14275)|
 |**2026-12-09**|**Autonomous Driving as Physical AI Coach for High-Performance Driving**|Makoto Suminaka et.al.|[2612.14212v1](http://arxiv.org/abs/2612.14212v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14212)|
@@ -31,7 +31,7 @@
 |**2026-12-07**|**Lane Detection and Tracking Datasets: Efficient Investigation and New Measurement by a Novel "Dataset Scenario Detector" Application**|Hossein Maghsoumi et.al.|[2612.12175v1](http://arxiv.org/abs/2612.12175v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.12175)|
 |**2026-12-07**|**AGT: Amodal 4D Reconstruction from Obstructed Driving Videos**|Bodong Bi et.al.|[2612.12136v1](http://arxiv.org/abs/2612.12136v1)|[link](https://github.com/phai-lab/AGT)|[αX↑0](https://alphaxiv.org/abs/2612.12136)|
 |**2026-12-09**|**FireNav: A Physics-Grounded Benchmark for Cooperative Multi-Agent Navigation in Dynamic Indoor Fire Environments**|Shengding Liu et.al.|[2612.12106v2](http://arxiv.org/abs/2612.12106v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.12106)|
-|**2026-12-07**|**Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving**|Arash Akbari et.al.|[2612.12009v1](http://arxiv.org/abs/2612.12009v1)|[link](https://github.com/GlanceDrive/...)|[αX↑2](https://alphaxiv.org/abs/2612.12009)|
+|**2026-12-07**|**Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving**|Arash Akbari et.al.|[2612.12009v1](http://arxiv.org/abs/2612.12009v1)|[link](https://github.com/GlanceDrive/...)|[αX↑3](https://alphaxiv.org/abs/2612.12009)|
 |**2026-12-07**|**STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory**|Guangdao Zhu et.al.|[2612.11683v1](http://arxiv.org/abs/2612.11683v1)|[link](https://github.com/iLearn-Lab/NeurIPS26-STEMFly)|[αX↑0](https://alphaxiv.org/abs/2612.11683)|
 |**2026-12-07**|**GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation**|Yohan Abeysinghe et.al.|[2612.11564v1](http://arxiv.org/abs/2612.11564v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.11564)|
 |**2026-12-07**|**PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations**|Guohao Peng et.al.|[2612.11085v1](http://arxiv.org/abs/2612.11085v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.11085)|
@@ -42,7 +42,7 @@
 |**2026-12-07**|**RoadSplat: Feed-forward Road Surface Reconstruction with Meshgrid Gaussian**|Dahang Huang et.al.|[2612.10383v1](http://arxiv.org/abs/2612.10383v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.10383)|
 |**2026-12-07**|**Counterfactual Reward Learning for Autonomous Driving**|Eray Çakar et.al.|[2612.10382v1](http://arxiv.org/abs/2612.10382v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.10382)|
 |**2026-12-07**|**RAMACoBench: A Real-Time Asynchronous Closed-Loop Benchmark for Autonomous Driving under Realistic Temporal Constraints**|Shunyao Zhang et.al.|[2612.10347v1](http://arxiv.org/abs/2612.10347v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.10347)|
-|**2026-12-07**|**PAGen: Policy-Aware Agentic 3D Scene Generation for Embodied Navigation**|Jinpeng Xue et.al.|[2612.10313v1](http://arxiv.org/abs/2612.10313v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.10313)|
+|**2026-12-07**|**PAGen: Policy-Aware Agentic 3D Scene Generation for Embodied Navigation**|Jinpeng Xue et.al.|[2612.10313v1](http://arxiv.org/abs/2612.10313v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.10313)|
 |**2026-12-07**|**Temporally Enhanced Global 3D Human Pose Estimation from Radar Point Clouds**|Dohee Cho et.al.|[2612.10279v1](http://arxiv.org/abs/2612.10279v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.10279)|
 |**2026-12-06**|**Lord of the Rigs: One Tokenizer to Drive Them All**|Nicolas Sereyjol-Garros et.al.|[2612.09726v1](http://arxiv.org/abs/2612.09726v1)|[link](https://github.com/valeoai/lord)|[αX↑1](https://alphaxiv.org/abs/2612.09726)|
 |**2026-12-06**|**Despa: Resolving Spatial Collapse in VLMs via Depth-Grounded Geometry**|Yujing Lou et.al.|[2612.09691v1](http://arxiv.org/abs/2612.09691v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.09691)|
@@ -80,7 +80,7 @@
 |**2026-12-05**|**STAR: Seeing Through Any Rig for Camera-to-LiDAR Rectification**|Zishen Wang et.al.|[2612.03675v2](http://arxiv.org/abs/2612.03675v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.03675)|
 |**2026-12-02**|**PACR: Physics-Aware Constraint Regularization for Bridging the Planning-to-Execution Gap in End-to-End Autonomous Driving**|Zhuding Liang et.al.|[2612.03194v1](http://arxiv.org/abs/2612.03194v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.03194)|
 |**2026-12-02**|**CrashTransfer: Evaluating Autonomous Vehicle Safety with Dashcam Crash-Conditioned World Models**|Kensuke Nakamura et.al.|[2612.03058v1](http://arxiv.org/abs/2612.03058v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.03058)|
-|**2026-12-02**|**AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment**|Peng Xu et.al.|[2612.03001v1](http://arxiv.org/abs/2612.03001v1)|[link](https://github.com/XuPeng23/AeroVLA)|[αX↑2](https://alphaxiv.org/abs/2612.03001)|
+|**2026-12-02**|**AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment**|Peng Xu et.al.|[2612.03001v1](http://arxiv.org/abs/2612.03001v1)|[link](https://github.com/XuPeng23/AeroVLA)|[αX↑3](https://alphaxiv.org/abs/2612.03001)|
 |**2026-12-02**|**ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation**|Aathman Tharmasanthiran et.al.|[2612.02981v1](http://arxiv.org/abs/2612.02981v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.02981)|
 |**2026-12-02**|**ExRaGS: Explaining Radar Observations with Gaussian Splatting for Scene Reconstruction and Synthesis**|Shuocheng Yang et.al.|[2612.02961v1](http://arxiv.org/abs/2612.02961v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.02961)|
 |**2026-12-01**|**Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving**|Milan Ganai et.al.|[2612.02720v1](http://arxiv.org/abs/2612.02720v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.02720)|
