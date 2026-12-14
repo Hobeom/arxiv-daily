@@ -1,9 +1,14 @@
 ## Embodied Navigation & Driving
 
-### Updated on 2026.12.13
+### Updated on 2026.12.14
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-11**|**AnchorWorld: Spatially Controllable 3D World Generation via Optimal Transport**|Yinghao Li et.al.|[2612.18458v1](http://arxiv.org/abs/2612.18458v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18458)|
+|**2026-12-11**|**TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation**|Yuhan Xiao et.al.|[2612.18284v1](http://arxiv.org/abs/2612.18284v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18284)|
+|**2026-12-11**|**RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation**|Jiankun Peng et.al.|[2612.18229v1](http://arxiv.org/abs/2612.18229v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18229)|
+|**2026-12-11**|**Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving**|Deqing Liu et.al.|[2612.17955v1](http://arxiv.org/abs/2612.17955v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.17955)|
+|**2026-12-11**|**RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation**|Tung Phan-Minh et.al.|[2612.17894v1](http://arxiv.org/abs/2612.17894v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17894)|
 |**2026-12-10**|**Boosting Driving World Models with LiDAR Supervision**|Stéphane Eilles-Chan Way et.al.|[2612.17126v1](http://arxiv.org/abs/2612.17126v1)|[link](https://github.com/stephecw/JoLI)|[αX↑1](https://alphaxiv.org/abs/2612.17126)|
 |**2026-12-10**|**SL-MAP: Leveraging Subjective Logic for Hierarchical HD Map Assessment in Autonomous Driving**|Stefan Orf et.al.|[2612.16599v1](http://arxiv.org/abs/2612.16599v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16599)|
 |**2026-12-10**|**Adaptive Fast-Slow UAV Navigation with Scene Complexity Awareness**|Feinan Cheng et.al.|[2612.16456v1](http://arxiv.org/abs/2612.16456v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16456)|

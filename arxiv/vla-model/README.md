@@ -1,10 +1,19 @@
 ## Vision Language Action Model
 
-### Updated on 2026.12.13
+### Updated on 2026.12.14
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
-|**2026-12-10**|**Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation**|Le Liu et.al.|[2612.17206v1](http://arxiv.org/abs/2612.17206v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17206)|
+|**2026-12-11**|**ArcheOne-3D: Grounding Any 3D Object in the Wild**|Dingkang Liang et.al.|[2612.19038v1](http://arxiv.org/abs/2612.19038v1)|[link](https://github.com/ArcheOne-AI/ArcheOne-3D})|[αX↑0](https://alphaxiv.org/abs/2612.19038)|
+|**2026-12-11**|**PLAMI: Efficient Robot Agents for Long-Horizon Manipulation**|Sara Pieri et.al.|[2612.19034v1](http://arxiv.org/abs/2612.19034v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.19034)|
+|**2026-12-11**|**Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot**|Thinker Team et.al.|[2612.18668v1](http://arxiv.org/abs/2612.18668v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18668)|
+|**2026-12-11**|**Beyond Task Success in Language-Conditioned Robotics**|Margareta A. Kulcsar et.al.|[2612.18169v1](http://arxiv.org/abs/2612.18169v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18169)|
+|**2026-12-11**|**A Generalist via Latent Actions for Real-World Robot Manipulation**|Jung Min Lee et.al.|[2612.18079v1](http://arxiv.org/abs/2612.18079v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18079)|
+|**2026-12-11**|**MCL-VLA: Multiple Choice Driving with Vision-Language-Action Models**|Amaia Cardiel et.al.|[2612.17896v1](http://arxiv.org/abs/2612.17896v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17896)|
+|**2026-12-11**|**Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies**|Deng Liang et.al.|[2612.17870v1](http://arxiv.org/abs/2612.17870v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17870)|
+|**2026-12-10**|**Rethinking Exploration in Online RL with Diffusion-Based Robot Policies**|Zeeshan Khan et.al.|[2612.17766v1](http://arxiv.org/abs/2612.17766v1)|[link](https://github.com/zeeshank95/PACE-GRPO)|[αX↑0](https://alphaxiv.org/abs/2612.17766)|
+|**2026-12-10**|**NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation**|Jiahe Cao et.al.|[2612.17748v1](http://arxiv.org/abs/2612.17748v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17748)|
+|**2026-12-11**|**Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation**|Le Liu et.al.|[2612.17206v2](http://arxiv.org/abs/2612.17206v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.17206)|
 |**2026-12-10**|**DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models**|Diyuan Hou et.al.|[2612.17024v1](http://arxiv.org/abs/2612.17024v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17024)|
 |**2026-12-10**|**MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos**|Weiyu Zhao et.al.|[2612.16918v1](http://arxiv.org/abs/2612.16918v1)|[link](https://github.com/Weiyu0726/MiDiVLA)|[🤗👍35](https://huggingface.co/papers/2612.16918) [αX↑1](https://alphaxiv.org/abs/2612.16918)|
 |**2026-12-10**|**Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control**|Yeonseok Lee et.al.|[2612.16461v1](http://arxiv.org/abs/2612.16461v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16461)|

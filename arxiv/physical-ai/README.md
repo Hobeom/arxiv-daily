@@ -1,9 +1,16 @@
 ## Physical AI
 
-### Updated on 2026.12.13
+### Updated on 2026.12.14
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-11**|**Action-Conditioned Video World Model as a Generalist Robotic Data Platform**|Weiyang Jin et.al.|[2612.18985v1](http://arxiv.org/abs/2612.18985v1)|[link](https://github.com/WayneJin0918/Echo-RoboWorld)|[αX↑0](https://alphaxiv.org/abs/2612.18985)|
+|**2026-12-11**|**Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces**|Yixian Zhang et.al.|[2612.18627v1](http://arxiv.org/abs/2612.18627v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18627)|
+|**2026-12-11**|**EmbodiChain: Generative Simulation and Model Learning for Physical AI**|Yueci Deng et.al.|[2612.18550v1](http://arxiv.org/abs/2612.18550v1)|[link](https://github.com/DexForce/EmbodiChain)|[αX↑0](https://alphaxiv.org/abs/2612.18550)|
+|**2026-12-11**|**MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction**|Yifan Wu et.al.|[2612.18207v1](http://arxiv.org/abs/2612.18207v1)|[link](https://github.com/miro-dynamics/mirohand)|[αX↑0](https://alphaxiv.org/abs/2612.18207)|
+|**2026-12-11**|**A Generalist via Latent Actions for Real-World Robot Manipulation**|Jung Min Lee et.al.|[2612.18079v1](http://arxiv.org/abs/2612.18079v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18079)|
+|**2026-12-11**|**BoCon: An Extremely Low-Cost Universal Robot Teleoperation Framework**|Meilin Suo et.al.|[2612.17981v1](http://arxiv.org/abs/2612.17981v1)|[link](https://github.com/box2ai-robotics/bocon)|[αX↑0](https://alphaxiv.org/abs/2612.17981)|
+|**2026-12-10**|**Rethinking Exploration in Online RL with Diffusion-Based Robot Policies**|Zeeshan Khan et.al.|[2612.17766v1](http://arxiv.org/abs/2612.17766v1)|[link](https://github.com/zeeshank95/PACE-GRPO)|[αX↑0](https://alphaxiv.org/abs/2612.17766)|
 |**2026-12-10**|**Weight Space Misfolding**|Chris von Csefalvay et.al.|[2612.17230v1](http://arxiv.org/abs/2612.17230v1)|[link](https://github.com/jcartu/wsp-quant-toolkit)|[αX↑2](https://alphaxiv.org/abs/2612.17230)|
 |**2026-12-10**|**3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications**|Junwei He et.al.|[2612.17181v1](http://arxiv.org/abs/2612.17181v1)|[link](https://github.com/Halley-Lab/Awesome-3D-Coding)|[🤗👍118](https://huggingface.co/papers/2612.17181) [αX↑19](https://alphaxiv.org/abs/2612.17181)|
 |**2026-12-10**|**LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints**|Meilin Suo et.al.|[2612.16642v1](http://arxiv.org/abs/2612.16642v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16642)|

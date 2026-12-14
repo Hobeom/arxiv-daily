@@ -1,17 +1,30 @@
 ## World Models
 
-### Updated on 2026.12.13
+### Updated on 2026.12.14
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-11**|**PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics**|Guoyue Xu et.al.|[2612.19022v1](http://arxiv.org/abs/2612.19022v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.19022)|
+|**2026-12-11**|**Action-Conditioned Video World Model as a Generalist Robotic Data Platform**|Weiyang Jin et.al.|[2612.18985v1](http://arxiv.org/abs/2612.18985v1)|[link](https://github.com/WayneJin0918/Echo-RoboWorld)|[αX↑0](https://alphaxiv.org/abs/2612.18985)|
+|**2026-12-11**|**Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2**|Vishal Das et.al.|[2612.18975v1](http://arxiv.org/abs/2612.18975v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18975)|
+|**2026-12-11**|**Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry**|Pujith Kachana et.al.|[2612.18840v1](http://arxiv.org/abs/2612.18840v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18840)|
+|**2026-12-11**|**DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation**|Xiaoxi Liang et.al.|[2612.18615v1](http://arxiv.org/abs/2612.18615v1)|[link](https://github.com/shawksliang/DECODE)|[αX↑0](https://alphaxiv.org/abs/2612.18615)|
+|**2026-12-11**|**SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients**|Haitong He et.al.|[2612.18505v1](http://arxiv.org/abs/2612.18505v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18505)|
+|**2026-12-11**|**WorldTriage: Typed Evidence Repair for Multimodal World Models**|Yupeng Tang et.al.|[2612.18338v1](http://arxiv.org/abs/2612.18338v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18338)|
+|**2026-12-11**|**ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics**|Jeongchan Kim et.al.|[2612.18259v1](http://arxiv.org/abs/2612.18259v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18259)|
+|**2026-12-11**|**Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models**|Zichen Ai et.al.|[2612.18243v1](http://arxiv.org/abs/2612.18243v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18243)|
+|**2026-12-11**|**DashWorld: Benchmarking Visual World Modeling on Dashboards**|Amirhossein Dabiriaghdam et.al.|[2612.17885v1](http://arxiv.org/abs/2612.17885v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17885)|
+|**2026-12-10**|**BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation**|Rahath Malladi et.al.|[2612.17733v1](http://arxiv.org/abs/2612.17733v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17733)|
+|**2026-12-10**|**Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search**|Itamar Mishani et.al.|[2612.17692v1](http://arxiv.org/abs/2612.17692v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17692)|
+|**2026-12-10**|**EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work**|Jikai Wang et.al.|[2612.17667v1](http://arxiv.org/abs/2612.17667v1)|[link](https://github.com/IRVLUTD/egoreach-toolkit)|[αX↑0](https://alphaxiv.org/abs/2612.17667)|
 |**2026-12-10**|**CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids**|Gaoxiang Zhao et.al.|[2612.17317v1](http://arxiv.org/abs/2612.17317v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17317)|
 |**2026-12-10**|**Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead**|Jessica Bader et.al.|[2612.17284v1](http://arxiv.org/abs/2612.17284v1)|[link](https://github.com/gmum/aot-cheat)|[🤗👍2](https://huggingface.co/papers/2612.17284) [αX↑1](https://alphaxiv.org/abs/2612.17284)|
 |**2026-12-10**|**Understanding and Harnessing Latent Knowledge in Large Foundation Models**|Fei Shen et.al.|[2612.17246v1](http://arxiv.org/abs/2612.17246v1)|[link](https://github.com/muzishen/Awesome-Latent-Knowledge)|[🤗👍83](https://huggingface.co/papers/2612.17246) [αX↑2](https://alphaxiv.org/abs/2612.17246)|
 |**2026-12-10**|**DONK: Multiplayer World Models with Generative World State**|Guian Fang et.al.|[2612.17162v1](http://arxiv.org/abs/2612.17162v1)|[link](https://github.com/Enderfga/DONK)|[🤗👍6](https://huggingface.co/papers/2612.17162) [αX↑0](https://alphaxiv.org/abs/2612.17162)|
-|**2026-12-10**|**Real-Time VLAs with World Model Foresight**|Kangye Ji et.al.|[2612.17132v1](http://arxiv.org/abs/2612.17132v1)|[link](https://github.com/ky-ji/WM4VLA)|[🤗👍19](https://huggingface.co/papers/2612.17132) [αX↑5](https://alphaxiv.org/abs/2612.17132)|
+|**2026-12-11**|**Real-Time VLAs with World Model Foresight**|Kangye Ji et.al.|[2612.17132v2](http://arxiv.org/abs/2612.17132v2)|[link](https://github.com/ky-ji/WM4VLA)|[🤗👍19](https://huggingface.co/papers/2612.17132) [αX↑5](https://alphaxiv.org/abs/2612.17132)|
 |**2026-12-10**|**Boosting Driving World Models with LiDAR Supervision**|Stéphane Eilles-Chan Way et.al.|[2612.17126v1](http://arxiv.org/abs/2612.17126v1)|[link](https://github.com/stephecw/JoLI)|[αX↑1](https://alphaxiv.org/abs/2612.17126)|
 |**2026-12-10**|**DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation**|Tianyi Yang et.al.|[2612.17071v1](http://arxiv.org/abs/2612.17071v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17071)|
-|**2026-12-10**|**PersistentMem: Continual 3D Memory for Long-Horizon Video World Models**|Jiaxing Yu et.al.|[2612.16990v1](http://arxiv.org/abs/2612.16990v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.16990)|
+|**2026-12-11**|**PersistentMem: Continual 3D Memory for Long-Horizon Video World Models**|Jiaxing Yu et.al.|[2612.16990v2](http://arxiv.org/abs/2612.16990v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.16990)|
 |**2026-12-10**|**Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models**|Jiayi Zhou et.al.|[2612.16972v1](http://arxiv.org/abs/2612.16972v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16972)|
 |**2026-12-10**|**PhysDuo: Learning Self and Pairwise Contact Dynamics for Compositional Multi-Object Simulation**|Zhuoman Liu et.al.|[2612.16958v1](http://arxiv.org/abs/2612.16958v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.16958)|
 |**2026-12-10**|**When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models**|Dongquan Zheng et.al.|[2612.16738v1](http://arxiv.org/abs/2612.16738v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.16738)|
@@ -27,7 +40,7 @@
 |**2026-12-10**|**Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles**|Amirhossein Abaskohi et.al.|[2612.15943v1](http://arxiv.org/abs/2612.15943v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15943)|
 |**2026-12-09**|**Self-Supervised Camera-Controllable World Models with Latent Transform Attention**|Youngjoon Jeong et.al.|[2612.15909v1](http://arxiv.org/abs/2612.15909v1)|[link](https://github.com/joon-stack/LTA)|[αX↑7](https://alphaxiv.org/abs/2612.15909)|
 |**2026-12-09**|**SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation**|Bowen Lin et.al.|[2612.15740v1](http://arxiv.org/abs/2612.15740v1)|[link](https://github.com/linbowen0719-beep/SuBitKV)|[αX↑0](https://alphaxiv.org/abs/2612.15740)|
-|**2026-12-09**|**FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions**|Daniel Zou et.al.|[2612.15683v1](http://arxiv.org/abs/2612.15683v1)|null|[🤗👍8](https://huggingface.co/papers/2612.15683) [αX↑1](https://alphaxiv.org/abs/2612.15683)|
+|**2026-12-11**|**FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions**|Daniel Zou et.al.|[2612.15683v2](http://arxiv.org/abs/2612.15683v2)|null|[🤗👍8](https://huggingface.co/papers/2612.15683) [αX↑1](https://alphaxiv.org/abs/2612.15683)|
 |**2026-12-09**|**WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction**|Jianjie Fang et.al.|[2612.15307v1](http://arxiv.org/abs/2612.15307v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.15307)|
 |**2026-12-09**|**HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses**|Jiakang Yu et.al.|[2612.15249v1](http://arxiv.org/abs/2612.15249v1)|null|[αX↑15](https://alphaxiv.org/abs/2612.15249)|
 |**2026-12-09**|**RoboExam: A Shared-Task Benchmark for Robotic Components and Systems**|Weimin Ouyang et.al.|[2612.15228v1](http://arxiv.org/abs/2612.15228v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.15228)|

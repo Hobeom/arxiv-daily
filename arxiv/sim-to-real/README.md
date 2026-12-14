@@ -1,12 +1,17 @@
 ## Sim-to-Real
 
-### Updated on 2026.12.13
+### Updated on 2026.12.14
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-11**|**Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing**|Rodrigo Da-Silva-Gomez et.al.|[2612.19001v1](http://arxiv.org/abs/2612.19001v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.19001)|
+|**2026-12-11**|**DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training**|Fuqiang Zhao et.al.|[2612.18062v1](http://arxiv.org/abs/2612.18062v1)|[link](https://github.com/wmtlab/DexGS)|[αX↑0](https://alphaxiv.org/abs/2612.18062)|
+|**2026-12-11**|**Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice**|Zhiling Chen et.al.|[2612.18043v1](http://arxiv.org/abs/2612.18043v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18043)|
+|**2026-12-11**|**VGTT: Feed-Forward Visual Geometry Token Transmission for 6G Immersive Communication**|Hai-Long Qin et.al.|[2612.18012v1](http://arxiv.org/abs/2612.18012v1)|[link](https://github.com/qin-jingyun/VGTT)|[αX↑0](https://alphaxiv.org/abs/2612.18012)|
+|**2026-12-11**|**Sim-to-Real Policy Repair using Weight-Space Programming**|Minahil Raza et.al.|[2612.17806v1](http://arxiv.org/abs/2612.17806v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17806)|
 |**2026-12-10**|**Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need**|Axel Huebl et.al.|[2612.17314v1](http://arxiv.org/abs/2612.17314v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17314)|
 |**2026-12-10**|**INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins**|Jeffrey Liu et.al.|[2612.17098v1](http://arxiv.org/abs/2612.17098v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17098)|
-|**2026-12-10**|**From My Robot to Yours: Turning Local Experience into Transferable Robot Skills**|Peiyan Li et.al.|[2612.17072v1](http://arxiv.org/abs/2612.17072v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.17072)|
+|**2026-12-11**|**From My Robot to Yours: Turning Local Experience into Transferable Robot Skills**|Peiyan Li et.al.|[2612.17072v2](http://arxiv.org/abs/2612.17072v2)|null|[αX↑2](https://alphaxiv.org/abs/2612.17072)|
 |**2026-12-10**|**A Feasibility-Aware Attitude Trajectory Planner for Small Satellites**|Patrick McKeen et.al.|[2612.16983v1](http://arxiv.org/abs/2612.16983v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16983)|
 |**2026-12-10**|**Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control**|Yeonseok Lee et.al.|[2612.16461v1](http://arxiv.org/abs/2612.16461v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16461)|
 |**2026-12-09**|**AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim**|Congrong Xu et.al.|[2612.15487v1](http://arxiv.org/abs/2612.15487v1)|null|[αX↑5](https://alphaxiv.org/abs/2612.15487)|
@@ -15,7 +20,7 @@
 |**2026-12-09**|**PIGS: Sparse-View Urban Asset Mining with Pretrained Geometry and Promptable Segmentation**|Zuan Gu et.al.|[2612.14645v1](http://arxiv.org/abs/2612.14645v1)|[link](https://github.com/GzaIcebreak/PIGS)|[αX↑0](https://alphaxiv.org/abs/2612.14645)|
 |**2026-12-09**|**Adaptive Sensing for Cooperative Multi-Agent Reinforcement Learning**|Sehyeok Kang et.al.|[2612.14359v1](http://arxiv.org/abs/2612.14359v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.14359)|
 |**2026-12-09**|**SLA-TriMix: A RoboSynChallenge Technical Report**|Yinuo Ge et.al.|[2612.14281v1](http://arxiv.org/abs/2612.14281v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.14281)|
-|**2026-12-08**|**RobotDLSS: Sim-to-Real Rendering from Reference Images**|Xinyu Zhang et.al.|[2612.14021v1](http://arxiv.org/abs/2612.14021v1)|[link](https://github.com/allenai/RobotDLSS)|[🤗👍3](https://huggingface.co/papers/2612.14021) [αX↑19](https://alphaxiv.org/abs/2612.14021)|
+|**2026-12-10**|**RobotDLSS: Sim-to-Real Rendering from Reference Images**|Xinyu Zhang et.al.|[2612.14021v2](http://arxiv.org/abs/2612.14021v2)|[link](https://github.com/allenai/RobotDLSS)|[🤗👍3](https://huggingface.co/papers/2612.14021) [αX↑19](https://alphaxiv.org/abs/2612.14021)|
 |**2026-12-08**|**Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models**|Byungjun Kim et.al.|[2612.13701v1](http://arxiv.org/abs/2612.13701v1)|[link](https://github.com/twin-in-the-loop/twin-in-the-loop)|[αX↑3](https://alphaxiv.org/abs/2612.13701)|
 |**2026-12-08**|**CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation**|Hangtian Hu et.al.|[2612.13474v1](http://arxiv.org/abs/2612.13474v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.13474)|
 |**2026-12-08**|**Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents**|Yunze Liu et.al.|[2612.13193v1](http://arxiv.org/abs/2612.13193v1)|null|[αX↑37](https://alphaxiv.org/abs/2612.13193)|
@@ -32,7 +37,7 @@
 |**2026-12-07**|**AffordArt: Generating Interaction-Ready Articulated 3D Assets for Robotic Manipulation**|Yuhan Gao et.al.|[2612.10836v1](http://arxiv.org/abs/2612.10836v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.10836)|
 |**2026-12-07**|**SparCity: Grounding 3D Generative Priors with Sparse Satellite Observations for Training-Free City-Scale Gaussian Splatting**|Yixiao Wang et.al.|[2612.10655v1](http://arxiv.org/abs/2612.10655v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.10655)|
 |**2026-12-07**|**Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation**|Yihang Li et.al.|[2612.10615v1](http://arxiv.org/abs/2612.10615v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.10615)|
-|**2026-12-07**|**LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator**|Hongyu Yan et.al.|[2612.10559v1](http://arxiv.org/abs/2612.10559v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.10559)|
+|**2026-12-11**|**LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator**|Hongyu Yan et.al.|[2612.10559v2](http://arxiv.org/abs/2612.10559v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.10559)|
 |**2026-12-06**|**ActuatorTwin: Physics-Guided Actuator Modeling for Sim-to-Real Transfer and Diagnosis**|Chun Yuan et.al.|[2612.10060v1](http://arxiv.org/abs/2612.10060v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.10060)|
 |**2026-12-06**|**RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench**|Jia-Peng Zhang et.al.|[2612.09980v1](http://arxiv.org/abs/2612.09980v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.09980)|
 |**2026-12-06**|**Pinpointing Targets Beyond Line of Sight: Zero-Shot Wi-Fi Grounding for VLM Navigation**|Lihao Wang et.al.|[2612.09771v1](http://arxiv.org/abs/2612.09771v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.09771)|
