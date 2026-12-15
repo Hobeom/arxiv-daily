@@ -1,6 +1,6 @@
 ## Embodied Navigation & Driving
 
-### Updated on 2026.12.14
+### Updated on 2026.12.15
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|

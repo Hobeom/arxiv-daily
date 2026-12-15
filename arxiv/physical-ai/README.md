@@ -1,6 +1,6 @@
 ## Physical AI
 
-### Updated on 2026.12.14
+### Updated on 2026.12.15
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -122,7 +122,7 @@
 |**2026-11-25**|**Triage Before Fine-Tuning: Feasibility-Gated Selection and Monitored Adaptation of Embodied Foundation Models for a Fixed Physical Platform**|Zilin Huang et.al.|[2611.33772v1](http://arxiv.org/abs/2611.33772v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.33772)|
 |**2026-11-25**|**EMMA: Efficient and Effective Cooperative Multi-Modal Analytics over Embodied AI Data**|Jiangneng Li et.al.|[2611.33765v1](http://arxiv.org/abs/2611.33765v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.33765)|
 |**2026-11-25**|**VivaWorld: Long-Horizon Video World Model With Compositional 3D Priors**|Ying Jiang et.al.|[2611.33591v1](http://arxiv.org/abs/2611.33591v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.33591)|
-|**2026-11-24**|**Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild**|Zehan Zheng et.al.|[2611.33145v1](http://arxiv.org/abs/2611.33145v1)|null|[αX↑2](https://alphaxiv.org/abs/2611.33145)|
+|**2026-11-24**|**Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild**|Zehan Zheng et.al.|[2611.33145v1](http://arxiv.org/abs/2611.33145v1)|[link](https://github.com/dyfcalid/Lost-on-Campus)|[αX↑2](https://alphaxiv.org/abs/2611.33145)|
 |**2026-11-24**|**Physicl Scenes: An Artist-created 3D Dataset for Learning Perception and Action**|Yueh-Cheng Liu et.al.|[2611.33137v1](http://arxiv.org/abs/2611.33137v1)|[link](https://github.com/liu115/physicl-scenes)|[αX↑10](https://alphaxiv.org/abs/2611.33137)|
 |**2026-11-24**|**EmbodiSafety: Benchmarking Risk Understanding and Response in Embodied AI**|Erfei Cui et.al.|[2611.33054v1](http://arxiv.org/abs/2611.33054v1)|null|[αX↑5](https://alphaxiv.org/abs/2611.33054)|
 |**2026-11-24**|**Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies**|Xuanchen Liu et.al.|[2611.33010v1](http://arxiv.org/abs/2611.33010v1)|[link](https://github.com/iPPLab/robodojo-mirror)|[🤗👍34](https://huggingface.co/papers/2611.33010) [αX↑6](https://alphaxiv.org/abs/2611.33010)|
@@ -136,7 +136,7 @@
 |**2026-11-23**|**RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments**|Jinkun Liu et.al.|[2611.31002v1](http://arxiv.org/abs/2611.31002v1)|null|[αX↑64](https://alphaxiv.org/abs/2611.31002)|
 |**2026-11-23**|**WorldLeague: Benchmarking Physical Agency**|Xinyang Zhou et.al.|[2611.30989v1](http://arxiv.org/abs/2611.30989v1)|[link](https://github.com/xyangzhou/WorldLeague)|[🤗👍87](https://huggingface.co/papers/2611.30989) [αX↑3](https://alphaxiv.org/abs/2611.30989)|
 |**2026-11-23**|**AXE: AlpaSim E2E Closed Loop Challenge Technical Report**|Joonhee Lim et.al.|[2611.30511v1](http://arxiv.org/abs/2611.30511v1)|null|[αX↑1](https://alphaxiv.org/abs/2611.30511)|
-|**2026-11-23**|**Innata-0: A Native Embodied World System with Model-Agent Co-Design**|Innata Team et.al.|[2611.30254v1](http://arxiv.org/abs/2611.30254v1)|null|[🤗👍45](https://huggingface.co/papers/2611.30254) [αX↑1](https://alphaxiv.org/abs/2611.30254)|
+|**2026-11-23**|**Innata-0: A Native Embodied World System with Model-Agent Co-Design**|Innata Team et.al.|[2611.30254v1](http://arxiv.org/abs/2611.30254v1)|[link](https://github.com/baai-eai/innata-framework-inference)|[🤗👍45](https://huggingface.co/papers/2611.30254) [αX↑1](https://alphaxiv.org/abs/2611.30254)|
 |**2026-11-23**|**Resource-Aware VLA-MPC Co-Location for Efficient Embodied AI**|Zeyu Guo et.al.|[2611.30177v1](http://arxiv.org/abs/2611.30177v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.30177)|
 |**2026-11-23**|**Audio-Visual Rearrangement**|Ruohao Guo et.al.|[2611.30171v1](http://arxiv.org/abs/2611.30171v1)|null|[αX↑3](https://alphaxiv.org/abs/2611.30171)|
 |**2026-11-23**|**Spiking World-Action Models for Robotic Manipulation**|Mingquan Liu et.al.|[2611.30041v1](http://arxiv.org/abs/2611.30041v1)|[link](https://github.com/wxqnl/SpikingWAM)|[αX↑0](https://alphaxiv.org/abs/2611.30041)|

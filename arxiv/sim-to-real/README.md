@@ -1,6 +1,6 @@
 ## Sim-to-Real
 
-### Updated on 2026.12.14
+### Updated on 2026.12.15
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -69,7 +69,7 @@
 |**2026-12-02**|**AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment**|Peng Xu et.al.|[2612.03001v1](http://arxiv.org/abs/2612.03001v1)|[link](https://github.com/XuPeng23/AeroVLA)|[αX↑0](https://alphaxiv.org/abs/2612.03001)|
 |**2026-12-01**|**DR Tulu 2: Scaling Simulated Environments for Deep Research Agents**|Zijian Chen et.al.|[2612.02821v1](http://arxiv.org/abs/2612.02821v1)|[link](https://github.com/allenai/dr-tulu2)|[🤗👍32](https://huggingface.co/papers/2612.02821) [αX↑4](https://alphaxiv.org/abs/2612.02821)|
 |**2026-12-01**|**Towards Self-Supervised, Generalizable and Decomposable 4D Driving Scene Reconstruction**|James Tu et.al.|[2612.02742v1](http://arxiv.org/abs/2612.02742v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.02742)|
-|**2026-12-07**|**GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots**|Egor Cherepanov et.al.|[2612.02290v2](http://arxiv.org/abs/2612.02290v2)|null|[αX↑3](https://alphaxiv.org/abs/2612.02290)|
+|**2026-12-07**|**GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots**|Egor Cherepanov et.al.|[2612.02290v2](http://arxiv.org/abs/2612.02290v2)|[link](https://github.com/CognitiveAISystems/GigaEvo-Robotics)|[αX↑3](https://alphaxiv.org/abs/2612.02290)|
 |**2026-12-01**|**Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video**|Dror Moran et.al.|[2612.02040v1](http://arxiv.org/abs/2612.02040v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.02040)|
 |**2026-12-01**|**ARGO: Agentic Reconstruction of Physics-Grounded Growing Orchards from Videos**|Ruiming Du et.al.|[2612.01946v1](http://arxiv.org/abs/2612.01946v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.01946)|
 |**2026-12-01**|**Joint SAGIN Resource Allocation and Multi-Agent Path Finding for Digital-Twin-Supported Remote Robotic Applications**|Irem Bor-Yaliniz et.al.|[2612.01788v1](http://arxiv.org/abs/2612.01788v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.01788)|
