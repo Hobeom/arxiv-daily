@@ -1,11 +1,22 @@
 ## Embodied Navigation & Driving
 
-### Updated on 2026.12.15
+### Updated on 2026.12.16
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-15**|**FROG: A Field Report on Odometer & Gyroscope Odometry for Automotive Applications**|Cedric Le Gentil et.al.|[2612.24759v1](http://arxiv.org/abs/2612.24759v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24759)|
+|**2026-12-15**|**Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle**|Yuanbiao Cao et.al.|[2612.24753v1](http://arxiv.org/abs/2612.24753v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24753)|
+|**2026-12-15**|**LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation**|Juan Luis Hortelano et.al.|[2612.24727v1](http://arxiv.org/abs/2612.24727v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24727)|
+|**2026-12-15**|**SCProtoNet: Spatial and Channel Reconstruction Prototype Network for Real Time instance Segmentation**|Zhou Fang et.al.|[2612.24633v1](http://arxiv.org/abs/2612.24633v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24633)|
+|**2026-12-15**|**Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution**|Weicheng Zheng et.al.|[2612.24279v1](http://arxiv.org/abs/2612.24279v1)|[link](https://github.com/Tsinghua-MARS-Lab/AgenticDrive)|[αX↑0](https://alphaxiv.org/abs/2612.24279)|
+|**2026-12-15**|**DRUM: Dense Reliability Utilization Module for Robust Autonomous Driving Perception**|Junhyung Kim et.al.|[2612.24207v1](http://arxiv.org/abs/2612.24207v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24207)|
+|**2026-12-15**|**Cross-Vehicle Benchmarking of Lateral Path-Tracking Controllers for Autonomous Driving: Tracking Accuracy, Steering Oscillation, and Computational Feasibility**|Le Yuan et.al.|[2612.24035v1](http://arxiv.org/abs/2612.24035v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24035)|
+|**2026-12-15**|**Control First, Robustness Next: Decoupled Representation Learning for Visual RL Generalization**|Chanyong Heo et.al.|[2612.23883v1](http://arxiv.org/abs/2612.23883v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23883)|
+|**2026-12-15**|**Open Perception Error Models for Connected and Autonomous Driving**|Luca Lusvarghi et.al.|[2612.23484v1](http://arxiv.org/abs/2612.23484v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23484)|
+|**2026-12-14**|**Distributional Safety for Autonomous Driving via Neural Control Barrier Functions**|Gilbert Bahati et.al.|[2612.23407v1](http://arxiv.org/abs/2612.23407v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23407)|
+|**2026-12-14**|**Argonaut: Evidence-Aware Multimodal Scenario Mining for Autonomous Driving**|Zhijie Qiao et.al.|[2612.23374v1](http://arxiv.org/abs/2612.23374v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23374)|
 |**2026-12-14**|**Reins: Agentic Autonomous Driving**|Ellington Kirby et.al.|[2612.22840v1](http://arxiv.org/abs/2612.22840v1)|[link](https://github.com/valeoai/Reins)|[αX↑0](https://alphaxiv.org/abs/2612.22840)|
-|**2026-12-14**|**ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling**|Dongxu Wei et.al.|[2612.22746v1](http://arxiv.org/abs/2612.22746v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22746)|
+|**2026-12-14**|**ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling**|Dongxu Wei et.al.|[2612.22746v1](http://arxiv.org/abs/2612.22746v1)|[link](https://github.com/AFARI-Research/ReWAM)|[🤗👍2](https://huggingface.co/papers/2612.22746) [αX↑0](https://alphaxiv.org/abs/2612.22746)|
 |**2026-12-14**|**MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset**|Nitya Narahari et.al.|[2612.22690v1](http://arxiv.org/abs/2612.22690v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22690)|
 |**2026-12-14**|**DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving**|Zhenjie Yang et.al.|[2612.22613v1](http://arxiv.org/abs/2612.22613v1)|[link](https://github.com/DriveRSI/DriveRSI)|[αX↑0](https://alphaxiv.org/abs/2612.22613)|
 |**2026-12-14**|**PIVOT: Local Adaptation with Global Intent for Human-Aware Vision-Language Navigation**|Zejun Wei et.al.|[2612.22486v1](http://arxiv.org/abs/2612.22486v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22486)|
@@ -22,7 +33,7 @@
 |**2026-12-11**|**AnchorWorld: Spatially Controllable 3D World Generation via Optimal Transport**|Yinghao Li et.al.|[2612.18458v1](http://arxiv.org/abs/2612.18458v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18458)|
 |**2026-12-11**|**TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation**|Yuhan Xiao et.al.|[2612.18284v1](http://arxiv.org/abs/2612.18284v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18284)|
 |**2026-12-11**|**RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation**|Jiankun Peng et.al.|[2612.18229v1](http://arxiv.org/abs/2612.18229v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18229)|
-|**2026-12-11**|**Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving**|Deqing Liu et.al.|[2612.17955v1](http://arxiv.org/abs/2612.17955v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.17955)|
+|**2026-12-15**|**Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving**|Deqing Liu et.al.|[2612.17955v2](http://arxiv.org/abs/2612.17955v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.17955)|
 |**2026-12-11**|**RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation**|Tung Phan-Minh et.al.|[2612.17894v1](http://arxiv.org/abs/2612.17894v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17894)|
 |**2026-12-14**|**JoLI: Boosting Driving World Models with LiDAR Supervision**|Stéphane Eilles-Chan Way et.al.|[2612.17126v2](http://arxiv.org/abs/2612.17126v2)|[link](https://github.com/stephecw/JoLI)|[αX↑1](https://alphaxiv.org/abs/2612.17126)|
 |**2026-12-10**|**SL-MAP: Leveraging Subjective Logic for Hierarchical HD Map Assessment in Autonomous Driving**|Stefan Orf et.al.|[2612.16599v1](http://arxiv.org/abs/2612.16599v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16599)|
@@ -44,7 +55,7 @@
 |**2026-12-08**|**OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams**|Jianxin Zhao et.al.|[2612.13518v1](http://arxiv.org/abs/2612.13518v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.13518)|
 |**2026-12-08**|**BATPriors: Learning Behavior-Aware Trajectory Priors for End-to-End Autonomous Driving**|Haojie Gui et.al.|[2612.13257v1](http://arxiv.org/abs/2612.13257v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.13257)|
 |**2026-12-08**|**Retrospection, Inspection and Prospection: Holistic Temporal Modeling for Vision-and-Language Navigation**|Nan Song et.al.|[2612.13021v1](http://arxiv.org/abs/2612.13021v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.13021)|
-|**2026-12-08**|**AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation**|Yucong Wang et.al.|[2612.12981v1](http://arxiv.org/abs/2612.12981v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.12981)|
+|**2026-12-08**|**AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation**|Yucong Wang et.al.|[2612.12981v1](http://arxiv.org/abs/2612.12981v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.12981)|
 |**2026-12-08**|**VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment**|Ziming Liu et.al.|[2612.12930v1](http://arxiv.org/abs/2612.12930v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.12930)|
 |**2026-12-08**|**DriveMoT: A Mixture of Transformers with Plug-in Visual Experts for Driving World Action Modeling**|Jiaming Liu et.al.|[2612.12541v1](http://arxiv.org/abs/2612.12541v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.12541)|
 |**2026-12-08**|**RAPID: Route-Conditioned Diffusion for Controllable Motion Generation**|Wenxing Lan et.al.|[2612.12293v1](http://arxiv.org/abs/2612.12293v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.12293)|
@@ -55,7 +66,7 @@
 |**2026-12-07**|**STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory**|Guangdao Zhu et.al.|[2612.11683v1](http://arxiv.org/abs/2612.11683v1)|[link](https://github.com/iLearn-Lab/NeurIPS26-STEMFly)|[αX↑0](https://alphaxiv.org/abs/2612.11683)|
 |**2026-12-07**|**GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation**|Yohan Abeysinghe et.al.|[2612.11564v1](http://arxiv.org/abs/2612.11564v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.11564)|
 |**2026-12-07**|**PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations**|Guohao Peng et.al.|[2612.11085v1](http://arxiv.org/abs/2612.11085v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.11085)|
-|**2026-12-07**|**GUAVA: GUiding Adaptation to Virtually Any Modality**|Michelle Li et.al.|[2612.10961v1](http://arxiv.org/abs/2612.10961v1)|null|[αX↑9](https://alphaxiv.org/abs/2612.10961)|
+|**2026-12-07**|**GUAVA: GUiding Adaptation to Virtually Any Modality**|Michelle Li et.al.|[2612.10961v1](http://arxiv.org/abs/2612.10961v1)|null|[αX↑10](https://alphaxiv.org/abs/2612.10961)|
 |**2026-12-07**|**Camera-Agnostic Robot Navigation via Cross-Embodiment Transfer**|Chanuk Yang et.al.|[2612.10789v1](http://arxiv.org/abs/2612.10789v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.10789)|
 |**2026-12-07**|**X-MOS: A Heterogeneous Cross-LiDAR Generalization Framework for Moving Object Segmentation**|Minjae Lee et.al.|[2612.10540v1](http://arxiv.org/abs/2612.10540v1)|[link](https://github.com/MinChoi0129/X-MOS)|[αX↑0](https://alphaxiv.org/abs/2612.10540)|
 |**2026-12-07**|**LoRa-MOS: Density-Decay-Robust LiDAR Moving Object Segmentation via Logarithmic Spatial Representation and Range-Balanced Learning**|Minjae Lee et.al.|[2612.10538v1](http://arxiv.org/abs/2612.10538v1)|[link](https://github.com/MinChoi0129/LoRaMOS)|[αX↑0](https://alphaxiv.org/abs/2612.10538)|

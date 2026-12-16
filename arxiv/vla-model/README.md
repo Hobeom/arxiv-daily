@@ -1,9 +1,21 @@
 ## Vision Language Action Model
 
-### Updated on 2026.12.15
+### Updated on 2026.12.16
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-15**|**Hierarchical Policy Learning for Dexterous Manipulation: Status and Future**|Yunsong Zhou et.al.|[2612.24999v1](http://arxiv.org/abs/2612.24999v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24999)|
+|**2026-12-15**|**Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors**|Wenrui Xie et.al.|[2612.24864v1](http://arxiv.org/abs/2612.24864v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24864)|
+|**2026-12-15**|**Predicting Semantic Latents for Robust and Efficient World-Action Models**|Yiming Gong et.al.|[2612.24777v1](http://arxiv.org/abs/2612.24777v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24777)|
+|**2026-12-15**|**CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly**|Kei Suzuki et.al.|[2612.24612v1](http://arxiv.org/abs/2612.24612v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24612)|
+|**2026-12-15**|**Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video**|Albert Wilcox et.al.|[2612.24470v1](http://arxiv.org/abs/2612.24470v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24470)|
+|**2026-12-15**|**Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution**|Weicheng Zheng et.al.|[2612.24279v1](http://arxiv.org/abs/2612.24279v1)|[link](https://github.com/Tsinghua-MARS-Lab/AgenticDrive)|[αX↑0](https://alphaxiv.org/abs/2612.24279)|
+|**2026-12-15**|**From Visual Priors to Actions: Vision-First Language-Conditioned Manipulation**|Zijian Song et.al.|[2612.24082v1](http://arxiv.org/abs/2612.24082v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24082)|
+|**2026-12-15**|**STAR: Stratified Invariance and Action Refinement Empower Tiny Policies to Rival Billion-Parameter VLAs**|Yukun Zuo et.al.|[2612.23995v1](http://arxiv.org/abs/2612.23995v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23995)|
+|**2026-12-15**|**SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference**|Woo-Jin Wang et.al.|[2612.23894v1](http://arxiv.org/abs/2612.23894v1)|[link](https://github.com/KU-AIVS/SIFT-VLA)|[αX↑0](https://alphaxiv.org/abs/2612.23894)|
+|**2026-12-15**|**GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance**|Trong-Thang Pham et.al.|[2612.23479v1](http://arxiv.org/abs/2612.23479v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23479)|
+|**2026-12-14**|**What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models**|Shuai Liu et.al.|[2612.23105v1](http://arxiv.org/abs/2612.23105v1)|[link](https://github.com/choiszt/context-for-vla)|[αX↑0](https://alphaxiv.org/abs/2612.23105)|
+|**2026-12-14**|**BitVLA on an Edge FPGA: Ternary Vision-Language-Action Inference End to End**|Sangram Rout et.al.|[2612.23092v1](http://arxiv.org/abs/2612.23092v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23092)|
 |**2026-12-14**|**AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots**|Wenrui Bao et.al.|[2612.22959v1](http://arxiv.org/abs/2612.22959v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22959)|
 |**2026-12-14**|**CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models**|Lei Xiong et.al.|[2612.22363v1](http://arxiv.org/abs/2612.22363v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22363)|
 |**2026-12-14**|**Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation**|Wentao Huang et.al.|[2612.22290v1](http://arxiv.org/abs/2612.22290v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22290)|
@@ -19,9 +31,9 @@
 |**2026-12-13**|**Stage-Wise Deterministic Inference for Vision-Language-Action Models**|Zhenyuan Zhou et.al.|[2612.20552v1](http://arxiv.org/abs/2612.20552v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.20552)|
 |**2026-12-12**|**Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action Policies**|Yu-Jung Lin et.al.|[2612.19798v1](http://arxiv.org/abs/2612.19798v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.19798)|
 |**2026-12-12**|**EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity**|Xingyu Liu et.al.|[2612.19715v1](http://arxiv.org/abs/2612.19715v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.19715)|
-|**2026-12-11**|**ArcheOne-3D: Grounding Any 3D Object in the Wild**|Dingkang Liang et.al.|[2612.19038v1](http://arxiv.org/abs/2612.19038v1)|[link](https://github.com/ArcheOne-AI/ArcheOne-3D})|[αX↑1](https://alphaxiv.org/abs/2612.19038)|
+|**2026-12-11**|**ArcheOne-3D: Grounding Any 3D Object in the Wild**|Dingkang Liang et.al.|[2612.19038v1](http://arxiv.org/abs/2612.19038v1)|[link](https://github.com/ArcheOne-AI/ArcheOne-3D})|[🤗👍71](https://huggingface.co/papers/2612.19038) [αX↑1](https://alphaxiv.org/abs/2612.19038)|
 |**2026-12-11**|**PLAMI: Efficient Robot Agents for Long-Horizon Manipulation**|Sara Pieri et.al.|[2612.19034v1](http://arxiv.org/abs/2612.19034v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.19034)|
-|**2026-12-14**|**Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot**|Thinker Team et.al.|[2612.18668v2](http://arxiv.org/abs/2612.18668v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.18668)|
+|**2026-12-15**|**Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot**|Thinker Team et.al.|[2612.18668v3](http://arxiv.org/abs/2612.18668v3)|null|[αX↑0](https://alphaxiv.org/abs/2612.18668)|
 |**2026-12-11**|**Beyond Task Success in Language-Conditioned Robotics**|Margareta A. Kulcsar et.al.|[2612.18169v1](http://arxiv.org/abs/2612.18169v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18169)|
 |**2026-12-11**|**A Generalist via Latent Actions for Real-World Robot Manipulation**|Jung Min Lee et.al.|[2612.18079v1](http://arxiv.org/abs/2612.18079v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18079)|
 |**2026-12-11**|**MCL-VLA: Multiple Choice Driving with Vision-Language-Action Models**|Amaia Cardiel et.al.|[2612.17896v1](http://arxiv.org/abs/2612.17896v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17896)|

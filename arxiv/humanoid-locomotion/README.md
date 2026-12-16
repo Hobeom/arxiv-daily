@@ -1,13 +1,26 @@
 ## Humanoid & Locomotion
 
-### Updated on 2026.12.15
+### Updated on 2026.12.16
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-15**|**Hierarchical Policy Learning for Dexterous Manipulation: Status and Future**|Yunsong Zhou et.al.|[2612.24999v1](http://arxiv.org/abs/2612.24999v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24999)|
+|**2026-12-15**|**How Do Large Language and Vision-Language Models Pack a Box? Evaluating AI Models for Grocery Packing Sequences**|Nuno Ferreira Duarte et.al.|[2612.24717v1](http://arxiv.org/abs/2612.24717v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24717)|
+|**2026-12-15**|**Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control**|Hang Zhou et.al.|[2612.24638v1](http://arxiv.org/abs/2612.24638v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24638)|
+|**2026-12-15**|**CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly**|Kei Suzuki et.al.|[2612.24612v1](http://arxiv.org/abs/2612.24612v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24612)|
+|**2026-12-15**|**Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality**|Gabriele Bleser-Taetz et.al.|[2612.24210v1](http://arxiv.org/abs/2612.24210v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24210)|
+|**2026-12-15**|**NavDATA: Dynamic-Aware Trajectory Augmentation from Action-Free RGB Videos for Navigation Learning**|Jiayi Zeng et.al.|[2612.24029v1](http://arxiv.org/abs/2612.24029v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24029)|
+|**2026-12-15**|**CROSS 2: Multi-Session Mapping with Change-Robust Relocalization**|Jiaming Wang et.al.|[2612.23926v1](http://arxiv.org/abs/2612.23926v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23926)|
+|**2026-12-15**|**XRetarget: Cross-Robot Humanoid Motion Retargeting via Transfer of Link Orientations and Foot-Contact Timing**|Yu Du et.al.|[2612.23821v1](http://arxiv.org/abs/2612.23821v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23821)|
+|**2026-12-15**|**TrustLoco: Robust Quadrupedal Parkour via Trust-Aware Vision-Proprioception Fusion**|Shengqian Chen et.al.|[2612.23745v1](http://arxiv.org/abs/2612.23745v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23745)|
+|**2026-12-15**|**PRED: Proprioception-Aware Event-Stream Decomposition for Independently Moving Objects Segmentation and Forecasting on Humanoids**|Guanxiang Jing et.al.|[2612.23708v1](http://arxiv.org/abs/2612.23708v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23708)|
+|**2026-12-15**|**$Σ_0$ : From Human Interaction and Motion to Humanoid Loco-Manipulation**|Zerong Guan et.al.|[2612.23701v1](http://arxiv.org/abs/2612.23701v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23701)|
+|**2026-12-15**|**Super Visual Mimic: Learning Perceptive Humanoid Control in Hours**|Yilang Liu et.al.|[2612.23596v1](http://arxiv.org/abs/2612.23596v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23596)|
+|**2026-12-14**|**Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos**|Weijie Shen et.al.|[2612.23185v1](http://arxiv.org/abs/2612.23185v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23185)|
 |**2026-12-14**|**SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning**|Sangli Teng et.al.|[2612.22962v1](http://arxiv.org/abs/2612.22962v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22962)|
 |**2026-12-14**|**Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities**|Xialin He et.al.|[2612.22832v1](http://arxiv.org/abs/2612.22832v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22832)|
 |**2026-12-14**|**Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks**|Sai Sandeep Damera et.al.|[2612.22822v1](http://arxiv.org/abs/2612.22822v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22822)|
-|**2026-12-14**|**Direct Text-Driven Humanoid Control as Motion Diffusion**|Zichong Meng et.al.|[2612.22772v1](http://arxiv.org/abs/2612.22772v1)|[link](https://github.com/neu-3dvi/DIRECT)|[αX↑0](https://alphaxiv.org/abs/2612.22772)|
+|**2026-12-14**|**Direct Text-Driven Humanoid Control as Motion Diffusion**|Zichong Meng et.al.|[2612.22772v1](http://arxiv.org/abs/2612.22772v1)|[link](https://github.com/neu-3dvi/DIRECT)|[🤗👍2](https://huggingface.co/papers/2612.22772) [αX↑0](https://alphaxiv.org/abs/2612.22772)|
 |**2026-12-14**|**LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied Task Execution**|Fan Bai et.al.|[2612.22771v1](http://arxiv.org/abs/2612.22771v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22771)|
 |**2026-12-14**|**Trajectory and Variable Stiffness Generalization via Passivity-Preserving Dynamic Movement Primitives for Human-Robot Co-manipulation**|Georgios Kassavetakis et.al.|[2612.22309v1](http://arxiv.org/abs/2612.22309v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22309)|
 |**2026-12-14**|**DynaFlow+: Unifying Humanoid Motion Tracking and Generation via Dynamics-Embedded Flow Matching**|Dongyun Kang et.al.|[2612.22298v1](http://arxiv.org/abs/2612.22298v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22298)|
@@ -90,11 +103,11 @@
 |**2026-12-07**|**Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal**|Duarte Santos et.al.|[2612.11355v1](http://arxiv.org/abs/2612.11355v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.11355)|
 |**2026-12-07**|**Input-Output Identification of Rhythmic Hybrid Dynamical Systems via Discrete-Time Harmonic Transfer Functions and Lifting**|M. Mert Ankarali et.al.|[2612.11291v1](http://arxiv.org/abs/2612.11291v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.11291)|
 |**2026-12-07**|**A Component-Based Approach for Developing Actions in NonHumanoid Elderly Care Robots**|Danyal Sarfraz et.al.|[2612.11214v1](http://arxiv.org/abs/2612.11214v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.11214)|
-|**2026-12-07**|**The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception**|Aditya Bhatt et.al.|[2612.11084v1](http://arxiv.org/abs/2612.11084v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.11084)|
+|**2026-12-07**|**The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception**|Aditya Bhatt et.al.|[2612.11084v1](http://arxiv.org/abs/2612.11084v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.11084)|
 |**2026-12-07**|**OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination**|Xuhang Chen et.al.|[2612.10940v1](http://arxiv.org/abs/2612.10940v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.10940)|
 |**2026-12-07**|**WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention**|Liang Heng et.al.|[2612.10741v1](http://arxiv.org/abs/2612.10741v1)|[link](https://github.com/YueWangWE/WE-Dream)|[αX↑6](https://alphaxiv.org/abs/2612.10741)|
 |**2026-12-07**|**EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation**|Ilyass Taouil et.al.|[2612.10702v1](http://arxiv.org/abs/2612.10702v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.10702)|
-|**2026-12-07**|**MuscleMan: Safe Humanoid Whole-Body Dexterous Loco-Manipulation of Heavy Objects**|Haoyang He et.al.|[2612.10181v1](http://arxiv.org/abs/2612.10181v1)|null|[αX↑7](https://alphaxiv.org/abs/2612.10181)|
+|**2026-12-07**|**MuscleMan: Safe Humanoid Whole-Body Dexterous Loco-Manipulation of Heavy Objects**|Haoyang He et.al.|[2612.10181v1](http://arxiv.org/abs/2612.10181v1)|null|[αX↑8](https://alphaxiv.org/abs/2612.10181)|
 |**2026-12-06**|**SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control**|Chongyang Xu et.al.|[2612.09664v1](http://arxiv.org/abs/2612.09664v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.09664)|
 |**2026-12-06**|**Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot**|Huy Quang Dao et.al.|[2612.09601v1](http://arxiv.org/abs/2612.09601v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.09601)|
 |**2026-12-06**|**Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models**|Huy Hoang Nguyen et.al.|[2612.09378v1](http://arxiv.org/abs/2612.09378v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.09378)|
