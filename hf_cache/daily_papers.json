@@ -314580,7 +314580,7 @@
     }
   },
   "2026-11-16": {
-    "fetched_at": "2026-12-16T04:14:04.199450",
+    "fetched_at": "2026-12-16T19:23:52.038533",
     "count": 40,
     "papers": {
       "2611.18397": {
@@ -314617,7 +314617,7 @@
         ],
         "upvotes": 175,
         "github_repo": "https://github.com/RainBowLuoCS/Gamer",
-        "github_stars": 1734,
+        "github_stars": 1736,
         "published_at": "2026-11-13T00:00:00.000Z",
         "num_comments": 4
       },
@@ -314690,7 +314690,7 @@
         ],
         "upvotes": 57,
         "github_repo": "https://github.com/Mirix-AI/MIRIX",
-        "github_stars": 3533,
+        "github_stars": 3532,
         "published_at": "2026-11-09T00:00:00.000Z",
         "num_comments": 4
       },
@@ -314706,7 +314706,7 @@
         ],
         "upvotes": 44,
         "github_repo": "https://github.com/fscdc/MMFlash",
-        "github_stars": 54,
+        "github_stars": 55,
         "published_at": "2026-11-13T00:00:00.000Z",
         "num_comments": 3
       },
@@ -314860,7 +314860,7 @@
         ],
         "upvotes": 14,
         "github_repo": "https://github.com/ZhouTimeMachine/JVT",
-        "github_stars": 56,
+        "github_stars": 57,
         "published_at": "2026-11-13T00:00:00.000Z",
         "num_comments": 2
       },
@@ -314941,7 +314941,7 @@
         ],
         "upvotes": 10,
         "github_repo": "https://github.com/H-furkan/rediverse",
-        "github_stars": 61,
+        "github_stars": 62,
         "published_at": "2026-11-13T00:00:00.000Z",
         "num_comments": 4
       },
@@ -315085,7 +315085,7 @@
         ],
         "upvotes": 6,
         "github_repo": "https://github.com/HKUST-LongGroup/MemInStream",
-        "github_stars": 14,
+        "github_stars": 15,
         "published_at": "2026-11-11T00:00:00.000Z",
         "num_comments": 3
       },
@@ -315291,7 +315291,7 @@
     }
   },
   "2026-11-17": {
-    "fetched_at": "2026-12-16T04:14:03.118248",
+    "fetched_at": "2026-12-16T19:23:50.904766",
     "count": 42,
     "papers": {
       "2611.21218": {
@@ -315751,7 +315751,7 @@
         ],
         "upvotes": 24,
         "github_repo": "https://github.com/LynnReal-AI/LynnReal",
-        "github_stars": 355,
+        "github_stars": 358,
         "published_at": "2026-11-16T00:00:00.000Z",
         "num_comments": 3
       },
@@ -315830,7 +315830,7 @@
         ],
         "upvotes": 14,
         "github_repo": "https://github.com/Tencent-Hunyuan/MovieRoll",
-        "github_stars": 799,
+        "github_stars": 810,
         "published_at": "2026-11-16T00:00:00.000Z",
         "num_comments": 2
       },
@@ -316283,7 +316283,7 @@
     }
   },
   "2026-11-18": {
-    "fetched_at": "2026-12-16T04:14:02.030321",
+    "fetched_at": "2026-12-16T19:23:49.780903",
     "count": 39,
     "papers": {
       "2611.22115": {
@@ -316430,7 +316430,7 @@
           "Zirui Li",
           "Zihan Wang"
         ],
-        "upvotes": 161,
+        "upvotes": 162,
         "github_repo": null,
         "github_stars": null,
         "published_at": "2026-11-17T00:00:00.000Z",
@@ -316519,7 +316519,7 @@
         ],
         "upvotes": 46,
         "github_repo": "https://github.com/showlab/ForceHarness",
-        "github_stars": 68,
+        "github_stars": 69,
         "published_at": "2026-11-16T00:00:00.000Z",
         "num_comments": 3
       },
@@ -317129,7 +317129,7 @@
     }
   },
   "2026-11-19": {
-    "fetched_at": "2026-12-16T04:14:00.916612",
+    "fetched_at": "2026-12-16T19:23:48.660516",
     "count": 52,
     "papers": {
       "2611.24738": {
@@ -317141,9 +317141,9 @@
           "Shihua Zhang",
           "Xinchao Wang"
         ],
-        "upvotes": 120,
+        "upvotes": 117,
         "github_repo": "https://github.com/Carol-lyh/Jeveration",
-        "github_stars": 338,
+        "github_stars": 339,
         "published_at": "2026-11-18T00:00:00.000Z",
         "num_comments": 7
       },
@@ -317334,7 +317334,7 @@
         ],
         "upvotes": 18,
         "github_repo": "https://github.com/agentscope-ai/Piccolo",
-        "github_stars": 91,
+        "github_stars": 93,
         "published_at": "2026-11-18T00:00:00.000Z",
         "num_comments": 2
       },
@@ -317389,20 +317389,6 @@
         "published_at": "2026-11-14T00:00:00.000Z",
         "num_comments": 2
       },
-      "2611.24789": {
-        "id": "2611.24789",
-        "title": "HINT-WAM: Hindsight-Informed Training for World Action Models",
-        "authors": [
-          "Phuong Tuan Dat",
-          "Qi Li",
-          "Xinchao Wang"
-        ],
-        "upvotes": 13,
-        "github_repo": "https://github.com/tuandattt/hintwam_code",
-        "github_stars": 5,
-        "published_at": "2026-11-18T00:00:00.000Z",
-        "num_comments": 3
-      },
       "2611.23779": {
         "id": "2611.23779",
         "title": "TabBioMed: A Large-Scale Benchmark for Biomedical Tabular Learning",
@@ -317448,6 +317434,20 @@
         "published_at": "2026-11-18T00:00:00.000Z",
         "num_comments": 2
       },
+      "2611.24789": {
+        "id": "2611.24789",
+        "title": "HINT-WAM: Hindsight-Informed Training for World Action Models",
+        "authors": [
+          "Phuong Tuan Dat",
+          "Qi Li",
+          "Xinchao Wang"
+        ],
+        "upvotes": 12,
+        "github_repo": "https://github.com/tuandattt/hintwam_code",
+        "github_stars": 5,
+        "published_at": "2026-11-18T00:00:00.000Z",
+        "num_comments": 3
+      },
       "2611.22287": {
         "id": "2611.22287",
         "title": "Decoding Without a Decoder: Direct Pixel Prediction from Diffusion Transformers",
@@ -317481,7 +317481,7 @@
         ],
         "upvotes": 11,
         "github_repo": "https://github.com/SalesforceAIResearch/BLIPLive",
-        "github_stars": 5,
+        "github_stars": 6,
         "published_at": "2026-11-16T00:00:00.000Z",
         "num_comments": 5
       },
@@ -317737,7 +317737,7 @@
         ],
         "upvotes": 6,
         "github_repo": "https://github.com/dualverse-ai/chorus",
-        "github_stars": 1,
+        "github_stars": 2,
         "published_at": "2026-11-17T00:00:00.000Z",
         "num_comments": 2
       },
@@ -317945,7 +317945,7 @@
         ],
         "upvotes": 4,
         "github_repo": "https://github.com/Manifestro/kezek",
-        "github_stars": 10,
+        "github_stars": 11,
         "published_at": "2026-11-12T00:00:00.000Z",
         "num_comments": 2
       },
@@ -318048,7 +318048,7 @@
     }
   },
   "2026-11-20": {
-    "fetched_at": "2026-12-16T04:13:59.837536",
+    "fetched_at": "2026-12-16T19:23:47.532775",
     "count": 50,
     "papers": {
       "2611.26444": {
@@ -318142,7 +318142,7 @@
         ],
         "upvotes": 49,
         "github_repo": "https://github.com/Tencent/WeMM-Video",
-        "github_stars": 323,
+        "github_stars": 327,
         "published_at": "2026-11-19T00:00:00.000Z",
         "num_comments": 3
       },
@@ -318210,7 +318210,7 @@
         ],
         "upvotes": 42,
         "github_repo": "https://github.com/apple-aiml-research/ml-depth-pro-2",
-        "github_stars": 1058,
+        "github_stars": 1064,
         "published_at": "2026-11-19T00:00:00.000Z",
         "num_comments": 4
       },
@@ -318258,7 +318258,7 @@
           "Ruihan Guo",
           "Ge Liu"
         ],
-        "upvotes": 27,
+        "upvotes": 28,
         "github_repo": null,
         "github_stars": null,
         "published_at": "2026-11-16T00:00:00.000Z",
@@ -318614,7 +318614,7 @@
         ],
         "upvotes": 9,
         "github_repo": "https://github.com/DreamTechAI/Direct3D-V3",
-        "github_stars": 249,
+        "github_stars": 252,
         "published_at": "2026-11-19T00:00:00.000Z",
         "num_comments": 2
       },
@@ -318959,7 +318959,7 @@
     }
   },
   "2026-11-23": {
-    "fetched_at": "2026-12-16T04:13:58.761735",
+    "fetched_at": "2026-12-16T19:23:46.402571",
     "count": 26,
     "papers": {
       "2611.27193": {
@@ -318998,7 +318998,7 @@
         ],
         "upvotes": 65,
         "github_repo": "https://github.com/yuhangdai427/NoPeWorld",
-        "github_stars": 200,
+        "github_stars": 205,
         "published_at": "2026-11-20T00:00:00.000Z",
         "num_comments": 4
       },
@@ -319260,7 +319260,7 @@
         ],
         "upvotes": 8,
         "github_repo": "https://github.com/cyChen2003/duopra",
-        "github_stars": 224,
+        "github_stars": 225,
         "published_at": "2026-11-19T00:00:00.000Z",
         "num_comments": 2
       },
@@ -319277,7 +319277,7 @@
         ],
         "upvotes": 7,
         "github_repo": "https://github.com/LitaoGuo/How-Self-Evolution-Reshapes-Skills",
-        "github_stars": 32,
+        "github_stars": 33,
         "published_at": "2026-11-19T00:00:00.000Z",
         "num_comments": 1
       },
@@ -319431,7 +319431,7 @@
     }
   },
   "2026-11-24": {
-    "fetched_at": "2026-12-16T04:13:57.695910",
+    "fetched_at": "2026-12-16T19:23:45.283804",
     "count": 73,
     "papers": {
       "2611.29897": {
@@ -319449,7 +319449,7 @@
         ],
         "upvotes": 235,
         "github_repo": "https://github.com/AIGeeksGroup/MotionMamba2.0",
-        "github_stars": 58,
+        "github_stars": 60,
         "published_at": "2026-11-23T00:00:00.000Z",
         "num_comments": 3
       },
@@ -319487,7 +319487,7 @@
           "Qi Li",
           "Xinchao Wang"
         ],
-        "upvotes": 75,
+        "upvotes": 74,
         "github_repo": "https://github.com/xyangzhou/WorldLeague",
         "github_stars": 27,
         "published_at": "2026-11-23T00:00:00.000Z",
@@ -319691,7 +319691,7 @@
         ],
         "upvotes": 39,
         "github_repo": "https://github.com/UCSB-AI/CSPD",
-        "github_stars": 27,
+        "github_stars": 28,
         "published_at": "2026-11-20T00:00:00.000Z",
         "num_comments": 3
       },
@@ -320181,7 +320181,7 @@
         ],
         "upvotes": 17,
         "github_repo": "https://github.com/haoyuhsu/Unified-LDM",
-        "github_stars": 10,
+        "github_stars": 11,
         "published_at": "2026-11-21T00:00:00.000Z",
         "num_comments": 2
       },
@@ -320316,6 +320316,24 @@
         "published_at": "2026-11-23T00:00:00.000Z",
         "num_comments": 2
       },
+      "2611.25927": {
+        "id": "2611.25927",
+        "title": "Fast-JEPA: Advancing the Success-Latency Frontier for Latent World Models",
+        "authors": [
+          "Yao Zhang",
+          "Bin Yu",
+          "Shijie Lian",
+          "Haishan Liu",
+          "Changti Wu",
+          "Yu Wu",
+          "Kai Chen"
+        ],
+        "upvotes": 14,
+        "github_repo": "https://github.com/DeepCybo-PhysAI/Fast-JEPA",
+        "github_stars": 43,
+        "published_at": "2026-11-19T00:00:00.000Z",
+        "num_comments": 1
+      },
       "2611.28833": {
         "id": "2611.28833",
         "title": "Self-WSP: Can Language Models Improve Themselves Through Weight-Space Programming?",
@@ -320368,24 +320386,6 @@
         "github_stars": null,
         "published_at": "2026-11-23T00:00:00.000Z",
         "num_comments": 2
-      },
-      "2611.25927": {
-        "id": "2611.25927",
-        "title": "Fast-JEPA: Advancing the Success-Latency Frontier for Latent World Models",
-        "authors": [
-          "Yao Zhang",
-          "Bin Yu",
-          "Shijie Lian",
-          "Haishan Liu",
-          "Changti Wu",
-          "Yu Wu",
-          "Kai Chen"
-        ],
-        "upvotes": 12,
-        "github_repo": "https://github.com/DeepCybo-PhysAI/Fast-JEPA",
-        "github_stars": 42,
-        "published_at": "2026-11-19T00:00:00.000Z",
-        "num_comments": 1
       },
       "2611.30813": {
         "id": "2611.30813",
@@ -321084,7 +321084,7 @@
     }
   },
   "2026-11-25": {
-    "fetched_at": "2026-12-16T04:13:56.592541",
+    "fetched_at": "2026-12-16T19:23:44.105132",
     "count": 59,
     "papers": {
       "2611.30634": {
@@ -321098,7 +321098,7 @@
         ],
         "upvotes": 102,
         "github_repo": "https://github.com/Caiyun-AI/LoomFormer",
-        "github_stars": 27,
+        "github_stars": 28,
         "published_at": "2026-11-23T00:00:00.000Z",
         "num_comments": 3
       },
@@ -321410,7 +321410,7 @@
         ],
         "upvotes": 18,
         "github_repo": "https://github.com/Kiteretsu77/CodecOPSD",
-        "github_stars": 215,
+        "github_stars": 218,
         "published_at": "2026-11-23T00:00:00.000Z",
         "num_comments": 2
       },
@@ -321641,7 +321641,7 @@
         ],
         "upvotes": 10,
         "github_repo": "https://github.com/nahyeonkaty/residual-guidance",
-        "github_stars": 14,
+        "github_stars": 15,
         "published_at": "2026-11-24T00:00:00.000Z",
         "num_comments": 2
       },
@@ -322161,7 +322161,7 @@
     }
   },
   "2026-11-26": {
-    "fetched_at": "2026-12-16T04:13:55.488234",
+    "fetched_at": "2026-12-16T19:23:42.908803",
     "count": 60,
     "papers": {
       "2611.34923": {
@@ -322177,7 +322177,7 @@
         ],
         "upvotes": 97,
         "github_repo": "https://github.com/hustvl/MoLT",
-        "github_stars": 187,
+        "github_stars": 188,
         "published_at": "2026-11-25T00:00:00.000Z",
         "num_comments": 3
       },
@@ -322309,9 +322309,9 @@
           "Pengfei Xiong",
           "Wei Zhang"
         ],
-        "upvotes": 75,
+        "upvotes": 74,
         "github_repo": "https://github.com/OneBoxCream/DyLoMo-DiT",
-        "github_stars": 285,
+        "github_stars": 309,
         "published_at": "2026-11-23T00:00:00.000Z",
         "num_comments": 5
       },
@@ -322467,7 +322467,7 @@
         ],
         "upvotes": 24,
         "github_repo": "https://github.com/White-YC/pixelmatte",
-        "github_stars": 188,
+        "github_stars": 189,
         "published_at": "2026-11-25T00:00:00.000Z",
         "num_comments": 4
       },
@@ -322563,7 +322563,7 @@
         ],
         "upvotes": 18,
         "github_repo": "https://github.com/nvidia-nemo/labs-OO-Agents",
-        "github_stars": 2449,
+        "github_stars": 2455,
         "published_at": "2026-11-25T00:00:00.000Z",
         "num_comments": 5
       },
@@ -322584,7 +322584,7 @@
         ],
         "upvotes": 18,
         "github_repo": "https://github.com/uanu2002/TT-RSI",
-        "github_stars": 42,
+        "github_stars": 43,
         "published_at": "2026-11-23T00:00:00.000Z",
         "num_comments": 4
       },
@@ -322772,7 +322772,7 @@
         ],
         "upvotes": 12,
         "github_repo": "https://github.com/kaiknower/RoboEvo2",
-        "github_stars": 20,
+        "github_stars": 21,
         "published_at": "2026-11-25T00:00:00.000Z",
         "num_comments": 2
       },
@@ -323339,7 +323339,7 @@
         ],
         "upvotes": 1,
         "github_repo": "https://github.com/InSAI-Lab/GOLD-SLAM",
-        "github_stars": 11,
+        "github_stars": 12,
         "published_at": "2026-11-24T00:00:00.000Z",
         "num_comments": 2
       },
@@ -323374,7 +323374,7 @@
     }
   },
   "2026-11-27": {
-    "fetched_at": "2026-12-16T04:13:54.397854",
+    "fetched_at": "2026-12-16T19:23:41.767125",
     "count": 22,
     "papers": {
       "2611.34051": {
@@ -323544,7 +323544,7 @@
         ],
         "upvotes": 31,
         "github_repo": "https://github.com/ghost233lism/StateWeaver",
-        "github_stars": 164,
+        "github_stars": 165,
         "published_at": "2026-11-25T00:00:00.000Z",
         "num_comments": 2
       },
@@ -323832,7 +323832,7 @@
     }
   },
   "2026-12-01": {
-    "fetched_at": "2026-12-16T04:13:52.239051",
+    "fetched_at": "2026-12-16T19:23:39.487332",
     "count": 94,
     "papers": {
       "2611.41434": {
@@ -323881,7 +323881,7 @@
           "Xiangnan He",
           "Xia Hu"
         ],
-        "upvotes": 118,
+        "upvotes": 119,
         "github_repo": null,
         "github_stars": null,
         "published_at": "2026-11-30T00:00:00.000Z",
@@ -323901,7 +323901,7 @@
         ],
         "upvotes": 111,
         "github_repo": "https://github.com/datamllab/LoopTitan",
-        "github_stars": 370,
+        "github_stars": 373,
         "published_at": "2026-11-25T00:00:00.000Z",
         "num_comments": 4
       },
@@ -323987,7 +323987,7 @@
         ],
         "upvotes": 98,
         "github_repo": "https://github.com/InfRec-Cardinal/AAAWorld",
-        "github_stars": 155,
+        "github_stars": 156,
         "published_at": "2026-11-28T00:00:00.000Z",
         "num_comments": 2
       },
@@ -324060,7 +324060,7 @@
         ],
         "upvotes": 62,
         "github_repo": "https://github.com/OceanMind-Lab/MarrBench",
-        "github_stars": 77,
+        "github_stars": 81,
         "published_at": "2026-11-22T00:00:00.000Z",
         "num_comments": 5
       },
@@ -324134,7 +324134,7 @@
         ],
         "upvotes": 51,
         "github_repo": "https://github.com/Luo-Yihang/Mundo",
-        "github_stars": 443,
+        "github_stars": 444,
         "published_at": "2026-11-27T00:00:00.000Z",
         "num_comments": 3
       },
@@ -324250,21 +324250,6 @@
         "published_at": "2026-11-26T00:00:00.000Z",
         "num_comments": 2
       },
-      "2611.37943": {
-        "id": "2611.37943",
-        "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
-        "authors": [
-          "Hai-Long Sun",
-          "Chenglei Wang",
-          "Jingdong Chen",
-          "Han Peng"
-        ],
-        "upvotes": 34,
-        "github_repo": null,
-        "github_stars": null,
-        "published_at": "2026-11-27T00:00:00.000Z",
-        "num_comments": 2
-      },
       "2611.40926": {
         "id": "2611.40926",
         "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
@@ -324306,11 +324291,26 @@
           "Tianxiang Jiang",
           "Yilin Long"
         ],
-        "upvotes": 33,
+        "upvotes": 34,
         "github_repo": null,
         "github_stars": null,
         "published_at": "2026-11-30T00:00:00.000Z",
         "num_comments": 3
+      },
+      "2611.37943": {
+        "id": "2611.37943",
+        "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+        "authors": [
+          "Hai-Long Sun",
+          "Chenglei Wang",
+          "Jingdong Chen",
+          "Han Peng"
+        ],
+        "upvotes": 34,
+        "github_repo": null,
+        "github_stars": null,
+        "published_at": "2026-11-27T00:00:00.000Z",
+        "num_comments": 2
       },
       "2611.39519": {
         "id": "2611.39519",
@@ -324408,7 +324408,7 @@
         ],
         "upvotes": 29,
         "github_repo": "https://github.com/real2worlds2real/real2worlds2real",
-        "github_stars": 339,
+        "github_stars": 351,
         "published_at": "2026-11-23T00:00:00.000Z",
         "num_comments": 2
       },
@@ -324516,7 +324516,7 @@
         ],
         "upvotes": 23,
         "github_repo": "https://github.com/FrontierVideo/FrontierVideo",
-        "github_stars": 247,
+        "github_stars": 248,
         "published_at": "2026-11-29T00:00:00.000Z",
         "num_comments": 2
       },
@@ -324559,7 +324559,7 @@
         ],
         "upvotes": 19,
         "github_repo": "https://github.com/hustvl/MeT",
-        "github_stars": 190,
+        "github_stars": 192,
         "published_at": "2026-11-27T00:00:00.000Z",
         "num_comments": 5
       },
@@ -324666,7 +324666,7 @@
         ],
         "upvotes": 16,
         "github_repo": "https://github.com/Aawangas/ref-renderer",
-        "github_stars": 24,
+        "github_stars": 25,
         "published_at": "2026-11-30T00:00:00.000Z",
         "num_comments": 2
       },
@@ -324685,7 +324685,7 @@
         ],
         "upvotes": 16,
         "github_repo": "https://github.com/zju3dv/RoboRecast",
-        "github_stars": 14,
+        "github_stars": 15,
         "published_at": "2026-11-24T00:00:00.000Z",
         "num_comments": 2
       },
@@ -325771,6 +325771,21 @@
         "published_at": "2026-11-28T00:00:00.000Z",
         "num_comments": 2
       },
+      "2611.33368": {
+        "id": "2611.33368",
+        "title": "Searching Ultra-Long Videos with Decision Models",
+        "authors": [
+          "Ce Zhang",
+          "Baiqi Li",
+          "Seongsu Ha",
+          "Gedas Bertasius"
+        ],
+        "upvotes": 3,
+        "github_repo": "https://github.com/CeeZh/DeLoVi",
+        "github_stars": 3,
+        "published_at": "2026-11-24T00:00:00.000Z",
+        "num_comments": 2
+      },
       "2611.03617": {
         "id": "2611.03617",
         "title": "Tracing the Scientific Discovery Capacity of LLMs to Their Training Data",
@@ -325953,21 +325968,6 @@
         "published_at": "2026-11-24T00:00:00.000Z",
         "num_comments": 1
       },
-      "2611.33368": {
-        "id": "2611.33368",
-        "title": "Searching Ultra-Long Videos with Decision Models",
-        "authors": [
-          "Ce Zhang",
-          "Baiqi Li",
-          "Seongsu Ha",
-          "Gedas Bertasius"
-        ],
-        "upvotes": 2,
-        "github_repo": "https://github.com/CeeZh/DeLoVi",
-        "github_stars": 3,
-        "published_at": "2026-11-24T00:00:00.000Z",
-        "num_comments": 2
-      },
       "2611.36444": {
         "id": "2611.36444",
         "title": "Beyond Hierarchical Alignment: Distilling Teacher Diversity for Brain Visual Decoding",
@@ -326067,7 +326067,7 @@
         ],
         "upvotes": 2,
         "github_repo": "https://github.com/emirhanbilgic/TERZI",
-        "github_stars": 40,
+        "github_stars": 41,
         "published_at": "2026-11-24T00:00:00.000Z",
         "num_comments": 1
       },
@@ -326154,7 +326154,7 @@
         ],
         "upvotes": 0,
         "github_repo": "https://github.com/leggedrobotics/terrain-grounded-imagination",
-        "github_stars": 366,
+        "github_stars": 371,
         "published_at": "2026-11-30T00:00:00.000Z",
         "num_comments": 1
       },
@@ -326181,7 +326181,7 @@
     }
   },
   "2026-11-30": {
-    "fetched_at": "2026-12-16T04:13:53.333584",
+    "fetched_at": "2026-12-16T19:23:40.656912",
     "count": 74,
     "papers": {
       "2611.35081": {
@@ -326226,7 +326226,7 @@
           "Pinjia He",
           "Xiaoying Tang"
         ],
-        "upvotes": 76,
+        "upvotes": 75,
         "github_repo": "https://github.com/beita6969/BaseRSI",
         "github_stars": 71,
         "published_at": "2026-11-18T00:00:00.000Z",
@@ -326298,7 +326298,7 @@
         ],
         "upvotes": 52,
         "github_repo": "https://github.com/MediaStorm-Tech/MediaStormBench",
-        "github_stars": 128,
+        "github_stars": 129,
         "published_at": "2026-11-24T00:00:00.000Z",
         "num_comments": 2
       },
@@ -326482,7 +326482,7 @@
         ],
         "upvotes": 24,
         "github_repo": "https://github.com/Sylvan820/sglang-dmtp",
-        "github_stars": 160,
+        "github_stars": 168,
         "published_at": "2026-11-27T00:00:00.000Z",
         "num_comments": 5
       },
@@ -326545,7 +326545,7 @@
         ],
         "upvotes": 19,
         "github_repo": "https://github.com/workflowcad/Workflow-CAD",
-        "github_stars": 45,
+        "github_stars": 46,
         "published_at": "2026-11-28T00:00:00.000Z",
         "num_comments": 9
       },
@@ -326630,7 +326630,7 @@
         ],
         "upvotes": 16,
         "github_repo": "https://github.com/aim-uofa/RoboHarness-RL",
-        "github_stars": 31,
+        "github_stars": 32,
         "published_at": "2026-11-24T00:00:00.000Z",
         "num_comments": 2
       },
@@ -326650,7 +326650,7 @@
         ],
         "upvotes": 15,
         "github_repo": "https://github.com/Robbyant/lingbot-map-v2",
-        "github_stars": 777,
+        "github_stars": 779,
         "published_at": "2026-11-26T00:00:00.000Z",
         "num_comments": 2
       },
@@ -326802,7 +326802,7 @@
         ],
         "upvotes": 11,
         "github_repo": "https://github.com/YeyingLab/MaLiang",
-        "github_stars": 17,
+        "github_stars": 18,
         "published_at": "2026-11-26T00:00:00.000Z",
         "num_comments": 4
       },
@@ -327095,7 +327095,7 @@
         ],
         "upvotes": 7,
         "github_repo": "https://github.com/lqh1106/mu-bench",
-        "github_stars": 16,
+        "github_stars": 20,
         "published_at": "2026-11-25T00:00:00.000Z",
         "num_comments": 2
       },
@@ -327142,7 +327142,7 @@
         ],
         "upvotes": 5,
         "github_repo": "https://github.com/duanhuiran/Decide-then-Render",
-        "github_stars": 34,
+        "github_stars": 36,
         "published_at": "2026-11-23T00:00:00.000Z",
         "num_comments": 2
       },
@@ -327531,7 +327531,7 @@
         ],
         "upvotes": 1,
         "github_repo": "https://github.com/stereohand/StereoHand",
-        "github_stars": 9,
+        "github_stars": 10,
         "published_at": "2026-11-26T00:00:00.000Z",
         "num_comments": 2
       },
@@ -327615,7 +327615,7 @@
     }
   },
   "2026-12-02": {
-    "fetched_at": "2026-12-16T04:13:51.122641",
+    "fetched_at": "2026-12-16T19:23:38.289361",
     "count": 88,
     "papers": {
       "2612.02428": {
@@ -327667,7 +327667,7 @@
         ],
         "upvotes": 127,
         "github_repo": "https://github.com/GenRender-Hub/Awesome-Generative-Renderers",
-        "github_stars": 185,
+        "github_stars": 188,
         "published_at": "2026-12-01T00:00:00.000Z",
         "num_comments": 4
       },
@@ -327686,9 +327686,9 @@
           "Jihua Zhu",
           "Chong Luo"
         ],
-        "upvotes": 120,
+        "upvotes": 122,
         "github_repo": "https://github.com/microsoft/FreeHand",
-        "github_stars": 12319,
+        "github_stars": 12509,
         "published_at": "2026-12-01T00:00:00.000Z",
         "num_comments": 7
       },
@@ -327716,7 +327716,7 @@
         ],
         "upvotes": 62,
         "github_repo": "https://github.com/InternLM/Sage-Interaction",
-        "github_stars": 137,
+        "github_stars": 138,
         "published_at": "2026-12-01T00:00:00.000Z",
         "num_comments": 3
       },
@@ -327872,27 +327872,9 @@
         ],
         "upvotes": 33,
         "github_repo": "https://github.com/Lexie-YU/LeanWAM",
-        "github_stars": 28,
+        "github_stars": 29,
         "published_at": "2026-12-01T00:00:00.000Z",
         "num_comments": 3
-      },
-      "2611.39353": {
-        "id": "2611.39353",
-        "title": "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",
-        "authors": [
-          "Hangui Lin",
-          "Yan Shu",
-          "Zequn Yang",
-          "Xuanming Shang",
-          "Yuhang Han",
-          "Wenbin Duan",
-          "Teng Long"
-        ],
-        "upvotes": 28,
-        "github_repo": "https://github.com/Sammy20207109/LIFE-VLR",
-        "github_stars": 15,
-        "published_at": "2026-11-29T00:00:00.000Z",
-        "num_comments": 1
       },
       "2611.38151": {
         "id": "2611.38151",
@@ -327917,23 +327899,6 @@
         "published_at": "2026-11-27T00:00:00.000Z",
         "num_comments": 3
       },
-      "2611.40699": {
-        "id": "2611.40699",
-        "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
-        "authors": [
-          "Guanzhou Lan",
-          "Xukun Qin",
-          "Pingrui Zhang",
-          "Yuqi Yang",
-          "Zhigang Wang",
-          "Bin Zhao"
-        ],
-        "upvotes": 26,
-        "github_repo": "https://github.com/SHAILAB-IPEC/EZCAM",
-        "github_stars": 144,
-        "published_at": "2026-11-30T00:00:00.000Z",
-        "num_comments": 3
-      },
       "2612.02403": {
         "id": "2612.02403",
         "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
@@ -327950,11 +327915,46 @@
           "Ali Thabet",
           "Jiebo Luo"
         ],
-        "upvotes": 26,
+        "upvotes": 27,
         "github_repo": "https://github.com/inFaaa/DominoPlanner",
-        "github_stars": 22,
+        "github_stars": 24,
         "published_at": "2026-12-01T00:00:00.000Z",
         "num_comments": 2
+      },
+      "2611.40699": {
+        "id": "2611.40699",
+        "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
+        "authors": [
+          "Guanzhou Lan",
+          "Xukun Qin",
+          "Pingrui Zhang",
+          "Yuqi Yang",
+          "Zhigang Wang",
+          "Bin Zhao"
+        ],
+        "upvotes": 26,
+        "github_repo": "https://github.com/SHAILAB-IPEC/EZCAM",
+        "github_stars": 147,
+        "published_at": "2026-11-30T00:00:00.000Z",
+        "num_comments": 3
+      },
+      "2611.39353": {
+        "id": "2611.39353",
+        "title": "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",
+        "authors": [
+          "Hangui Lin",
+          "Yan Shu",
+          "Zequn Yang",
+          "Xuanming Shang",
+          "Yuhang Han",
+          "Wenbin Duan",
+          "Teng Long"
+        ],
+        "upvotes": 26,
+        "github_repo": "https://github.com/Sammy20207109/LIFE-VLR",
+        "github_stars": 15,
+        "published_at": "2026-11-29T00:00:00.000Z",
+        "num_comments": 1
       },
       "2612.00577": {
         "id": "2612.00577",
@@ -328031,7 +328031,7 @@
         ],
         "upvotes": 23,
         "github_repo": "https://github.com/XUjiayi777/DriveRender",
-        "github_stars": 52,
+        "github_stars": 53,
         "published_at": "2026-12-02T00:00:00.000Z",
         "num_comments": 3
       },
@@ -328171,7 +328171,7 @@
         ],
         "upvotes": 18,
         "github_repo": "https://github.com/Einsia/InsightPro",
-        "github_stars": 130,
+        "github_stars": 139,
         "published_at": "2026-11-30T00:00:00.000Z",
         "num_comments": 1
       },
@@ -328226,7 +328226,7 @@
         ],
         "upvotes": 16,
         "github_repo": "https://github.com/vlm-as-policy/RoMA",
-        "github_stars": 178,
+        "github_stars": 191,
         "published_at": "2026-11-30T00:00:00.000Z",
         "num_comments": 2
       },
@@ -328256,7 +328256,7 @@
         ],
         "upvotes": 15,
         "github_repo": "https://github.com/TilemahosAravanis/MySAM",
-        "github_stars": 18,
+        "github_stars": 19,
         "published_at": "2026-12-01T00:00:00.000Z",
         "num_comments": 1
       },
@@ -328328,7 +328328,7 @@
         ],
         "upvotes": 14,
         "github_repo": "https://github.com/livecraft-benchmark/livecraft",
-        "github_stars": 4,
+        "github_stars": 5,
         "published_at": "2026-11-30T00:00:00.000Z",
         "num_comments": 2
       },
@@ -328428,7 +328428,7 @@
         ],
         "upvotes": 12,
         "github_repo": "https://github.com/Enderfga/Agent2Figure",
-        "github_stars": 21,
+        "github_stars": 23,
         "published_at": "2026-12-01T00:00:00.000Z",
         "num_comments": 2
       },
@@ -328472,7 +328472,7 @@
         ],
         "upvotes": 11,
         "github_repo": "https://github.com/Garfield-kh/ProxyVerse-15K",
-        "github_stars": 45,
+        "github_stars": 46,
         "published_at": "2026-11-26T00:00:00.000Z",
         "num_comments": 2
       },
@@ -328564,7 +328564,7 @@
         ],
         "upvotes": 9,
         "github_repo": "https://github.com/Alice-in-oven/PoolBot",
-        "github_stars": 10,
+        "github_stars": 11,
         "published_at": "2026-12-01T00:00:00.000Z",
         "num_comments": 1
       },
@@ -328746,7 +328746,7 @@
         ],
         "upvotes": 6,
         "github_repo": "https://github.com/onehumanbeing/esp32-iphone-agent",
-        "github_stars": 6190,
+        "github_stars": 6211,
         "published_at": "2026-12-01T00:00:00.000Z",
         "num_comments": 2
       },
@@ -329105,7 +329105,7 @@
         ],
         "upvotes": 2,
         "github_repo": "https://github.com/TomTomTommi/SGT",
-        "github_stars": 25,
+        "github_stars": 26,
         "published_at": "2026-12-01T00:00:00.000Z",
         "num_comments": 2
       },
@@ -329266,7 +329266,7 @@
     }
   },
   "2026-12-03": {
-    "fetched_at": "2026-12-16T04:13:50.009346",
+    "fetched_at": "2026-12-16T19:23:37.144238",
     "count": 64,
     "papers": {
       "2612.04362": {
@@ -329329,9 +329329,9 @@
           "Fangfu Liu",
           "Jiangran Lyu"
         ],
-        "upvotes": 116,
+        "upvotes": 112,
         "github_repo": "https://github.com/MirroS-Lab/EmbodiVerse",
-        "github_stars": 319,
+        "github_stars": 343,
         "published_at": "2026-12-02T00:00:00.000Z",
         "num_comments": 2
       },
@@ -329449,9 +329449,9 @@
           "Jing Lyu",
           "Yali Wang"
         ],
-        "upvotes": 59,
+        "upvotes": 57,
         "github_repo": "https://github.com/WeChatCV/WeGen2",
-        "github_stars": 530,
+        "github_stars": 531,
         "published_at": "2026-12-01T00:00:00.000Z",
         "num_comments": 3
       },
@@ -329478,7 +329478,7 @@
         ],
         "upvotes": 49,
         "github_repo": "https://github.com/molinx-ai/Neso",
-        "github_stars": 158,
+        "github_stars": 160,
         "published_at": "2026-12-01T00:00:00.000Z",
         "num_comments": 3
       },
@@ -329664,7 +329664,7 @@
         ],
         "upvotes": 33,
         "github_repo": "https://github.com/imbernoulli/fantastic-ml",
-        "github_stars": 103,
+        "github_stars": 105,
         "published_at": "2026-12-02T00:00:00.000Z",
         "num_comments": 2
       },
@@ -329744,7 +329744,7 @@
         ],
         "upvotes": 20,
         "github_repo": "https://github.com/PaddlePaddle/PaddleOCR",
-        "github_stars": 94513,
+        "github_stars": 94551,
         "published_at": "2026-12-02T00:00:00.000Z",
         "num_comments": 8
       },
@@ -330322,7 +330322,7 @@
         ],
         "upvotes": 11,
         "github_repo": "https://github.com/YijingGuo-June/PVGT",
-        "github_stars": 41,
+        "github_stars": 42,
         "published_at": "2026-12-02T00:00:00.000Z",
         "num_comments": 2
       },
@@ -330367,7 +330367,7 @@
         ],
         "upvotes": 10,
         "github_repo": "https://github.com/CMLab-Korea/arXiv-STLoD-GS",
-        "github_stars": 4,
+        "github_stars": 5,
         "published_at": "2026-12-02T00:00:00.000Z",
         "num_comments": 2
       },
@@ -330564,7 +330564,7 @@
         ],
         "upvotes": 6,
         "github_repo": "https://github.com/taco-group/VideoBanana",
-        "github_stars": 11,
+        "github_stars": 12,
         "published_at": "2026-11-26T00:00:00.000Z",
         "num_comments": 2
       },
@@ -330644,7 +330644,7 @@
         ],
         "upvotes": 4,
         "github_repo": "https://github.com/llmsforall/millie-runtime",
-        "github_stars": 98,
+        "github_stars": 105,
         "published_at": "2026-11-30T00:00:00.000Z",
         "num_comments": 2
       },
@@ -330974,7 +330974,7 @@
     }
   },
   "2026-12-04": {
-    "fetched_at": "2026-12-16T04:13:48.915541",
+    "fetched_at": "2026-12-16T19:23:35.991429",
     "count": 78,
     "papers": {
       "2612.03907": {
@@ -330992,7 +330992,7 @@
           "Bin Shao",
           "Jiyan He"
         ],
-        "upvotes": 149,
+        "upvotes": 147,
         "github_repo": "https://github.com/zgcagi/Recurloop",
         "github_stars": 113,
         "published_at": "2026-12-02T00:00:00.000Z",
@@ -331013,9 +331013,9 @@
           "Sujung Kim",
           "Jin-Hwa Kim"
         ],
-        "upvotes": 123,
+        "upvotes": 124,
         "github_repo": "https://github.com/naver-ai/seoul-world-model-2",
-        "github_stars": 164,
+        "github_stars": 166,
         "published_at": "2026-12-03T00:00:00.000Z",
         "num_comments": 3
       },
@@ -331039,7 +331039,7 @@
         "github_repo": "https://github.com/DANG-ai/ScreenSpot-Efficiency-Code",
         "github_stars": 41,
         "published_at": "2026-11-30T00:00:00.000Z",
-        "num_comments": 10
+        "num_comments": 11
       },
       "2612.06322": {
         "id": "2612.06322",
@@ -331111,7 +331111,7 @@
         ],
         "upvotes": 49,
         "github_repo": "https://github.com/NVlabs/USDCraft",
-        "github_stars": 352,
+        "github_stars": 353,
         "published_at": "2026-12-02T00:00:00.000Z",
         "num_comments": 3
       },
@@ -331124,7 +331124,7 @@
           "Jinheon Baek",
           "Jinwoo Shin"
         ],
-        "upvotes": 43,
+        "upvotes": 44,
         "github_repo": "https://github.com/yanghyeonseo/GPL",
         "github_stars": 4,
         "published_at": "2026-12-02T00:00:00.000Z",
@@ -331240,7 +331240,7 @@
         ],
         "upvotes": 33,
         "github_repo": "https://github.com/allenai/dr-tulu2",
-        "github_stars": 114,
+        "github_stars": 115,
         "published_at": "2026-12-01T00:00:00.000Z",
         "num_comments": 3
       },
@@ -331307,18 +331307,6 @@
         "published_at": "2026-12-03T00:00:00.000Z",
         "num_comments": 2
       },
-      "2612.04759": {
-        "id": "2612.04759",
-        "title": "Nostos: Towards Place Permanence in Interactive World Generation",
-        "authors": [
-          "Guoxi Huang"
-        ],
-        "upvotes": 27,
-        "github_repo": "https://github.com/BinCVER/nostos",
-        "github_stars": 170,
-        "published_at": "2026-12-03T00:00:00.000Z",
-        "num_comments": 3
-      },
       "2612.05986": {
         "id": "2612.05986",
         "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
@@ -331358,6 +331346,18 @@
         "github_stars": null,
         "published_at": "2026-12-04T00:00:00.000Z",
         "num_comments": 2
+      },
+      "2612.04759": {
+        "id": "2612.04759",
+        "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+        "authors": [
+          "Guoxi Huang"
+        ],
+        "upvotes": 24,
+        "github_repo": "https://github.com/BinCVER/nostos",
+        "github_stars": 171,
+        "published_at": "2026-12-03T00:00:00.000Z",
+        "num_comments": 3
       },
       "2611.40816": {
         "id": "2611.40816",
@@ -331413,7 +331413,7 @@
         ],
         "upvotes": 20,
         "github_repo": "https://github.com/Skywalker-yqz/CodingDINO",
-        "github_stars": 115,
+        "github_stars": 135,
         "published_at": "2026-11-30T00:00:00.000Z",
         "num_comments": 2
       },
@@ -331465,7 +331465,7 @@
         ],
         "upvotes": 18,
         "github_repo": "https://github.com/aim-uofa/TTT-Drive",
-        "github_stars": 18,
+        "github_stars": 19,
         "published_at": "2026-12-02T00:00:00.000Z",
         "num_comments": 2
       },
@@ -331496,7 +331496,7 @@
         ],
         "upvotes": 16,
         "github_repo": "https://github.com/Hleephilip/ProbFormer_public",
-        "github_stars": 19,
+        "github_stars": 18,
         "published_at": "2026-12-03T00:00:00.000Z",
         "num_comments": 2
       },
@@ -331551,6 +331551,23 @@
         "published_at": "2026-12-02T00:00:00.000Z",
         "num_comments": 1
       },
+      "2612.06318": {
+        "id": "2612.06318",
+        "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+        "authors": [
+          "Mian-Heng Shan",
+          "Cheng-De Fan",
+          "Cheng-Yu Yang",
+          "Cheng-Kuan Lin",
+          "Yu-Chee Tseng",
+          "Yu-Lun Liu"
+        ],
+        "upvotes": 14,
+        "github_repo": "https://github.com/samynhn/LiteCa",
+        "github_stars": 87,
+        "published_at": "2026-12-03T00:00:00.000Z",
+        "num_comments": 2
+      },
       "2611.38866": {
         "id": "2611.38866",
         "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
@@ -331603,23 +331620,6 @@
         "published_at": "2026-12-03T00:00:00.000Z",
         "num_comments": 2
       },
-      "2612.06318": {
-        "id": "2612.06318",
-        "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-        "authors": [
-          "Mian-Heng Shan",
-          "Cheng-De Fan",
-          "Cheng-Yu Yang",
-          "Cheng-Kuan Lin",
-          "Yu-Chee Tseng",
-          "Yu-Lun Liu"
-        ],
-        "upvotes": 13,
-        "github_repo": "https://github.com/samynhn/LiteCa",
-        "github_stars": 81,
-        "published_at": "2026-12-03T00:00:00.000Z",
-        "num_comments": 2
-      },
       "2612.06003": {
         "id": "2612.06003",
         "title": "Towards Training Your Language Flow Model from Scratch",
@@ -331647,7 +331647,7 @@
         ],
         "upvotes": 13,
         "github_repo": "https://github.com/TensorLean/TensorLean",
-        "github_stars": 325,
+        "github_stars": 332,
         "published_at": "2026-12-03T00:00:00.000Z",
         "num_comments": 3
       },
@@ -331670,7 +331670,7 @@
         ],
         "upvotes": 12,
         "github_repo": "https://github.com/google-research/x-as-policies",
-        "github_stars": 122,
+        "github_stars": 123,
         "published_at": "2026-11-25T00:00:00.000Z",
         "num_comments": 3
       },
@@ -331690,7 +331690,7 @@
         ],
         "upvotes": 10,
         "github_repo": "https://github.com/phai-lab/ViewNext",
-        "github_stars": 131,
+        "github_stars": 134,
         "published_at": "2026-12-03T00:00:00.000Z",
         "num_comments": 4
       },
@@ -331780,7 +331780,7 @@
         ],
         "upvotes": 8,
         "github_repo": "https://github.com/LumineResearch/Lumine2",
-        "github_stars": 2208,
+        "github_stars": 2257,
         "published_at": "2026-12-01T00:00:00.000Z",
         "num_comments": 2
       },
@@ -331824,7 +331824,7 @@
         ],
         "upvotes": 7,
         "github_repo": "https://github.com/PLAN-Lab/WDDQ",
-        "github_stars": 16,
+        "github_stars": 17,
         "published_at": "2026-12-03T00:00:00.000Z",
         "num_comments": 2
       },
@@ -331879,7 +331879,7 @@
         ],
         "upvotes": 6,
         "github_repo": "https://github.com/InSync-robotics/InSync",
-        "github_stars": 125,
+        "github_stars": 128,
         "published_at": "2026-12-01T00:00:00.000Z",
         "num_comments": 2
       },
@@ -332124,7 +332124,7 @@
         ],
         "upvotes": 3,
         "github_repo": "https://github.com/Ziruiwang409/Complete3D",
-        "github_stars": 26,
+        "github_stars": 27,
         "published_at": "2026-12-02T00:00:00.000Z",
         "num_comments": 2
       },
@@ -332171,7 +332171,7 @@
         ],
         "upvotes": 2,
         "github_repo": "https://github.com/nicolasugrinovic/ARC3D",
-        "github_stars": 47,
+        "github_stars": 49,
         "published_at": "2026-12-01T00:00:00.000Z",
         "num_comments": 2
       },
@@ -332305,7 +332305,7 @@
         ],
         "upvotes": 2,
         "github_repo": "https://github.com/Manifestro/caesura",
-        "github_stars": 215,
+        "github_stars": 214,
         "published_at": "2026-12-03T00:00:00.000Z",
         "num_comments": 2
       },
@@ -332438,7 +332438,7 @@
     }
   },
   "2026-12-07": {
-    "fetched_at": "2026-12-16T04:13:47.790483",
+    "fetched_at": "2026-12-16T19:23:34.829343",
     "count": 54,
     "papers": {
       "2612.04464": {
@@ -332517,7 +332517,7 @@
         ],
         "upvotes": 42,
         "github_repo": "https://github.com/robingg1/CodeV",
-        "github_stars": 95,
+        "github_stars": 98,
         "published_at": "2026-12-04T00:00:00.000Z",
         "num_comments": 3
       },
@@ -332589,7 +332589,7 @@
         ],
         "upvotes": 28,
         "github_repo": "https://github.com/OpenDCAI/GameFactory-3A",
-        "github_stars": 1894,
+        "github_stars": 1903,
         "published_at": "2026-12-02T00:00:00.000Z",
         "num_comments": 2
       },
@@ -332608,7 +332608,7 @@
         ],
         "upvotes": 26,
         "github_repo": "https://github.com/baojudezeze/DaRo",
-        "github_stars": 48,
+        "github_stars": 49,
         "published_at": "2026-12-03T00:00:00.000Z",
         "num_comments": 2
       },
@@ -332636,7 +332636,7 @@
         ],
         "upvotes": 24,
         "github_repo": "https://github.com/SalesforceAIResearch/BLIP-3D",
-        "github_stars": 229,
+        "github_stars": 233,
         "published_at": "2026-12-03T00:00:00.000Z",
         "num_comments": 3
       },
@@ -332663,7 +332663,7 @@
           "Masahiro Shimose",
           "Eugene Cheah"
         ],
-        "upvotes": 20,
+        "upvotes": 21,
         "github_repo": "https://github.com/featherless-ai/LoD-paper",
         "github_stars": 4,
         "published_at": "2026-11-04T00:00:00.000Z",
@@ -332705,7 +332705,7 @@
         ],
         "upvotes": 20,
         "github_repo": "https://github.com/GuangYuanKK/EasySwitch",
-        "github_stars": 64,
+        "github_stars": 71,
         "published_at": "2026-12-03T00:00:00.000Z",
         "num_comments": 2
       },
@@ -332731,7 +332731,7 @@
         ],
         "upvotes": 19,
         "github_repo": "https://github.com/Tongyi-MAI/MobileWorld-Safety",
-        "github_stars": 5,
+        "github_stars": 9,
         "published_at": "2026-12-04T00:00:00.000Z",
         "num_comments": 3
       },
@@ -332938,7 +332938,7 @@
         ],
         "upvotes": 9,
         "github_repo": "https://github.com/royvelich/gtm",
-        "github_stars": 22,
+        "github_stars": 23,
         "published_at": "2026-12-03T00:00:00.000Z",
         "num_comments": 2
       },
@@ -332981,7 +332981,7 @@
         ],
         "upvotes": 8,
         "github_repo": "https://github.com/facebookresearch/autoformbench",
-        "github_stars": 23,
+        "github_stars": 24,
         "published_at": "2026-10-04T00:00:00.000Z",
         "num_comments": 2
       },
@@ -333014,7 +333014,7 @@
         ],
         "upvotes": 7,
         "github_repo": "https://github.com/cvg/stereovit",
-        "github_stars": 89,
+        "github_stars": 90,
         "published_at": "2026-12-04T00:00:00.000Z",
         "num_comments": 2
       },
@@ -333490,7 +333490,7 @@
     }
   },
   "2026-12-08": {
-    "fetched_at": "2026-12-16T04:13:46.706540",
+    "fetched_at": "2026-12-16T19:23:33.643390",
     "count": 76,
     "papers": {
       "2612.05429": {
@@ -333536,9 +333536,9 @@
           "Jianfei Chen",
           "Jun Zhu"
         ],
-        "upvotes": 194,
+        "upvotes": 184,
         "github_repo": "https://github.com/shengshu-ai/Vidu-S3",
-        "github_stars": 1745,
+        "github_stars": 1780,
         "published_at": "2026-12-03T00:00:00.000Z",
         "num_comments": 3
       },
@@ -333556,7 +333556,7 @@
           "Dongyoon Han",
           "Sangdoo Yun"
         ],
-        "upvotes": 121,
+        "upvotes": 122,
         "github_repo": "https://github.com/naver-ai/seoul-drive-model",
         "github_stars": 63,
         "published_at": "2026-12-07T00:00:00.000Z",
@@ -333579,7 +333579,7 @@
         ],
         "upvotes": 92,
         "github_repo": "https://github.com/TencentARC/WorldRender",
-        "github_stars": 148,
+        "github_stars": 151,
         "published_at": "2026-12-07T00:00:00.000Z",
         "num_comments": 2
       },
@@ -333660,9 +333660,9 @@
           "Zigeng Chen",
           "Xinchao Wang"
         ],
-        "upvotes": 53,
+        "upvotes": 52,
         "github_repo": "https://github.com/haiquanlu/LoopMax",
-        "github_stars": 91,
+        "github_stars": 92,
         "published_at": "2026-12-07T00:00:00.000Z",
         "num_comments": 5
       },
@@ -333683,7 +333683,7 @@
         ],
         "upvotes": 50,
         "github_repo": "https://github.com/cvlab-kaist/ManyUp",
-        "github_stars": 27,
+        "github_stars": 29,
         "published_at": "2026-12-04T00:00:00.000Z",
         "num_comments": 4
       },
@@ -333807,7 +333807,7 @@
         ],
         "upvotes": 29,
         "github_repo": "https://github.com/NVlabs/nanolize",
-        "github_stars": 1350,
+        "github_stars": 1373,
         "published_at": "2026-12-07T00:00:00.000Z",
         "num_comments": 3
       },
@@ -333854,7 +333854,7 @@
         ],
         "upvotes": 22,
         "github_repo": "https://github.com/PolyU-VCLab/WorldGround3D",
-        "github_stars": 34,
+        "github_stars": 35,
         "published_at": "2026-12-07T00:00:00.000Z",
         "num_comments": 2
       },
@@ -334274,7 +334274,7 @@
         ],
         "upvotes": 20,
         "github_repo": "https://github.com/minimax-ai/minimax-m4",
-        "github_stars": 1328,
+        "github_stars": 1332,
         "published_at": "2026-12-07T00:00:00.000Z",
         "num_comments": 2
       },
@@ -334699,7 +334699,7 @@
         ],
         "upvotes": 4,
         "github_repo": "https://github.com/Inception3D/LoopViM",
-        "github_stars": 102,
+        "github_stars": 104,
         "published_at": "2026-12-07T00:00:00.000Z",
         "num_comments": 1
       },
@@ -334770,7 +334770,7 @@
         ],
         "upvotes": 4,
         "github_repo": "https://github.com/Mengmouxu/JAM",
-        "github_stars": 9,
+        "github_stars": 10,
         "published_at": "2026-12-04T00:00:00.000Z",
         "num_comments": 3
       },
@@ -334858,7 +334858,7 @@
         ],
         "upvotes": 3,
         "github_repo": "https://github.com/leduy99/MemCWM",
-        "github_stars": 1,
+        "github_stars": 2,
         "published_at": "2026-12-03T00:00:00.000Z",
         "num_comments": 2
       },
@@ -334984,7 +334984,7 @@
         ],
         "upvotes": 2,
         "github_repo": "https://github.com/leo-lj-zhu/jello-code",
-        "github_stars": 1,
+        "github_stars": 2,
         "published_at": "2026-12-05T00:00:00.000Z",
         "num_comments": 2
       },
@@ -335028,7 +335028,7 @@
         "github_repo": null,
         "github_stars": null,
         "published_at": "2026-11-30T00:00:00.000Z",
-        "num_comments": 2
+        "num_comments": 3
       },
       "2612.10113": {
         "id": "2612.10113",
@@ -335312,7 +335312,7 @@
     }
   },
   "2026-12-10": {
-    "fetched_at": "2026-12-16T04:13:44.480350",
+    "fetched_at": "2026-12-16T19:23:31.361647",
     "count": 68,
     "papers": {
       "2612.11844": {
@@ -335345,7 +335345,7 @@
           "Zhenyu Liu",
           "Wentao Zhang"
         ],
-        "upvotes": 162,
+        "upvotes": 150,
         "github_repo": "https://github.com/OpenDCAI/Coding2Anything",
         "github_stars": 47,
         "published_at": "2026-12-06T00:00:00.000Z",
@@ -335378,7 +335378,7 @@
           "Tingting Gao",
           "Chengru Song"
         ],
-        "upvotes": 81,
+        "upvotes": 76,
         "github_repo": null,
         "github_stars": null,
         "published_at": "2026-12-07T00:00:00.000Z",
@@ -335425,7 +335425,7 @@
         ],
         "upvotes": 63,
         "github_repo": "https://github.com/Tencent/WeMM-Embedding",
-        "github_stars": 1965,
+        "github_stars": 1971,
         "published_at": "2026-12-09T00:00:00.000Z",
         "num_comments": 2
       },
@@ -335442,7 +335442,7 @@
           "Zhicheng Dou",
           "Zheng Liu"
         ],
-        "upvotes": 48,
+        "upvotes": 49,
         "github_repo": "https://github.com/qhjqhj00/OpticsLab",
         "github_stars": 42,
         "published_at": "2026-12-09T00:00:00.000Z",
@@ -335646,7 +335646,7 @@
         ],
         "upvotes": 29,
         "github_repo": "https://github.com/kairos-agi/kairos32",
-        "github_stars": 72,
+        "github_stars": 73,
         "published_at": "2026-12-01T00:00:00.000Z",
         "num_comments": 2
       },
@@ -335886,7 +335886,7 @@
         ],
         "upvotes": 12,
         "github_repo": "https://github.com/xkqin/SpatialRT",
-        "github_stars": 140,
+        "github_stars": 151,
         "published_at": "2026-12-09T00:00:00.000Z",
         "num_comments": 6
       },
@@ -336226,7 +336226,7 @@
         ],
         "upvotes": 4,
         "github_repo": "https://github.com/allenai/RobotDLSS",
-        "github_stars": 56,
+        "github_stars": 60,
         "published_at": "2026-12-08T21:56:12.000Z",
         "num_comments": 2
       },
@@ -336649,7 +336649,7 @@
         ],
         "upvotes": 1,
         "github_repo": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0",
-        "github_stars": 31,
+        "github_stars": 33,
         "published_at": "2026-12-08T00:00:00.000Z",
         "num_comments": 2
       },
@@ -336675,7 +336675,7 @@
     }
   },
   "2026-12-09": {
-    "fetched_at": "2026-12-16T04:13:45.570117",
+    "fetched_at": "2026-12-16T19:23:32.499751",
     "count": 56,
     "papers": {
       "2612.09310": {
@@ -336848,7 +336848,7 @@
         ],
         "upvotes": 85,
         "github_repo": "https://github.com/aiming-lab/RSI-Exam",
-        "github_stars": 273,
+        "github_stars": 274,
         "published_at": "2026-12-08T00:00:00.000Z",
         "num_comments": 3
       },
@@ -336868,7 +336868,7 @@
         ],
         "upvotes": 64,
         "github_repo": "https://github.com/dyfcalid/code-any-shape",
-        "github_stars": 221,
+        "github_stars": 226,
         "published_at": "2026-12-07T00:00:00.000Z",
         "num_comments": 2
       },
@@ -336907,7 +336907,7 @@
         ],
         "upvotes": 57,
         "github_repo": "https://github.com/zgcagi/ZGCM-1.5",
-        "github_stars": 119,
+        "github_stars": 130,
         "published_at": "2026-12-06T00:00:00.000Z",
         "num_comments": 9
       },
@@ -336926,7 +336926,7 @@
         ],
         "upvotes": 49,
         "github_repo": "https://github.com/adventists-ai/sophon-realtime",
-        "github_stars": 846,
+        "github_stars": 850,
         "published_at": "2026-12-08T00:00:00.000Z",
         "num_comments": 4
       },
@@ -336943,7 +336943,7 @@
         ],
         "upvotes": 48,
         "github_repo": "https://github.com/naver-ai/metro-mesh",
-        "github_stars": 39,
+        "github_stars": 40,
         "published_at": "2026-12-08T00:00:00.000Z",
         "num_comments": 2
       },
@@ -337025,7 +337025,7 @@
         ],
         "upvotes": 33,
         "github_repo": "https://github.com/TaobaoTmall-AlgorithmProducts/WearAct",
-        "github_stars": 495,
+        "github_stars": 513,
         "published_at": "2026-12-08T00:00:00.000Z",
         "num_comments": 2
       },
@@ -337076,7 +337076,7 @@
         ],
         "upvotes": 31,
         "github_repo": "https://github.com/facebookresearch/fuxi",
-        "github_stars": 15,
+        "github_stars": 16,
         "published_at": "2026-12-06T00:00:00.000Z",
         "num_comments": 2
       },
@@ -337097,7 +337097,7 @@
         ],
         "upvotes": 30,
         "github_repo": "https://github.com/VAST-AI-Research/EdenLive",
-        "github_stars": 509,
+        "github_stars": 508,
         "published_at": "2026-12-07T00:00:00.000Z",
         "num_comments": 2
       },
@@ -337116,9 +337116,9 @@
         ],
         "upvotes": 27,
         "github_repo": "https://github.com/agentos-openlab/researchclaweval-arena",
-        "github_stars": 24,
+        "github_stars": 32,
         "published_at": "2026-12-07T00:00:00.000Z",
-        "num_comments": 6
+        "num_comments": 7
       },
       "2612.11698": {
         "id": "2612.11698",
@@ -337154,7 +337154,7 @@
         ],
         "upvotes": 26,
         "github_repo": "https://github.com/zhaorw02/DexWAM",
-        "github_stars": 59,
+        "github_stars": 65,
         "published_at": "2026-12-06T00:00:00.000Z",
         "num_comments": 3
       },
@@ -337233,7 +337233,7 @@
         ],
         "upvotes": 21,
         "github_repo": "https://github.com/AmphionTeam/AmphionLive",
-        "github_stars": 323,
+        "github_stars": 331,
         "published_at": "2026-12-08T00:00:00.000Z",
         "num_comments": 4
       },
@@ -337304,21 +337304,6 @@
         "github_repo": "https://github.com/adobe-research/ASimpleWAM",
         "github_stars": 52,
         "published_at": "2026-12-04T00:00:00.000Z",
-        "num_comments": 2
-      },
-      "2612.11567": {
-        "id": "2612.11567",
-        "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
-        "authors": [
-          "Xingyu Yi",
-          "Chen Zhao",
-          "Yunshen Zhou",
-          "Xin Guo"
-        ],
-        "upvotes": 16,
-        "github_repo": "https://github.com/INTOSYN/aritheia",
-        "github_stars": 75,
-        "published_at": "2026-12-07T00:00:00.000Z",
         "num_comments": 2
       },
       "2612.01887": {
@@ -337421,6 +337406,21 @@
         "published_at": "2026-12-04T00:00:00.000Z",
         "num_comments": 2
       },
+      "2612.11567": {
+        "id": "2612.11567",
+        "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+        "authors": [
+          "Xingyu Yi",
+          "Chen Zhao",
+          "Yunshen Zhou",
+          "Xin Guo"
+        ],
+        "upvotes": 14,
+        "github_repo": "https://github.com/INTOSYN/aritheia",
+        "github_stars": 75,
+        "published_at": "2026-12-07T00:00:00.000Z",
+        "num_comments": 2
+      },
       "2612.09934": {
         "id": "2612.09934",
         "title": "MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment",
@@ -337448,7 +337448,7 @@
         ],
         "upvotes": 11,
         "github_repo": "https://github.com/om-ai-lab/VLX-Decide",
-        "github_stars": 260,
+        "github_stars": 287,
         "published_at": "2026-12-07T00:00:00.000Z",
         "num_comments": 2
       },
@@ -337503,7 +337503,7 @@
         ],
         "upvotes": 9,
         "github_repo": "https://github.com/DionysisChristopoulos/changescan",
-        "github_stars": 28,
+        "github_stars": 29,
         "published_at": "2026-12-08T00:00:00.000Z",
         "num_comments": 2
       },
@@ -337556,7 +337556,7 @@
         ],
         "upvotes": 7,
         "github_repo": "https://github.com/pacer12321/F2Edit",
-        "github_stars": 7,
+        "github_stars": 8,
         "published_at": "2026-12-08T00:00:00.000Z",
         "num_comments": 2
       },
@@ -337714,7 +337714,7 @@
         ],
         "upvotes": 3,
         "github_repo": "https://github.com/JosephZZ/Lean-Proofs-To-Math",
-        "github_stars": null,
+        "github_stars": 1,
         "published_at": "2026-12-08T00:00:00.000Z",
         "num_comments": 2
       },
@@ -337903,7 +337903,7 @@
     }
   },
   "2026-12-11": {
-    "fetched_at": "2026-12-16T04:13:43.383785",
+    "fetched_at": "2026-12-16T19:23:30.196624",
     "count": 50,
     "papers": {
       "2612.17181": {
@@ -337940,9 +337940,9 @@
           "Marc Pollefeys",
           "Luc Van Gool"
         ],
-        "upvotes": 120,
+        "upvotes": 107,
         "github_repo": "https://github.com/Halley-Lab/Awesome-3D-Coding",
-        "github_stars": 260,
+        "github_stars": 266,
         "published_at": "2026-12-10T00:00:00.000Z",
         "num_comments": 4
       },
@@ -337971,7 +337971,7 @@
           "Zhen Dong",
           "Daquan Zhou"
         ],
-        "upvotes": 98,
+        "upvotes": 99,
         "github_repo": null,
         "github_stars": null,
         "published_at": "2026-12-10T00:00:00.000Z",
@@ -337988,7 +337988,7 @@
           "Mutian Xu",
           "Xiaoguang Han"
         ],
-        "upvotes": 96,
+        "upvotes": 97,
         "github_repo": "https://github.com/GenuX-Tech/ObjectAnchor",
         "github_stars": 22,
         "published_at": "2026-12-09T00:00:00.000Z",
@@ -338032,26 +338032,11 @@
           "Bo Zheng",
           "Chenfei Wu"
         ],
-        "upvotes": 88,
+        "upvotes": 91,
         "github_repo": "https://github.com/QwenLM/Qwen-SVG",
-        "github_stars": 3326,
+        "github_stars": 3364,
         "published_at": "2026-12-09T00:00:00.000Z",
         "num_comments": 6
-      },
-      "2612.15910": {
-        "id": "2612.15910",
-        "title": "StruC: Structured SVG Generation via Contour Latent Flow",
-        "authors": [
-          "Mingrui Zhao",
-          "Pengkai Zhu",
-          "Sunil Hadap",
-          "Seungbae Bang"
-        ],
-        "upvotes": 45,
-        "github_repo": null,
-        "github_stars": null,
-        "published_at": "2026-12-09T00:00:00.000Z",
-        "num_comments": 3
       },
       "2612.17346": {
         "id": "2612.17346",
@@ -338070,7 +338055,7 @@
         ],
         "upvotes": 44,
         "github_repo": "https://github.com/Hongyang-Du/code_as_pixels",
-        "github_stars": 306,
+        "github_stars": 311,
         "published_at": "2026-12-10T00:00:00.000Z",
         "num_comments": 3
       },
@@ -338095,47 +338080,6 @@
         "published_at": "2026-12-10T00:00:00.000Z",
         "num_comments": 2
       },
-      "2612.15230": {
-        "id": "2612.15230",
-        "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
-        "authors": [
-          "Xikai Liu",
-          "Chunyang Li",
-          "Yingxin Li",
-          "Kaiyu Jiang",
-          "Bin Wen",
-          "Tingting Gao"
-        ],
-        "upvotes": 37,
-        "github_repo": null,
-        "github_stars": null,
-        "published_at": "2026-12-09T00:00:00.000Z",
-        "num_comments": 2
-      },
-      "2612.16984": {
-        "id": "2612.16984",
-        "title": "Can Coding Agents Build Search Engines?",
-        "authors": [
-          "Jianlyu Chen",
-          "Bingyu Yan",
-          "Haoran Jin",
-          "Niklas Muennighoff",
-          "Jianjin Zhang",
-          "Nan Wang",
-          "Jiahao Wang",
-          "Lei Xiong",
-          "Siqi Bao",
-          "Chaozhuo Li",
-          "Qiwei Ye",
-          "Defu Lian",
-          "Zheng Liu"
-        ],
-        "upvotes": 36,
-        "github_repo": "https://github.com/VectorSpaceLab/Search-Engine-Bench",
-        "github_stars": 43,
-        "published_at": "2026-12-10T00:00:00.000Z",
-        "num_comments": 5
-      },
       "2612.14377": {
         "id": "2612.14377",
         "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
@@ -338158,11 +338102,67 @@
           "Siwei Ma",
           "Wen Gao"
         ],
-        "upvotes": 36,
+        "upvotes": 38,
         "github_repo": "https://github.com/kaname-madoka18/MobileRUA",
-        "github_stars": 53,
+        "github_stars": 56,
         "published_at": "2026-12-09T00:00:00.000Z",
         "num_comments": 2
+      },
+      "2612.15230": {
+        "id": "2612.15230",
+        "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+        "authors": [
+          "Xikai Liu",
+          "Chunyang Li",
+          "Yingxin Li",
+          "Kaiyu Jiang",
+          "Bin Wen",
+          "Tingting Gao"
+        ],
+        "upvotes": 37,
+        "github_repo": null,
+        "github_stars": null,
+        "published_at": "2026-12-09T00:00:00.000Z",
+        "num_comments": 2
+      },
+      "2612.15910": {
+        "id": "2612.15910",
+        "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+        "authors": [
+          "Mingrui Zhao",
+          "Pengkai Zhu",
+          "Sunil Hadap",
+          "Seungbae Bang"
+        ],
+        "upvotes": 37,
+        "github_repo": null,
+        "github_stars": null,
+        "published_at": "2026-12-09T00:00:00.000Z",
+        "num_comments": 3
+      },
+      "2612.16984": {
+        "id": "2612.16984",
+        "title": "Can Coding Agents Build Search Engines?",
+        "authors": [
+          "Jianlyu Chen",
+          "Bingyu Yan",
+          "Haoran Jin",
+          "Niklas Muennighoff",
+          "Jianjin Zhang",
+          "Nan Wang",
+          "Jiahao Wang",
+          "Lei Xiong",
+          "Siqi Bao",
+          "Chaozhuo Li",
+          "Qiwei Ye",
+          "Defu Lian",
+          "Zheng Liu"
+        ],
+        "upvotes": 36,
+        "github_repo": "https://github.com/VectorSpaceLab/Search-Engine-Bench",
+        "github_stars": 45,
+        "published_at": "2026-12-10T00:00:00.000Z",
+        "num_comments": 5
       },
       "2612.16321": {
         "id": "2612.16321",
@@ -338256,7 +338256,7 @@
         ],
         "upvotes": 31,
         "github_repo": "https://github.com/Intellindust-AI-Lab/H2-DETR",
-        "github_stars": 58,
+        "github_stars": 60,
         "published_at": "2026-12-09T00:00:00.000Z",
         "num_comments": 2
       },
@@ -338343,7 +338343,7 @@
         ],
         "upvotes": 23,
         "github_repo": "https://github.com/ShihMengLi/casual_exo2ego",
-        "github_stars": 108,
+        "github_stars": 109,
         "published_at": "2026-12-10T00:00:00.000Z",
         "num_comments": 2
       },
@@ -338404,7 +338404,7 @@
         ],
         "upvotes": 20,
         "github_repo": "https://github.com/kvcache-ai/ktransformers",
-        "github_stars": 19788,
+        "github_stars": 19790,
         "published_at": "2026-08-11T00:00:00.000Z",
         "num_comments": 5
       },
@@ -338459,7 +338459,7 @@
         ],
         "upvotes": 16,
         "github_repo": "https://github.com/Sytwu/VITRO",
-        "github_stars": 18,
+        "github_stars": 19,
         "published_at": "2026-12-10T00:00:00.000Z",
         "num_comments": 2
       },
@@ -338535,6 +338535,24 @@
         "published_at": "2026-12-11T00:00:00.000Z",
         "num_comments": 2
       },
+      "2612.05288": {
+        "id": "2612.05288",
+        "title": "Perdura: The Model Decides, the Runtime Keeps State",
+        "authors": [
+          "Haoyu Wang",
+          "Zhen Wang",
+          "Zhiyu Yang",
+          "Hanqing Wang",
+          "Kaichen Huang",
+          "Shuo Wang",
+          "Bo An"
+        ],
+        "upvotes": 10,
+        "github_repo": "https://github.com/R0k1e/perdura-agent",
+        "github_stars": 12,
+        "published_at": "2026-12-03T00:00:00.000Z",
+        "num_comments": 5
+      },
       "2612.17162": {
         "id": "2612.17162",
         "title": "DONK: Multiplayer World Models with Generative World State",
@@ -338550,24 +338568,6 @@
         "github_stars": 7,
         "published_at": "2026-12-10T00:00:00.000Z",
         "num_comments": 2
-      },
-      "2612.05288": {
-        "id": "2612.05288",
-        "title": "Perdura: The Model Decides, the Runtime Keeps State",
-        "authors": [
-          "Haoyu Wang",
-          "Zhen Wang",
-          "Zhiyu Yang",
-          "Hanqing Wang",
-          "Kaichen Huang",
-          "Shuo Wang",
-          "Bo An"
-        ],
-        "upvotes": 9,
-        "github_repo": "https://github.com/R0k1e/perdura-agent",
-        "github_stars": 12,
-        "published_at": "2026-12-03T00:00:00.000Z",
-        "num_comments": 5
       },
       "2611.40844": {
         "id": "2611.40844",
@@ -338660,7 +338660,7 @@
         ],
         "upvotes": 8,
         "github_repo": "https://github.com/ahmedheakl/EfficientStream",
-        "github_stars": 19,
+        "github_stars": 22,
         "published_at": "2026-12-10T00:00:00.000Z",
         "num_comments": 2
       },
@@ -338695,7 +338695,7 @@
         ],
         "upvotes": 6,
         "github_repo": "https://github.com/Visionary-Laboratory/TokenBrush",
-        "github_stars": 9,
+        "github_stars": 10,
         "published_at": "2026-12-08T00:00:00.000Z",
         "num_comments": 2
       },
@@ -338988,7 +338988,7 @@
     }
   },
   "2026-12-14": {
-    "fetched_at": "2026-12-16T04:13:42.302784",
+    "fetched_at": "2026-12-16T19:23:29.052622",
     "count": 48,
     "papers": {
       "2612.16318": {
@@ -339001,7 +339001,7 @@
         "github_repo": null,
         "github_stars": null,
         "published_at": "2026-12-10T00:00:00.000Z",
-        "num_comments": 4
+        "num_comments": 6
       },
       "2612.17072": {
         "id": "2612.17072",
@@ -339045,7 +339045,7 @@
           "Baoqiu Cui",
           "Tieniu Tan"
         ],
-        "upvotes": 74,
+        "upvotes": 77,
         "github_repo": null,
         "github_stars": null,
         "published_at": "2026-12-11T00:00:00.000Z",
@@ -339088,7 +339088,7 @@
           "Feng Gao",
           "Chao Yu"
         ],
-        "upvotes": 57,
+        "upvotes": 58,
         "github_repo": null,
         "github_stars": null,
         "published_at": "2026-12-11T00:00:00.000Z",
@@ -339136,7 +339136,7 @@
         ],
         "upvotes": 39,
         "github_repo": "https://github.com/WayneJin0918/Echo-RoboWorld",
-        "github_stars": 11,
+        "github_stars": 17,
         "published_at": "2026-12-11T00:00:00.000Z",
         "num_comments": 2
       },
@@ -339173,7 +339173,7 @@
         ],
         "upvotes": 25,
         "github_repo": "https://github.com/YXY0807/StreamJIT",
-        "github_stars": 14,
+        "github_stars": 16,
         "published_at": "2026-12-09T00:00:00.000Z",
         "num_comments": 2
       },
@@ -339249,7 +339249,7 @@
         ],
         "upvotes": 23,
         "github_repo": "https://github.com/QwenLM/Qwen-Image-2.1",
-        "github_stars": 2356,
+        "github_stars": 2360,
         "published_at": "2026-12-11T00:00:00.000Z",
         "num_comments": 2
       },
@@ -339269,7 +339269,7 @@
         ],
         "upvotes": 22,
         "github_repo": "https://github.com/HKUST-KnowComp/CoWISE",
-        "github_stars": 7,
+        "github_stars": 9,
         "published_at": "2026-12-11T00:00:00.000Z",
         "num_comments": 2
       },
@@ -339293,7 +339293,7 @@
         ],
         "upvotes": 19,
         "github_repo": "https://github.com/hypervolve-ai/rsi-compass",
-        "github_stars": 24,
+        "github_stars": 27,
         "published_at": "2026-12-11T00:00:00.000Z",
         "num_comments": 2
       },
@@ -339312,7 +339312,7 @@
           "Weiheng Li",
           "Yajiao Wang"
         ],
-        "upvotes": 16,
+        "upvotes": 17,
         "github_repo": "https://github.com/Zhiman-BJ/SiliconCoder",
         "github_stars": 12,
         "published_at": "2026-12-06T00:00:00.000Z",
@@ -339339,7 +339339,7 @@
         ],
         "upvotes": 15,
         "github_repo": "https://github.com/robota-ai/robota",
-        "github_stars": 71,
+        "github_stars": 73,
         "published_at": "2026-12-08T00:00:00.000Z",
         "num_comments": 2
       },
@@ -339363,7 +339363,7 @@
         ],
         "upvotes": 14,
         "github_repo": "https://github.com/MM-Speech/WaveRL",
-        "github_stars": 8,
+        "github_stars": 11,
         "published_at": "2026-12-11T00:00:00.000Z",
         "num_comments": 2
       },
@@ -339377,6 +339377,22 @@
           "Lizi Liao"
         ],
         "upvotes": 12,
+        "github_repo": "https://github.com/James-sjt/ResiSight",
+        "github_stars": 1,
+        "published_at": "2026-12-10T00:00:00.000Z",
+        "num_comments": 2
+      },
+      "2612.17597": {
+        "id": "2612.17597",
+        "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
+        "authors": [
+          "Hyesung Jeon",
+          "Horia Margarit",
+          "Khushi Gupta",
+          "Jinwon Lee",
+          "Jae-Joon Kim"
+        ],
+        "upvotes": 11,
         "github_repo": null,
         "github_stars": null,
         "published_at": "2026-12-10T00:00:00.000Z",
@@ -339417,22 +339433,6 @@
         "github_repo": "https://github.com/yuemingPAN/IRD",
         "github_stars": 9,
         "published_at": "2026-12-02T00:00:00.000Z",
-        "num_comments": 2
-      },
-      "2612.17597": {
-        "id": "2612.17597",
-        "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
-        "authors": [
-          "Hyesung Jeon",
-          "Horia Margarit",
-          "Khushi Gupta",
-          "Jinwon Lee",
-          "Jae-Joon Kim"
-        ],
-        "upvotes": 9,
-        "github_repo": null,
-        "github_stars": null,
-        "published_at": "2026-12-10T00:00:00.000Z",
         "num_comments": 2
       },
       "2612.03355": {
@@ -339534,7 +339534,7 @@
         ],
         "upvotes": 7,
         "github_repo": "https://github.com/HengtaoWu/xlive",
-        "github_stars": 46,
+        "github_stars": 47,
         "published_at": "2026-12-09T00:00:00.000Z",
         "num_comments": 2
       },
@@ -339567,9 +339567,27 @@
         ],
         "upvotes": 6,
         "github_repo": "https://github.com/HaohanYuan01/DecisionScore",
-        "github_stars": 2,
+        "github_stars": 3,
         "published_at": "2026-12-09T00:00:00.000Z",
         "num_comments": 2
+      },
+      "2612.12443": {
+        "id": "2612.12443",
+        "title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
+        "authors": [
+          "Yichen Guo",
+          "Haowen Wang",
+          "Yixuan Zhang",
+          "Hengshen Chen",
+          "Lin William Cong",
+          "Vincent",
+          "Bob"
+        ],
+        "upvotes": 6,
+        "github_repo": null,
+        "github_stars": null,
+        "published_at": "2026-12-08T00:00:00.000Z",
+        "num_comments": 3
       },
       "2612.13771": {
         "id": "2612.13771",
@@ -339631,24 +339649,6 @@
         "published_at": "2026-12-11T00:00:00.000Z",
         "num_comments": 2
       },
-      "2612.12443": {
-        "id": "2612.12443",
-        "title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
-        "authors": [
-          "Yichen Guo",
-          "Haowen Wang",
-          "Yixuan Zhang",
-          "Hengshen Chen",
-          "Lin William Cong",
-          "Vincent",
-          "Bob"
-        ],
-        "upvotes": 5,
-        "github_repo": null,
-        "github_stars": null,
-        "published_at": "2026-12-08T00:00:00.000Z",
-        "num_comments": 3
-      },
       "2612.17741": {
         "id": "2612.17741",
         "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
@@ -339674,7 +339674,7 @@
         ],
         "upvotes": 4,
         "github_repo": "https://github.com/robinborth/Mosaic4D",
-        "github_stars": 40,
+        "github_stars": 41,
         "published_at": "2026-12-11T00:00:00.000Z",
         "num_comments": 2
       },
@@ -339691,6 +339691,22 @@
         "github_repo": null,
         "github_stars": null,
         "published_at": "2026-12-10T00:00:00.000Z",
+        "num_comments": 2
+      },
+      "2612.12697": {
+        "id": "2612.12697",
+        "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
+        "authors": [
+          "Dingcheng Zhen",
+          "Qian Qiao",
+          "Bo Hu",
+          "Tan Yu",
+          "Xinsheng Wang"
+        ],
+        "upvotes": 4,
+        "github_repo": "https://github.com/Soul-AILab/Loxi-Edit",
+        "github_stars": 234,
+        "published_at": "2026-12-09T00:00:00.000Z",
         "num_comments": 2
       },
       "2612.17323": {
@@ -339723,24 +339739,8 @@
         ],
         "upvotes": 4,
         "github_repo": "https://github.com/dptech-corp/MolParser",
-        "github_stars": 42,
+        "github_stars": 43,
         "published_at": "2026-12-11T00:00:00.000Z",
-        "num_comments": 2
-      },
-      "2612.12697": {
-        "id": "2612.12697",
-        "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
-        "authors": [
-          "Dingcheng Zhen",
-          "Qian Qiao",
-          "Bo Hu",
-          "Tan Yu",
-          "Xinsheng Wang"
-        ],
-        "upvotes": 3,
-        "github_repo": "https://github.com/Soul-AILab/Loxi-Edit",
-        "github_stars": 206,
-        "published_at": "2026-12-09T00:00:00.000Z",
         "num_comments": 2
       },
       "2612.18043": {
@@ -339808,7 +339808,7 @@
         ],
         "upvotes": 2,
         "github_repo": "https://github.com/joon-stack/LTA",
-        "github_stars": 8,
+        "github_stars": 9,
         "published_at": "2026-12-09T00:00:00.000Z",
         "num_comments": 2
       },
@@ -339842,6 +339842,21 @@
         "github_stars": 2,
         "published_at": "2026-12-10T00:00:00.000Z",
         "num_comments": 2
+      },
+      "2612.13924": {
+        "id": "2612.13924",
+        "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+        "authors": [
+          "Liav Eitan",
+          "Amit Berger",
+          "Lilach Saban",
+          "Roy Hajaj"
+        ],
+        "upvotes": 2,
+        "github_repo": null,
+        "github_stars": null,
+        "published_at": "2026-12-08T00:00:00.000Z",
+        "num_comments": 4
       },
       "2612.18922": {
         "id": "2612.18922",
@@ -339934,21 +339949,6 @@
         "published_at": "2026-12-02T00:00:00.000Z",
         "num_comments": 2
       },
-      "2612.13924": {
-        "id": "2612.13924",
-        "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
-        "authors": [
-          "Liav Eitan",
-          "Amit Berger",
-          "Lilach Saban",
-          "Roy Hajaj"
-        ],
-        "upvotes": 1,
-        "github_repo": null,
-        "github_stars": null,
-        "published_at": "2026-12-08T00:00:00.000Z",
-        "num_comments": 2
-      },
       "2612.13763": {
         "id": "2612.13763",
         "title": "Can AI Agents Repair Patient World Models?",
@@ -339966,7 +339966,7 @@
     }
   },
   "2026-12-15": {
-    "fetched_at": "2026-12-16T04:13:41.217149",
+    "fetched_at": "2026-12-16T19:23:27.928496",
     "count": 48,
     "papers": {
       "2612.18501": {
@@ -340047,9 +340047,9 @@
           "Péter Kránitz",
           "Alan Yuille"
         ],
-        "upvotes": 137,
+        "upvotes": 148,
         "github_repo": "https://github.com/OpenRSI-Foundation/openphysics-bench",
-        "github_stars": 7,
+        "github_stars": 10,
         "published_at": "2026-12-11T00:00:00.000Z",
         "num_comments": 2
       },
@@ -340061,10 +340061,44 @@
           "Jiahao Li",
           "Qin Zhang"
         ],
-        "upvotes": 80,
+        "upvotes": 98,
         "github_repo": null,
         "github_stars": null,
         "published_at": "2026-12-12T00:00:00.000Z",
+        "num_comments": 2
+      },
+      "2612.22396": {
+        "id": "2612.22396",
+        "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+        "authors": [
+          "Hao Ai",
+          "Qi Cai",
+          "Jingwen Chen",
+          "Yang Chen",
+          "Chengmin Gao",
+          "Zijian Gong",
+          "Dong Li",
+          "Yehao Li",
+          "Chang Liu",
+          "Tao Mei",
+          "Yingwei Pan",
+          "Yi Peng",
+          "Zhaofan Qiu",
+          "Zhen Shen",
+          "Leilei Shi",
+          "Liwu Xu",
+          "Jing Wang",
+          "Shipeng Wang",
+          "Yimeng Wang",
+          "Ting Yao",
+          "Kai Yu",
+          "Yiheng Zhang",
+          "Rui Zheng"
+        ],
+        "upvotes": 83,
+        "github_repo": "https://github.com/HiDream-ai/API-World",
+        "github_stars": 202,
+        "published_at": "2026-12-14T00:00:00.000Z",
         "num_comments": 2
       },
       "2612.19038": {
@@ -340082,7 +340116,7 @@
         ],
         "upvotes": 71,
         "github_repo": "https://github.com/ArcheOne-AI/ArcheOne-3D",
-        "github_stars": 61,
+        "github_stars": 76,
         "published_at": "2026-12-11T00:00:00.000Z",
         "num_comments": 2
       },
@@ -340106,11 +340140,11 @@
           "Joseph E. Gonzalez",
           "Ankit Ramchandani"
         ],
-        "upvotes": 46,
+        "upvotes": 54,
         "github_repo": "https://github.com/facebookresearch/flex",
-        "github_stars": 3,
+        "github_stars": 14,
         "published_at": "2026-12-14T00:00:00.000Z",
-        "num_comments": 4
+        "num_comments": 6
       },
       "2612.21728": {
         "id": "2612.21728",
@@ -340129,7 +340163,7 @@
           "Jiaolong Yang",
           "Baining Guo"
         ],
-        "upvotes": 43,
+        "upvotes": 48,
         "github_repo": null,
         "github_stars": null,
         "published_at": "2026-12-14T00:00:00.000Z",
@@ -340153,9 +340187,9 @@
         ],
         "upvotes": 41,
         "github_repo": "https://github.com/YesianRohn/OpenOCRv2",
-        "github_stars": 11,
+        "github_stars": 20,
         "published_at": "2026-12-11T00:00:00.000Z",
-        "num_comments": 4
+        "num_comments": 5
       },
       "2612.18082": {
         "id": "2612.18082",
@@ -340328,44 +340362,10 @@
           "Bernard Ghanem",
           "Philip Torr"
         ],
-        "upvotes": 37,
+        "upvotes": 39,
         "github_repo": "https://github.com/camel-ai/camel",
-        "github_stars": 18122,
+        "github_stars": 18125,
         "published_at": "2026-12-11T00:00:00.000Z",
-        "num_comments": 2
-      },
-      "2612.22396": {
-        "id": "2612.22396",
-        "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-        "authors": [
-          "Hao Ai",
-          "Qi Cai",
-          "Jingwen Chen",
-          "Yang Chen",
-          "Chengmin Gao",
-          "Zijian Gong",
-          "Dong Li",
-          "Yehao Li",
-          "Chang Liu",
-          "Tao Mei",
-          "Yingwei Pan",
-          "Yi Peng",
-          "Zhaofan Qiu",
-          "Zhen Shen",
-          "Leilei Shi",
-          "Liwu Xu",
-          "Jing Wang",
-          "Shipeng Wang",
-          "Yimeng Wang",
-          "Ting Yao",
-          "Kai Yu",
-          "Yiheng Zhang",
-          "Rui Zheng"
-        ],
-        "upvotes": 34,
-        "github_repo": "https://github.com/HiDream-ai/API-World",
-        "github_stars": 41,
-        "published_at": "2026-12-14T00:00:00.000Z",
         "num_comments": 2
       },
       "2612.22942": {
@@ -340377,9 +340377,9 @@
           "Seungryong Kim",
           "Changjae Oh"
         ],
-        "upvotes": 31,
+        "upvotes": 35,
         "github_repo": "https://github.com/cvlab-kaist/TAM",
-        "github_stars": 4,
+        "github_stars": 6,
         "published_at": "2026-12-14T00:00:00.000Z",
         "num_comments": 1
       },
@@ -340397,7 +340397,7 @@
           "Shuwei Sun",
           "Jiayi Zhang"
         ],
-        "upvotes": 28,
+        "upvotes": 29,
         "github_repo": null,
         "github_stars": null,
         "published_at": "2026-12-13T00:00:00.000Z",
@@ -340416,7 +340416,7 @@
         ],
         "upvotes": 28,
         "github_repo": "https://github.com/PKU-VaLuE-Lab/CoGrow",
-        "github_stars": 14,
+        "github_stars": 18,
         "published_at": "2026-12-11T00:00:00.000Z",
         "num_comments": 2
       },
@@ -340433,20 +340433,6 @@
         "github_stars": 1,
         "published_at": "2026-12-10T00:00:00.000Z",
         "num_comments": 3
-      },
-      "2612.18693": {
-        "id": "2612.18693",
-        "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
-        "authors": [
-          "Youngbeom Yoo",
-          "Seoung Wug Oh",
-          "Seon Joo Kim"
-        ],
-        "upvotes": 19,
-        "github_repo": "https://github.com/YoungbeomYoo/LiveSpace",
-        "github_stars": 7,
-        "published_at": "2026-12-11T00:00:00.000Z",
-        "num_comments": 2
       },
       "2612.21970": {
         "id": "2612.21970",
@@ -340466,9 +340452,38 @@
           "Matei Zaharia",
           "Joseph E. Gonzalez"
         ],
-        "upvotes": 18,
+        "upvotes": 20,
         "github_repo": "https://github.com/facebookresearch/ArtRL",
-        "github_stars": 35,
+        "github_stars": 51,
+        "published_at": "2026-12-14T00:00:00.000Z",
+        "num_comments": 2
+      },
+      "2612.18693": {
+        "id": "2612.18693",
+        "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+        "authors": [
+          "Youngbeom Yoo",
+          "Seoung Wug Oh",
+          "Seon Joo Kim"
+        ],
+        "upvotes": 19,
+        "github_repo": "https://github.com/YoungbeomYoo/LiveSpace",
+        "github_stars": 10,
+        "published_at": "2026-12-11T00:00:00.000Z",
+        "num_comments": 2
+      },
+      "2612.21946": {
+        "id": "2612.21946",
+        "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+        "authors": [
+          "Yifei Li",
+          "Zhehao Yin",
+          "Jie Yan",
+          "Zhensu Sun"
+        ],
+        "upvotes": 19,
+        "github_repo": null,
+        "github_stars": null,
         "published_at": "2026-12-14T00:00:00.000Z",
         "num_comments": 2
       },
@@ -340487,9 +340502,9 @@
           "James Zou",
           "Jiajun Wu"
         ],
-        "upvotes": 16,
+        "upvotes": 15,
         "github_repo": "https://github.com/PhysHow/PhysHow",
-        "github_stars": 9,
+        "github_stars": 13,
         "published_at": "2026-12-10T00:00:00.000Z",
         "num_comments": 3
       },
@@ -340553,9 +340568,9 @@
           "Xin Li",
           "Ming-Hsuan Yang"
         ],
-        "upvotes": 11,
+        "upvotes": 12,
         "github_repo": "https://github.com/yahooo-m/EraseAnything",
-        "github_stars": 9,
+        "github_stars": 11,
         "published_at": "2026-12-13T00:00:00.000Z",
         "num_comments": 2
       },
@@ -340596,20 +340611,23 @@
         "published_at": "2026-12-13T00:00:00.000Z",
         "num_comments": 6
       },
-      "2612.21946": {
-        "id": "2612.21946",
-        "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+      "2612.22746": {
+        "id": "2612.22746",
+        "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
         "authors": [
-          "Yifei Li",
-          "Zhehao Yin",
-          "Jie Yan",
-          "Zhensu Sun"
+          "Dongxu Wei",
+          "Minqing Huang",
+          "Tingguang Zhou",
+          "Hangning Zhou",
+          "Feiyang Tan",
+          "Mu Yang",
+          "Peidong Liu"
         ],
-        "upvotes": 9,
-        "github_repo": null,
-        "github_stars": null,
+        "upvotes": 8,
+        "github_repo": "https://github.com/AFARI-Research/ReWAM",
+        "github_stars": 7,
         "published_at": "2026-12-14T00:00:00.000Z",
-        "num_comments": 2
+        "num_comments": 1
       },
       "2612.22658": {
         "id": "2612.22658",
@@ -340638,7 +340656,7 @@
         ],
         "upvotes": 7,
         "github_repo": "https://github.com/Valen-Team/Valen",
-        "github_stars": 979,
+        "github_stars": 980,
         "published_at": "2026-12-12T00:00:00.000Z",
         "num_comments": 2
       },
@@ -340664,8 +340682,26 @@
         ],
         "upvotes": 6,
         "github_repo": "https://github.com/ai-nuts/self-shot-code",
-        "github_stars": 5,
+        "github_stars": 6,
         "published_at": "2026-12-12T00:00:00.000Z",
+        "num_comments": 2
+      },
+      "2612.06975": {
+        "id": "2612.06975",
+        "title": "How Far Can We Compress? On the Limits of KV Caching for Vision-and-Language Navigation",
+        "authors": [
+          "Wenhan Jiang",
+          "Jiabao Wu",
+          "Linrui Xu",
+          "Lizheng Zu",
+          "Yue Zeng",
+          "Yanshan Li",
+          "Pan Zhou"
+        ],
+        "upvotes": 5,
+        "github_repo": null,
+        "github_stars": null,
+        "published_at": "2026-12-04T00:00:00.000Z",
         "num_comments": 2
       },
       "2612.21036": {
@@ -340691,7 +340727,7 @@
         ],
         "upvotes": 5,
         "github_repo": "https://github.com/Aratako/Irodori-TTS",
-        "github_stars": 1879,
+        "github_stars": 1910,
         "published_at": "2026-12-12T00:00:00.000Z",
         "num_comments": 2
       },
@@ -340722,24 +340758,6 @@
         "github_stars": null,
         "published_at": "2026-12-14T00:00:00.000Z",
         "num_comments": 1
-      },
-      "2612.06975": {
-        "id": "2612.06975",
-        "title": "How Far Can We Compress? On the Limits of KV Caching for Vision-and-Language Navigation",
-        "authors": [
-          "Wenhan Jiang",
-          "Jiabao Wu",
-          "Linrui Xu",
-          "Lizheng Zu",
-          "Yue Zeng",
-          "Yanshan Li",
-          "Pan Zhou"
-        ],
-        "upvotes": 3,
-        "github_repo": null,
-        "github_stars": null,
-        "published_at": "2026-12-04T00:00:00.000Z",
-        "num_comments": 2
       },
       "2607.27955": {
         "id": "2607.27955",
@@ -340793,6 +340811,18 @@
         "published_at": "2026-12-12T00:00:00.000Z",
         "num_comments": 2
       },
+      "2612.18291": {
+        "id": "2612.18291",
+        "title": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL",
+        "authors": [
+          "Lejs Behric"
+        ],
+        "upvotes": 2,
+        "github_repo": null,
+        "github_stars": null,
+        "published_at": "2026-12-11T00:00:00.000Z",
+        "num_comments": 2
+      },
       "2612.04027": {
         "id": "2612.04027",
         "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
@@ -340808,7 +340838,7 @@
         ],
         "upvotes": 2,
         "github_repo": "https://github.com/idiap/optio-audio-jev",
-        "github_stars": 6,
+        "github_stars": 7,
         "published_at": "2026-12-02T00:00:00.000Z",
         "num_comments": 4
       },
@@ -340841,6 +340871,20 @@
         "published_at": "2026-12-11T00:00:00.000Z",
         "num_comments": 2
       },
+      "2612.21959": {
+        "id": "2612.21959",
+        "title": "Auditing Rank-Based Evaluation with Finite Reference Banks",
+        "authors": [
+          "Xiaofeng Shi",
+          "Qian Kou",
+          "Hua Zhou"
+        ],
+        "upvotes": 2,
+        "github_repo": "https://github.com/xiaofengShi/finiterank",
+        "github_stars": null,
+        "published_at": "2026-12-14T00:00:00.000Z",
+        "num_comments": 5
+      },
       "2612.21727": {
         "id": "2612.21727",
         "title": "Dual Stream Visual Perception for High-Frame-Rate Video Understanding",
@@ -340856,24 +340900,6 @@
         "published_at": "2026-12-14T00:00:00.000Z",
         "num_comments": 2
       },
-      "2612.22746": {
-        "id": "2612.22746",
-        "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
-        "authors": [
-          "Dongxu Wei",
-          "Minqing Huang",
-          "Tingguang Zhou",
-          "Hangning Zhou",
-          "Feiyang Tan",
-          "Mu Yang",
-          "Peidong Liu"
-        ],
-        "upvotes": 2,
-        "github_repo": "https://github.com/AFARI-Research/ReWAM",
-        "github_stars": 1,
-        "published_at": "2026-12-14T00:00:00.000Z",
-        "num_comments": 1
-      },
       "2612.22772": {
         "id": "2612.22772",
         "title": "Direct Text-Driven Humanoid Control as Motion Diffusion",
@@ -340884,7 +340910,7 @@
         ],
         "upvotes": 2,
         "github_repo": "https://github.com/neu-3dvi/DIRECT",
-        "github_stars": 3,
+        "github_stars": 6,
         "published_at": "2026-12-14T00:00:00.000Z",
         "num_comments": 1
       },
@@ -340943,7 +340969,7 @@
         ],
         "upvotes": 2,
         "github_repo": "https://github.com/DanHrmti/TeLAWM",
-        "github_stars": 8,
+        "github_stars": 10,
         "published_at": "2026-12-12T00:00:00.000Z",
         "num_comments": 2
       },
@@ -340976,19 +341002,7 @@
         ],
         "upvotes": 1,
         "github_repo": "https://github.com/jimmylihui/MinCPSD",
-        "github_stars": 1,
-        "published_at": "2026-12-11T00:00:00.000Z",
-        "num_comments": 2
-      },
-      "2612.18291": {
-        "id": "2612.18291",
-        "title": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL",
-        "authors": [
-          "Lejs Behric"
-        ],
-        "upvotes": 1,
-        "github_repo": null,
-        "github_stars": null,
+        "github_stars": 2,
         "published_at": "2026-12-11T00:00:00.000Z",
         "num_comments": 2
       },
@@ -341008,20 +341022,6 @@
         "github_stars": null,
         "published_at": "2026-12-10T00:00:00.000Z",
         "num_comments": 2
-      },
-      "2612.21959": {
-        "id": "2612.21959",
-        "title": "Auditing Rank-Based Evaluation with Finite Reference Banks",
-        "authors": [
-          "Xiaofeng Shi",
-          "Qian Kou",
-          "Hua Zhou"
-        ],
-        "upvotes": 1,
-        "github_repo": "https://github.com/xiaofengShi/finiterank",
-        "github_stars": null,
-        "published_at": "2026-12-14T00:00:00.000Z",
-        "num_comments": 3
       },
       "2612.19103": {
         "id": "2612.19103",
