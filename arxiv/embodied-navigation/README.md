@@ -541,6 +541,7 @@
 |**2026-07-23**|**Anticipate Before Acting: Future-State-Conditioned Vision-Language Navigation**|Lingfeng Zhang et.al.|[2607.18042v2](http://arxiv.org/abs/2607.18042v2)|null|[αX↑17](https://alphaxiv.org/abs/2607.18042)|
 |**2026-07-23**|**GeoWorldAD: Geometry World Action Model for Autonomous Driving**|Songyan Zhang et.al.|[2607.17521v2](http://arxiv.org/abs/2607.17521v2)|null|[αX↑31](https://alphaxiv.org/abs/2607.17521)|
 |**2026-07-18**|**Token-Wise Latent Streaming from Slow Reasoners to Fast Planners for Dynamic Vision Language Navigation**|Tianshuai Hu et.al.|[2607.16806v1](http://arxiv.org/abs/2607.16806v1)|null|[αX↑3](https://alphaxiv.org/abs/2607.16806)|
+|**2026-11-25**|**Instant NuRec: Feed-Forward 3D Gaussian Reconstruction for Driving Scene Simulation**|NVIDIA et.al.|[2607.14203v3](http://arxiv.org/abs/2607.14203v3)|null|[αX↑32](https://alphaxiv.org/abs/2607.14203)|
 |**2026-07-09**|**FSD-VLN: Fast-Slow Dual-System Modeling for Aerial Long-Horizon Vision-Language Navigation**|Xueke Zhu et.al.|[2607.08359v1](http://arxiv.org/abs/2607.08359v1)|null|[αX↑18](https://alphaxiv.org/abs/2607.08359)|
 |**2026-07-06**|**UNIVERSE: Unified Video Action Models for Autonomous Driving with Flexible Mask-Modulated Modality Generation**|Mengmeng Liu et.al.|[2607.05133v1](http://arxiv.org/abs/2607.05133v1)|null|[αX↑14](https://alphaxiv.org/abs/2607.05133)|
 |**2026-10-13**|**LIME: Learning Intent-aware Camera Motion from Egocentric Video**|Boyang Sun et.al.|[2607.02417v2](http://arxiv.org/abs/2607.02417v2)|null|[αX↑17](https://alphaxiv.org/abs/2607.02417)|
