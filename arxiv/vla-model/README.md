@@ -1,10 +1,17 @@
 ## Vision Language Action Model
 
-### Updated on 2026.12.16
+### Updated on 2026.12.17
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
-|**2026-12-15**|**Hierarchical Policy Learning for Dexterous Manipulation: Status and Future**|Yunsong Zhou et.al.|[2612.24999v1](http://arxiv.org/abs/2612.24999v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24999)|
+|**2026-12-16**|**Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation**|Xingping Chen et.al.|[2612.26742v1](http://arxiv.org/abs/2612.26742v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26742)|
+|**2026-12-16**|**EffectVLA: Grounding Action Representations through Effect Prediction**|Menglin Zou et.al.|[2612.25986v1](http://arxiv.org/abs/2612.25986v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.25986)|
+|**2026-12-16**|**SeamPrune: One Visual-Token Pruner for Any Driving VLA**|Jiayan Deng et.al.|[2612.25979v1](http://arxiv.org/abs/2612.25979v1)|[link](https://github.com/Yanyeoo/SeamPrune)|[αX↑0](https://alphaxiv.org/abs/2612.25979)|
+|**2026-12-16**|**LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving**|Jinhyung Kim et.al.|[2612.25945v1](http://arxiv.org/abs/2612.25945v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.25945)|
+|**2026-12-16**|**Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs**|Yusei Koen et.al.|[2612.25825v1](http://arxiv.org/abs/2612.25825v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.25825)|
+|**2026-12-16**|**Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++**|Yixuan Zhou et.al.|[2612.25782v1](http://arxiv.org/abs/2612.25782v1)|[link](https://github.com/IRMVLab/fetchbench-protocol)|[αX↑0](https://alphaxiv.org/abs/2612.25782)|
+|**2026-12-16**|**Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos**|Feng Jiang et.al.|[2612.25745v1](http://arxiv.org/abs/2612.25745v1)|[link](https://github.com/fffstrong/Web-VLA)|[αX↑0](https://alphaxiv.org/abs/2612.25745)|
+|**2026-12-15**|**Hierarchical Policy Learning for Dexterous Manipulation: Status and Future**|Yunsong Zhou et.al.|[2612.24999v1](http://arxiv.org/abs/2612.24999v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.24999)|
 |**2026-12-15**|**Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors**|Wenrui Xie et.al.|[2612.24864v1](http://arxiv.org/abs/2612.24864v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24864)|
 |**2026-12-15**|**Predicting Semantic Latents for Robust and Efficient World-Action Models**|Yiming Gong et.al.|[2612.24777v1](http://arxiv.org/abs/2612.24777v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24777)|
 |**2026-12-15**|**CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly**|Kei Suzuki et.al.|[2612.24612v1](http://arxiv.org/abs/2612.24612v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24612)|
@@ -14,7 +21,7 @@
 |**2026-12-15**|**STAR: Stratified Invariance and Action Refinement Empower Tiny Policies to Rival Billion-Parameter VLAs**|Yukun Zuo et.al.|[2612.23995v1](http://arxiv.org/abs/2612.23995v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23995)|
 |**2026-12-15**|**SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference**|Woo-Jin Wang et.al.|[2612.23894v1](http://arxiv.org/abs/2612.23894v1)|[link](https://github.com/KU-AIVS/SIFT-VLA)|[αX↑0](https://alphaxiv.org/abs/2612.23894)|
 |**2026-12-15**|**GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance**|Trong-Thang Pham et.al.|[2612.23479v1](http://arxiv.org/abs/2612.23479v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23479)|
-|**2026-12-14**|**What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models**|Shuai Liu et.al.|[2612.23105v1](http://arxiv.org/abs/2612.23105v1)|[link](https://github.com/choiszt/context-for-vla)|[αX↑0](https://alphaxiv.org/abs/2612.23105)|
+|**2026-12-14**|**What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models**|Shuai Liu et.al.|[2612.23105v1](http://arxiv.org/abs/2612.23105v1)|[link](https://github.com/choiszt/context-for-vla)|[αX↑1](https://alphaxiv.org/abs/2612.23105)|
 |**2026-12-14**|**BitVLA on an Edge FPGA: Ternary Vision-Language-Action Inference End to End**|Sangram Rout et.al.|[2612.23092v1](http://arxiv.org/abs/2612.23092v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23092)|
 |**2026-12-14**|**AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots**|Wenrui Bao et.al.|[2612.22959v1](http://arxiv.org/abs/2612.22959v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22959)|
 |**2026-12-14**|**CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models**|Lei Xiong et.al.|[2612.22363v1](http://arxiv.org/abs/2612.22363v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22363)|
