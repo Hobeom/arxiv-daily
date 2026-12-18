@@ -1,9 +1,24 @@
 ## Robot & Agent
 
-### Updated on 2026.12.17
+### Updated on 2026.12.18
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-17**|**WAMology: What Matters in World Action Modeling**|Elie Aljalbout et.al.|[2612.29375v1](http://arxiv.org/abs/2612.29375v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29375)|
+|**2026-12-17**|**EgoCraft: A Recipe for Turning Human Experience into Robot Skills**|Yan Huang et.al.|[2612.29351v1](http://arxiv.org/abs/2612.29351v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29351)|
+|**2026-12-17**|**PhysPony: Physics-Aware Global Horse Motion Reconstruction from In-the-Wild Videos**|Yiming Huang et.al.|[2612.29285v1](http://arxiv.org/abs/2612.29285v1)|[link](https://github.com/yh2371/PhysPony)|[αX↑0](https://alphaxiv.org/abs/2612.29285)|
+|**2026-12-17**|**DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training**|Long Yang et.al.|[2612.29272v1](http://arxiv.org/abs/2612.29272v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29272)|
+|**2026-12-17**|**Some Robots Downstairs: Do robots have a place in Sterile Processing?**|Raghavasimhan Sankaranarayanan et.al.|[2612.29047v1](http://arxiv.org/abs/2612.29047v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29047)|
+|**2026-12-17**|**Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation**|Chaoyue Fei et.al.|[2612.28982v1](http://arxiv.org/abs/2612.28982v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28982)|
+|**2026-12-17**|**MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers**|Jooyoung Bae et.al.|[2612.28923v1](http://arxiv.org/abs/2612.28923v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28923)|
+|**2026-12-17**|**Radio-Haptic Bimodal Protocol for Integrated Robotic Communication Networks**|Peini Yi et.al.|[2612.28625v1](http://arxiv.org/abs/2612.28625v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28625)|
+|**2026-12-17**|**GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?**|Wenhui Huang et.al.|[2612.28344v1](http://arxiv.org/abs/2612.28344v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28344)|
+|**2026-12-17**|**Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation**|Jingchen Nie et.al.|[2612.28265v1](http://arxiv.org/abs/2612.28265v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28265)|
+|**2026-12-17**|**Stop Going Back and Forth: Closed-Loop Global Spatial Memory for Lifelong Object Navigation**|Yuanfeng Hu et.al.|[2612.28129v1](http://arxiv.org/abs/2612.28129v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28129)|
+|**2026-12-17**|**Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL**|Yongjae Shin et.al.|[2612.28005v1](http://arxiv.org/abs/2612.28005v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28005)|
+|**2026-12-17**|**Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents**|Yuen Fui Lau et.al.|[2612.27860v1](http://arxiv.org/abs/2612.27860v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27860)|
+|**2026-12-16**|**Improving Generalist Policies via Contrastive Flow at Test-Time**|Dwip Dalal et.al.|[2612.27445v1](http://arxiv.org/abs/2612.27445v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27445)|
+|**2026-12-16**|**COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks**|Jin Hyeon Kim et.al.|[2612.27404v1](http://arxiv.org/abs/2612.27404v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.27404)|
 |**2026-12-16**|**Cardea: Learning How Much Robot Policies Should Rely on Imagination**|Xiuyu Yang et.al.|[2612.27229v1](http://arxiv.org/abs/2612.27229v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.27229)|
 |**2026-12-16**|**Force Sensorless Learning-Based Adaptive Admittance Control for Cooperative Dual-Arm Manipulations**|Nuo Chen et.al.|[2612.27036v1](http://arxiv.org/abs/2612.27036v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27036)|
 |**2026-12-16**|**HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction**|Junzhou Chen et.al.|[2612.27022v1](http://arxiv.org/abs/2612.27022v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27022)|
@@ -44,11 +59,11 @@
 |**2026-12-14**|**LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied Task Execution**|Fan Bai et.al.|[2612.22771v1](http://arxiv.org/abs/2612.22771v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22771)|
 |**2026-12-14**|**ScaleMore: Scaling Object Motion Representations for Robotic Manipulation**|Shouwang Huang et.al.|[2612.22658v1](http://arxiv.org/abs/2612.22658v1)|null|[🤗👍8](https://huggingface.co/papers/2612.22658) [αX↑2](https://alphaxiv.org/abs/2612.22658)|
 |**2026-12-14**|**FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices**|Yaxuan Wang et.al.|[2612.22655v1](http://arxiv.org/abs/2612.22655v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22655)|
-|**2026-12-14**|**Collective Robot Learning through Shared Motor Experience**|Zhekai Duan et.al.|[2612.22644v1](http://arxiv.org/abs/2612.22644v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22644)|
-|**2026-12-14**|**EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos**|Naru Suzuki et.al.|[2612.22525v1](http://arxiv.org/abs/2612.22525v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.22525)|
+|**2026-12-14**|**Collective Robot Learning through Shared Motor Experience**|Zhekai Duan et.al.|[2612.22644v1](http://arxiv.org/abs/2612.22644v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.22644)|
+|**2026-12-14**|**EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos**|Naru Suzuki et.al.|[2612.22525v1](http://arxiv.org/abs/2612.22525v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.22525)|
 |**2026-12-14**|**SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning**|Yixuan Li et.al.|[2612.22349v1](http://arxiv.org/abs/2612.22349v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.22349)|
 |**2026-12-14**|**Trajectory and Variable Stiffness Generalization via Passivity-Preserving Dynamic Movement Primitives for Human-Robot Co-manipulation**|Georgios Kassavetakis et.al.|[2612.22309v1](http://arxiv.org/abs/2612.22309v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22309)|
-|**2026-12-14**|**CoMaR: Collecting Contact Map Representation for Cross-Embodiment Dexterous Manipulation**|Jia Zuo et.al.|[2612.22294v1](http://arxiv.org/abs/2612.22294v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22294)|
+|**2026-12-14**|**CoMaR: Collecting Contact Map Representation for Cross-Embodiment Dexterous Manipulation**|Jia Zuo et.al.|[2612.22294v1](http://arxiv.org/abs/2612.22294v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.22294)|
 |**2026-12-14**|**KA-VLA: A Kinematics-Aware Vision-Language-Action Model for Cross-Embodiment Transfer**|Bing Huang et.al.|[2612.22208v1](http://arxiv.org/abs/2612.22208v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22208)|
 |**2026-12-14**|**Revisiting Exo2Ego in Robotics: Single-Step vs. Multi-Step Spatial Perspective Synthesis**|Mouad Abrini et.al.|[2612.21962v1](http://arxiv.org/abs/2612.21962v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21962)|
 |**2026-12-14**|**Built for the Long Run: Sustained Mobile Manipulation under Incomplete Knowledge and Execution Uncertainty**|Yizhi Zhou et.al.|[2612.21816v1](http://arxiv.org/abs/2612.21816v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21816)|

@@ -1,9 +1,14 @@
 ## Humanoid & Locomotion
 
-### Updated on 2026.12.17
+### Updated on 2026.12.18
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-17**|**MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models**|Chuye Hong et.al.|[2612.29267v1](http://arxiv.org/abs/2612.29267v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29267)|
+|**2026-12-17**|**URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes**|Haozhe Jia et.al.|[2612.29055v1](http://arxiv.org/abs/2612.29055v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29055)|
+|**2026-12-17**|**MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers**|Jooyoung Bae et.al.|[2612.28923v1](http://arxiv.org/abs/2612.28923v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28923)|
+|**2026-12-17**|**RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments**|Mengyang Li et.al.|[2612.28726v1](http://arxiv.org/abs/2612.28726v1)|[link](https://github.com/SII-ESILab/RAC-Nav)|[αX↑1](https://alphaxiv.org/abs/2612.28726)|
+|**2026-12-17**|**IMA-XR: A Modular Architecture for Lifelong-Learning Motion Agents in XR**|Bertram Taetz et.al.|[2612.28180v1](http://arxiv.org/abs/2612.28180v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28180)|
 |**2026-12-16**|**TGS-Planner: Trajectory-Guided Surface Mapping and Planning for Ground Robot Navigation in Multi-Level Environments**|Xin Li et.al.|[2612.26670v1](http://arxiv.org/abs/2612.26670v1)|[link](https://github.com/DXL-robotlab/TGS-Planner)|[αX↑0](https://alphaxiv.org/abs/2612.26670)|
 |**2026-12-16**|**FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives**|Bozhou Chen et.al.|[2612.26546v1](http://arxiv.org/abs/2612.26546v1)|[link](https://github.com/ailab-pku/BadmintonLab-Motion/tree/main)|[αX↑0](https://alphaxiv.org/abs/2612.26546)|
 |**2026-12-16**|**MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids**|Tianyu Xiong et.al.|[2612.26521v1](http://arxiv.org/abs/2612.26521v1)|[link](https://github.com/bear-ty/MooM)|[αX↑0](https://alphaxiv.org/abs/2612.26521)|
@@ -14,7 +19,7 @@
 |**2026-12-16**|**World-Model-Based System Identification and Adaptive Humanoid Control**|Wenxi Chen et.al.|[2612.25700v1](http://arxiv.org/abs/2612.25700v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.25700)|
 |**2026-12-16**|**Comet: Growing Full-Body Motion from Egocentric Observations**|Chaitanya Patel et.al.|[2612.25656v1](http://arxiv.org/abs/2612.25656v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.25656)|
 |**2026-12-15**|**EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations**|Bin Wang et.al.|[2612.25410v1](http://arxiv.org/abs/2612.25410v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.25410)|
-|**2026-12-15**|**Hierarchical Policy Learning for Dexterous Manipulation: Status and Future**|Yunsong Zhou et.al.|[2612.24999v1](http://arxiv.org/abs/2612.24999v1)|null|[🤗👍16](https://huggingface.co/papers/2612.24999) [αX↑1](https://alphaxiv.org/abs/2612.24999)|
+|**2026-12-17**|**Hierarchical Policy Learning for Dexterous Manipulation: Status and Future**|Yunsong Zhou et.al.|[2612.24999v2](http://arxiv.org/abs/2612.24999v2)|null|[🤗👍16](https://huggingface.co/papers/2612.24999) [αX↑1](https://alphaxiv.org/abs/2612.24999)|
 |**2026-12-15**|**How Do Large Language and Vision-Language Models Pack a Box? Evaluating AI Models for Grocery Packing Sequences**|Nuno Ferreira Duarte et.al.|[2612.24717v1](http://arxiv.org/abs/2612.24717v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24717)|
 |**2026-12-15**|**Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control**|Hang Zhou et.al.|[2612.24638v1](http://arxiv.org/abs/2612.24638v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24638)|
 |**2026-12-15**|**CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly**|Kei Suzuki et.al.|[2612.24612v1](http://arxiv.org/abs/2612.24612v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24612)|
@@ -28,17 +33,17 @@
 |**2026-12-15**|**Super Visual Mimic: Learning Perceptive Humanoid Control in Hours**|Yilang Liu et.al.|[2612.23596v1](http://arxiv.org/abs/2612.23596v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.23596)|
 |**2026-12-14**|**Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos**|Weijie Shen et.al.|[2612.23185v1](http://arxiv.org/abs/2612.23185v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23185)|
 |**2026-12-14**|**SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning**|Sangli Teng et.al.|[2612.22962v1](http://arxiv.org/abs/2612.22962v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.22962)|
-|**2026-12-14**|**Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities**|Xialin He et.al.|[2612.22832v1](http://arxiv.org/abs/2612.22832v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22832)|
+|**2026-12-14**|**Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities**|Xialin He et.al.|[2612.22832v1](http://arxiv.org/abs/2612.22832v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.22832)|
 |**2026-12-14**|**Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks**|Sai Sandeep Damera et.al.|[2612.22822v1](http://arxiv.org/abs/2612.22822v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22822)|
 |**2026-12-14**|**Direct Text-Driven Humanoid Control as Motion Diffusion**|Zichong Meng et.al.|[2612.22772v1](http://arxiv.org/abs/2612.22772v1)|[link](https://github.com/neu-3dvi/DIRECT)|[🤗👍2](https://huggingface.co/papers/2612.22772) [αX↑1](https://alphaxiv.org/abs/2612.22772)|
 |**2026-12-14**|**LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied Task Execution**|Fan Bai et.al.|[2612.22771v1](http://arxiv.org/abs/2612.22771v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22771)|
 |**2026-12-14**|**Trajectory and Variable Stiffness Generalization via Passivity-Preserving Dynamic Movement Primitives for Human-Robot Co-manipulation**|Georgios Kassavetakis et.al.|[2612.22309v1](http://arxiv.org/abs/2612.22309v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22309)|
-|**2026-12-14**|**DynaFlow+: Unifying Humanoid Motion Tracking and Generation via Dynamics-Embedded Flow Matching**|Dongyun Kang et.al.|[2612.22298v1](http://arxiv.org/abs/2612.22298v1)|null|[αX↑4](https://alphaxiv.org/abs/2612.22298)|
+|**2026-12-14**|**DynaFlow+: Unifying Humanoid Motion Tracking and Generation via Dynamics-Embedded Flow Matching**|Dongyun Kang et.al.|[2612.22298v1](http://arxiv.org/abs/2612.22298v1)|null|[αX↑5](https://alphaxiv.org/abs/2612.22298)|
 |**2026-12-14**|**SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection**|Matteo Calabria et.al.|[2612.21978v1](http://arxiv.org/abs/2612.21978v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21978)|
 |**2026-12-14**|**PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs**|Mincheol Kim et.al.|[2612.21807v1](http://arxiv.org/abs/2612.21807v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21807)|
 |**2026-12-14**|**SpeechForcing: Streaming Co-Speech Motion Generation for Humanoid Robots**|Chengqun Yang et.al.|[2612.21790v1](http://arxiv.org/abs/2612.21790v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21790)|
 |**2026-12-14**|**STREAM-Nav: Two-Stage Route-Guided Generation of Whole-Body Motion for Humanoid Navigation in Dynamic Crowds**|Tianyu Zhang et.al.|[2612.21739v1](http://arxiv.org/abs/2612.21739v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21739)|
-|**2026-12-14**|**Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains**|Yunpeng Wang et.al.|[2612.21441v1](http://arxiv.org/abs/2612.21441v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21441)|
+|**2026-12-14**|**Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains**|Yunpeng Wang et.al.|[2612.21441v1](http://arxiv.org/abs/2612.21441v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.21441)|
 |**2026-12-14**|**WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them**|Jia Luo et.al.|[2612.21440v1](http://arxiv.org/abs/2612.21440v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21440)|
 |**2026-12-14**|**Contact-Aware Neural Reduced Dynamics for Robot Policy Learning**|Harry Zhang et.al.|[2612.21354v1](http://arxiv.org/abs/2612.21354v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21354)|
 |**2026-12-13**|**AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control**|Zixuan Liu et.al.|[2612.20951v1](http://arxiv.org/abs/2612.20951v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.20951)|

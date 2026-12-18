@@ -1,9 +1,18 @@
 ## Vision Language Action Model
 
-### Updated on 2026.12.17
+### Updated on 2026.12.18
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-17**|**EgoCraft: A Recipe for Turning Human Experience into Robot Skills**|Yan Huang et.al.|[2612.29351v1](http://arxiv.org/abs/2612.29351v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29351)|
+|**2026-12-17**|**DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising**|Yuanhao Guo et.al.|[2612.29037v1](http://arxiv.org/abs/2612.29037v1)|[link](https://github.com/iPPLab/DirectAct)|[αX↑5](https://alphaxiv.org/abs/2612.29037)|
+|**2026-12-17**|**ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation**|Linqi Han et.al.|[2612.28978v1](http://arxiv.org/abs/2612.28978v1)|[link](https://github.com/Linqi-Han/ForceLab)|[αX↑0](https://alphaxiv.org/abs/2612.28978)|
+|**2026-12-17**|**Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals**|Shuai Shao et.al.|[2612.28606v1](http://arxiv.org/abs/2612.28606v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28606)|
+|**2026-12-17**|**GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?**|Wenhui Huang et.al.|[2612.28344v1](http://arxiv.org/abs/2612.28344v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28344)|
+|**2026-12-17**|**Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference**|Whoi Ree Ha et.al.|[2612.28082v1](http://arxiv.org/abs/2612.28082v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28082)|
+|**2026-12-16**|**Improving Generalist Policies via Contrastive Flow at Test-Time**|Dwip Dalal et.al.|[2612.27445v1](http://arxiv.org/abs/2612.27445v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27445)|
+|**2026-12-16**|**COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks**|Jin Hyeon Kim et.al.|[2612.27404v1](http://arxiv.org/abs/2612.27404v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.27404)|
+|**2026-12-16**|**ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation**|Naman Shah et.al.|[2612.27334v1](http://arxiv.org/abs/2612.27334v1)|[link](https://github.com/allenai/ToyBlocks)|[αX↑0](https://alphaxiv.org/abs/2612.27334)|
 |**2026-12-16**|**Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation**|Xingping Chen et.al.|[2612.26742v1](http://arxiv.org/abs/2612.26742v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26742)|
 |**2026-12-16**|**EffectVLA: Grounding Action Representations through Effect Prediction**|Menglin Zou et.al.|[2612.25986v1](http://arxiv.org/abs/2612.25986v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.25986)|
 |**2026-12-16**|**SeamPrune: One Visual-Token Pruner for Any Driving VLA**|Jiayan Deng et.al.|[2612.25979v1](http://arxiv.org/abs/2612.25979v1)|[link](https://github.com/Yanyeoo/SeamPrune)|[αX↑0](https://alphaxiv.org/abs/2612.25979)|
@@ -11,7 +20,7 @@
 |**2026-12-16**|**Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs**|Yusei Koen et.al.|[2612.25825v1](http://arxiv.org/abs/2612.25825v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.25825)|
 |**2026-12-16**|**Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++**|Yixuan Zhou et.al.|[2612.25782v1](http://arxiv.org/abs/2612.25782v1)|[link](https://github.com/IRMVLab/fetchbench-protocol)|[αX↑0](https://alphaxiv.org/abs/2612.25782)|
 |**2026-12-16**|**Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos**|Feng Jiang et.al.|[2612.25745v1](http://arxiv.org/abs/2612.25745v1)|[link](https://github.com/fffstrong/Web-VLA)|[αX↑0](https://alphaxiv.org/abs/2612.25745)|
-|**2026-12-15**|**Hierarchical Policy Learning for Dexterous Manipulation: Status and Future**|Yunsong Zhou et.al.|[2612.24999v1](http://arxiv.org/abs/2612.24999v1)|null|[🤗👍16](https://huggingface.co/papers/2612.24999) [αX↑1](https://alphaxiv.org/abs/2612.24999)|
+|**2026-12-17**|**Hierarchical Policy Learning for Dexterous Manipulation: Status and Future**|Yunsong Zhou et.al.|[2612.24999v2](http://arxiv.org/abs/2612.24999v2)|null|[🤗👍16](https://huggingface.co/papers/2612.24999) [αX↑1](https://alphaxiv.org/abs/2612.24999)|
 |**2026-12-15**|**Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors**|Wenrui Xie et.al.|[2612.24864v1](http://arxiv.org/abs/2612.24864v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24864)|
 |**2026-12-15**|**Predicting Semantic Latents for Robust and Efficient World-Action Models**|Yiming Gong et.al.|[2612.24777v1](http://arxiv.org/abs/2612.24777v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24777)|
 |**2026-12-15**|**CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly**|Kei Suzuki et.al.|[2612.24612v1](http://arxiv.org/abs/2612.24612v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24612)|
@@ -32,9 +41,10 @@
 |**2026-12-14**|**ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models**|Yiyuan Yang et.al.|[2612.21677v1](http://arxiv.org/abs/2612.21677v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21677)|
 |**2026-12-14**|**CAPE-VLA: Correntropy-Based Progressive Robust Learning for Continuous-Action VLA Models**|Dakai Wang et.al.|[2612.21666v1](http://arxiv.org/abs/2612.21666v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21666)|
 |**2026-12-14**|**Turning Actions Against Policies: Adversarial 3D Objects for Vision-Language-Action Models**|Wenxuan Wang et.al.|[2612.21649v1](http://arxiv.org/abs/2612.21649v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21649)|
-|**2026-12-14**|**DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models**|Xiangyu Huang et.al.|[2612.21380v1](http://arxiv.org/abs/2612.21380v1)|[link](https://github.com/jehrenstonemann/DriveDistill)|[αX↑0](https://alphaxiv.org/abs/2612.21380)|
+|**2026-12-14**|**DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models**|Xiangyu Huang et.al.|[2612.21380v1](http://arxiv.org/abs/2612.21380v1)|[link](https://github.com/jehrenstonemann/DriveDistill)|[αX↑2](https://alphaxiv.org/abs/2612.21380)|
 |**2026-12-13**|**Which VLAs Learn a Grasp That Transfers to New Object Positions?**|Zhengcheng Shen et.al.|[2612.21161v1](http://arxiv.org/abs/2612.21161v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21161)|
 |**2026-12-13**|**One Set, Every Step: Horizon-Resolved Token Pruning for Vision-Language-Action Models**|Jing Li et.al.|[2612.21026v1](http://arxiv.org/abs/2612.21026v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21026)|
+|**2026-12-17**|**"Subtask Is All You Need" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench**|Amrit Lal Singh et.al.|[2612.20742v2](http://arxiv.org/abs/2612.20742v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.20742)|
 |**2026-12-13**|**Stage-Wise Deterministic Inference for Vision-Language-Action Models**|Zhenyuan Zhou et.al.|[2612.20552v1](http://arxiv.org/abs/2612.20552v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.20552)|
 |**2026-12-12**|**Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action Policies**|Yu-Jung Lin et.al.|[2612.19798v1](http://arxiv.org/abs/2612.19798v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.19798)|
 |**2026-12-12**|**EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity**|Xingyu Liu et.al.|[2612.19715v1](http://arxiv.org/abs/2612.19715v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.19715)|

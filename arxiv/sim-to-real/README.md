@@ -1,9 +1,13 @@
 ## Sim-to-Real
 
-### Updated on 2026.12.17
+### Updated on 2026.12.18
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-17**|**Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics**|Erwin Coumans et.al.|[2612.29337v1](http://arxiv.org/abs/2612.29337v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29337)|
+|**2026-12-17**|**Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling**|Pingping Cai et.al.|[2612.29009v1](http://arxiv.org/abs/2612.29009v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29009)|
+|**2026-12-17**|**Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra**|Jianli Sun et.al.|[2612.28251v1](http://arxiv.org/abs/2612.28251v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28251)|
+|**2026-12-17**|**DAS-Sim2Real: A Decoupled Actuator--Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio, Low-Stiffness Series Elastic Actuators**|Manabu Endo et.al.|[2612.28140v1](http://arxiv.org/abs/2612.28140v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28140)|
 |**2026-12-16**|**MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand**|Xiyue Dong et.al.|[2612.26945v1](http://arxiv.org/abs/2612.26945v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26945)|
 |**2026-12-16**|**Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments**|Jianfei Guo et.al.|[2612.26639v1](http://arxiv.org/abs/2612.26639v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26639)|
 |**2026-12-16**|**Hearing the Vehicle's Shadow: Vehicle-Related Transfer Functions for Acoustic Digital Twins**|Marvin Seegert et.al.|[2612.26433v1](http://arxiv.org/abs/2612.26433v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26433)|
@@ -16,8 +20,8 @@
 |**2026-12-15**|**INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real**|Sunshine Jiang et.al.|[2612.23888v1](http://arxiv.org/abs/2612.23888v1)|null|[αX↑9](https://alphaxiv.org/abs/2612.23888)|
 |**2026-12-15**|**Semiparametric Regression with Synthetic Data: When Does Distributional Accuracy Suffice?**|Kevin Wang et.al.|[2612.23804v1](http://arxiv.org/abs/2612.23804v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23804)|
 |**2026-12-15**|**SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning**|Yunxi Tang et.al.|[2612.23756v1](http://arxiv.org/abs/2612.23756v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23756)|
-|**2026-12-14**|**CamTrace: Emergent Correspondence in Image-to-3D Generators Reveals the Camera Pose**|Oscar Breiner et.al.|[2612.22282v1](http://arxiv.org/abs/2612.22282v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22282)|
-|**2026-12-14**|**InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation**|InSpatio Team et.al.|[2612.21930v1](http://arxiv.org/abs/2612.21930v1)|null|[αX↑9](https://alphaxiv.org/abs/2612.21930)|
+|**2026-12-14**|**CamTrace: Emergent Correspondence in Image-to-3D Generators Reveals the Camera Pose**|Oscar Breiner et.al.|[2612.22282v1](http://arxiv.org/abs/2612.22282v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.22282)|
+|**2026-12-14**|**InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation**|InSpatio Team et.al.|[2612.21930v1](http://arxiv.org/abs/2612.21930v1)|null|[αX↑11](https://alphaxiv.org/abs/2612.21930)|
 |**2026-12-13**|**OrthoCities: A Cross-City Aerial Benchmark and Height-Consistent Point Diffusion for Metric Roof Reconstruction**|Youssef Korny et.al.|[2612.21146v1](http://arxiv.org/abs/2612.21146v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21146)|
 |**2026-12-13**|**Agentic Real-to-Sim Mapping for Robot Localisation**|Shaohong Zhong et.al.|[2612.21012v1](http://arxiv.org/abs/2612.21012v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21012)|
 |**2026-12-13**|**Nav2Manip: Bridging Long-Horizon Navigation and Physical Manipulation with a Unified Model**|Jiahang Liu et.al.|[2612.20732v1](http://arxiv.org/abs/2612.20732v1)|null|[αX↑4](https://alphaxiv.org/abs/2612.20732)|
@@ -25,9 +29,9 @@
 |**2026-12-15**|**PurCA: a physics-based generative model for cardiac digital twins**|Francisco Sahli Costabal et.al.|[2612.19380v2](http://arxiv.org/abs/2612.19380v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.19380)|
 |**2026-12-11**|**Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing**|Rodrigo Da-Silva-Gomez et.al.|[2612.19001v1](http://arxiv.org/abs/2612.19001v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.19001)|
 |**2026-12-11**|**DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training**|Fuqiang Zhao et.al.|[2612.18062v1](http://arxiv.org/abs/2612.18062v1)|[link](https://github.com/wmtlab/DexGS)|[αX↑0](https://alphaxiv.org/abs/2612.18062)|
-|**2026-12-11**|**Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice**|Zhiling Chen et.al.|[2612.18043v1](http://arxiv.org/abs/2612.18043v1)|null|[🤗👍3](https://huggingface.co/papers/2612.18043) [αX↑1](https://alphaxiv.org/abs/2612.18043)|
+|**2026-12-11**|**Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice**|Zhiling Chen et.al.|[2612.18043v1](http://arxiv.org/abs/2612.18043v1)|null|[🤗👍3](https://huggingface.co/papers/2612.18043) [αX↑2](https://alphaxiv.org/abs/2612.18043)|
 |**2026-12-11**|**VGTT: Feed-Forward Visual Geometry Token Transmission for 6G Immersive Communication**|Hai-Long Qin et.al.|[2612.18012v1](http://arxiv.org/abs/2612.18012v1)|[link](https://github.com/qin-jingyun/VGTT)|[αX↑0](https://alphaxiv.org/abs/2612.18012)|
-|**2026-12-11**|**Sim-to-Real Policy Repair using Weight-Space Programming**|Minahil Raza et.al.|[2612.17806v1](http://arxiv.org/abs/2612.17806v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17806)|
+|**2026-12-11**|**Sim-to-Real Policy Repair using Weight-Space Programming**|Minahil Raza et.al.|[2612.17806v1](http://arxiv.org/abs/2612.17806v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.17806)|
 |**2026-12-10**|**Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need**|Axel Huebl et.al.|[2612.17314v1](http://arxiv.org/abs/2612.17314v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17314)|
 |**2026-12-10**|**INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins**|Jeffrey Liu et.al.|[2612.17098v1](http://arxiv.org/abs/2612.17098v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17098)|
 |**2026-12-11**|**From My Robot to Yours: Turning Local Experience into Transferable Robot Skills**|Peiyan Li et.al.|[2612.17072v2](http://arxiv.org/abs/2612.17072v2)|null|[🤗👍77](https://huggingface.co/papers/2612.17072) [αX↑22](https://alphaxiv.org/abs/2612.17072)|
