@@ -4,7 +4,7 @@
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
-|**2026-12-17**|**WAMology: What Matters in World Action Modeling**|Elie Aljalbout et.al.|[2612.29375v1](http://arxiv.org/abs/2612.29375v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29375)|
+|**2026-12-17**|**WAMology: What Matters in World Action Modeling**|Elie Aljalbout et.al.|[2612.29375v1](http://arxiv.org/abs/2612.29375v1)|null|[αX↑6](https://alphaxiv.org/abs/2612.29375)|
 |**2026-12-17**|**EgoCraft: A Recipe for Turning Human Experience into Robot Skills**|Yan Huang et.al.|[2612.29351v1](http://arxiv.org/abs/2612.29351v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29351)|
 |**2026-12-17**|**PhysPony: Physics-Aware Global Horse Motion Reconstruction from In-the-Wild Videos**|Yiming Huang et.al.|[2612.29285v1](http://arxiv.org/abs/2612.29285v1)|[link](https://github.com/yh2371/PhysPony)|[αX↑0](https://alphaxiv.org/abs/2612.29285)|
 |**2026-12-17**|**DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training**|Long Yang et.al.|[2612.29272v1](http://arxiv.org/abs/2612.29272v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29272)|
@@ -18,7 +18,7 @@
 |**2026-12-17**|**Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL**|Yongjae Shin et.al.|[2612.28005v1](http://arxiv.org/abs/2612.28005v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28005)|
 |**2026-12-17**|**Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents**|Yuen Fui Lau et.al.|[2612.27860v1](http://arxiv.org/abs/2612.27860v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27860)|
 |**2026-12-16**|**Improving Generalist Policies via Contrastive Flow at Test-Time**|Dwip Dalal et.al.|[2612.27445v1](http://arxiv.org/abs/2612.27445v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27445)|
-|**2026-12-16**|**COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks**|Jin Hyeon Kim et.al.|[2612.27404v1](http://arxiv.org/abs/2612.27404v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.27404)|
+|**2026-12-16**|**COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks**|Jin Hyeon Kim et.al.|[2612.27404v1](http://arxiv.org/abs/2612.27404v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.27404)|
 |**2026-12-16**|**Cardea: Learning How Much Robot Policies Should Rely on Imagination**|Xiuyu Yang et.al.|[2612.27229v1](http://arxiv.org/abs/2612.27229v1)|[link](https://github.com/UMass-Embodied-AGI/Cardea)|[🤗👍2](https://huggingface.co/papers/2612.27229) [αX↑2](https://alphaxiv.org/abs/2612.27229)|
 |**2026-12-16**|**Force Sensorless Learning-Based Adaptive Admittance Control for Cooperative Dual-Arm Manipulations**|Nuo Chen et.al.|[2612.27036v1](http://arxiv.org/abs/2612.27036v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27036)|
 |**2026-12-16**|**HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction**|Junzhou Chen et.al.|[2612.27022v1](http://arxiv.org/abs/2612.27022v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27022)|
@@ -82,7 +82,7 @@
 |**2026-12-13**|**Trust-Region Residual Alignment: Dynamic Meta-Alignment for Embodied Agents**|Saptarshi Pani et.al.|[2612.20734v1](http://arxiv.org/abs/2612.20734v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.20734)|
 |**2026-12-13**|**ArtiLogic: Manual-Grounded Generation of 3D Appliances with Physically Executable Logic**|Jinze Wu et.al.|[2612.20635v1](http://arxiv.org/abs/2612.20635v1)|[link](https://github.com/JZ-Wu/ArtiLogic)|[αX↑0](https://alphaxiv.org/abs/2612.20635)|
 |**2026-12-13**|**REACH: Trust-Weighted Sensor Fusion through Reachability Estimation for Robust Robot Policy Learning**|Prajwal Koirala et.al.|[2612.20363v1](http://arxiv.org/abs/2612.20363v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.20363)|
-|**2026-12-12**|**Understanding Active Perception in MLLM-Based Robot Policies**|Sohyun An et.al.|[2612.20083v1](http://arxiv.org/abs/2612.20083v1)|[link](https://github.com/CownowAn/mllm-active-perception)|[αX↑0](https://alphaxiv.org/abs/2612.20083)|
+|**2026-12-12**|**Understanding Active Perception in MLLM-Based Robot Policies**|Sohyun An et.al.|[2612.20083v1](http://arxiv.org/abs/2612.20083v1)|[link](https://github.com/CownowAn/mllm-active-perception)|[αX↑1](https://alphaxiv.org/abs/2612.20083)|
 |**2026-12-12**|**Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies**|Zerui Yang et.al.|[2612.19947v1](http://arxiv.org/abs/2612.19947v1)|null|[🤗👍3](https://huggingface.co/papers/2612.19947) [αX↑0](https://alphaxiv.org/abs/2612.19947)|
 |**2026-12-16**|**Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data**|Renming Huang et.al.|[2612.19892v2](http://arxiv.org/abs/2612.19892v2)|null|[🤗👍3](https://huggingface.co/papers/2612.19892) [αX↑1](https://alphaxiv.org/abs/2612.19892)|
 |**2026-12-12**|**LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting**|Xuanwei Chang et.al.|[2612.19636v1](http://arxiv.org/abs/2612.19636v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.19636)|
