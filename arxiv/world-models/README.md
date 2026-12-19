@@ -1,6 +1,6 @@
 ## World Models
 
-### Updated on 2026.12.18
+### Updated on 2026.12.19
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -1402,6 +1402,7 @@
 |**2026-08-07**|**Addressable Memory for Video World Models**|Xindi Wu et.al.|[2608.07408v1](http://arxiv.org/abs/2608.07408v1)|null|[🤗👍15](https://huggingface.co/papers/2608.07408) [αX↑51](https://alphaxiv.org/abs/2608.07408)|
 |**2026-08-07**|**Is Forward Prediction Enough? Physical State Grounding for JEPA World Models**|Haodong Yan et.al.|[2608.06799v1](http://arxiv.org/abs/2608.06799v1)|null|[αX↑43](https://alphaxiv.org/abs/2608.06799)|
 |**2026-08-10**|**MASS: Multiplayer World Models with Authoritative Shared State**|Ziqi Cai et.al.|[2608.06257v2](http://arxiv.org/abs/2608.06257v2)|null|[🤗👍17](https://huggingface.co/papers/2608.06257) [αX↑29](https://alphaxiv.org/abs/2608.06257)|
+|**2026-08-06**|**GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models**|Shuai Wang et.al.|[2608.05948v1](http://arxiv.org/abs/2608.05948v1)|null|[αX↑24](https://alphaxiv.org/abs/2608.05948)|
 |**2026-09-27**|**PhyLatent: Learning Dynamics-Relevant Representations for JEPA World Models**|Xi Zeng et.al.|[2608.05720v2](http://arxiv.org/abs/2608.05720v2)|null|[αX↑36](https://alphaxiv.org/abs/2608.05720)|
 |**2026-08-06**|**LAWM-3D: Learning 3D-Aware Latent Actions from Human Videos for Generalizable Robot World Models**|Jiarui Yang et.al.|[2608.05706v1](http://arxiv.org/abs/2608.05706v1)|null|[αX↑13](https://alphaxiv.org/abs/2608.05706)|
 |**2026-08-06**|**JoyAI-RA 0.5: Scaling Robot Manipulation Learning via Dual Action Alignment**|JoyAI-RA Team et.al.|[2608.05674v1](http://arxiv.org/abs/2608.05674v1)|null|[αX↑62](https://alphaxiv.org/abs/2608.05674)|
@@ -1566,6 +1567,7 @@
 |**2026-04-01**|**DreamerAD: Efficient Reinforcement Learning via Latent World Model for Autonomous Driving**|Pengxuan Yang et.al.|[2603.24587v2](http://arxiv.org/abs/2603.24587v2)|null|[αX↑44](https://alphaxiv.org/abs/2603.24587)|
 |**2026-10-18**|**Latent-WAM: Latent World Action Modeling for End-to-End Autonomous Driving**|Linbo Wang et.al.|[2603.24581v2](http://arxiv.org/abs/2603.24581v2)|[link](https://github.com/yukki555/Latent-WAM)|[αX↑68](https://alphaxiv.org/abs/2603.24581)|
 |**2026-03-24**|**WildWorld: A Large-Scale Dataset for Dynamic World Modeling with Actions and Explicit State toward Generative ARPG**|Zhen Li et.al.|[2603.23497v1](http://arxiv.org/abs/2603.23497v1)|[link](https://github.com/ShandaAI/WildWorld)|[🤗👍91](https://huggingface.co/papers/2603.23497) [αX↑49](https://alphaxiv.org/abs/2603.23497)|
+|**2026-03-24**|**SIMART: Decomposing Monolithic Meshes into Sim-ready Articulated Assets via MLLM**|Chuanrui Zhang et.al.|[2603.23386v1](http://arxiv.org/abs/2603.23386v1)|[link](https://github.com/nktkt/paper-2026-03-25-simart-decomposing-monolithic-meshes-into-sim-read)|[🤗👍40](https://huggingface.co/papers/2603.23386) [αX↑19](https://alphaxiv.org/abs/2603.23386)|
 |**2026-03-27**|**ABot-PhysWorld: Interactive World Foundation Model for Robotic Manipulation with Physics Alignment**|Yuzhi Chen et.al.|[2603.23376v2](http://arxiv.org/abs/2603.23376v2)|[link](https://github.com/amap-cvlab/ABot-PhysWorld.git)|[🤗👍3](https://huggingface.co/papers/2603.23376) [αX↑78](https://alphaxiv.org/abs/2603.23376)|
 |**2026-06-16**|**ThinkJEPA: Empowering Latent World Models with Large Vision-Language Reasoning Model**|Haichao Zhang et.al.|[2603.22281v2](http://arxiv.org/abs/2603.22281v2)|[link](https://github.com/Hai-chao-Zhang/ThinkJEPA)|[🤗👍18](https://huggingface.co/papers/2603.22281) [αX↑125](https://alphaxiv.org/abs/2603.22281)|
 |**2026-03-23**|**Omni-WorldBench: Towards a Comprehensive Interaction-Centric Evaluation for World Models**|Meiqi Wu et.al.|[2603.22212v1](http://arxiv.org/abs/2603.22212v1)|[link](https://github.com/AMAP-ML/Omni-WorldBench)|[🤗👍126](https://huggingface.co/papers/2603.22212) [αX↑51](https://alphaxiv.org/abs/2603.22212)|

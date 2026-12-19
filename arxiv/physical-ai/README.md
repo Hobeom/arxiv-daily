@@ -1,6 +1,6 @@
 ## Physical AI
 
-### Updated on 2026.12.18
+### Updated on 2026.12.19
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -501,6 +501,7 @@
 |**2026-08-14**|**PRM-as-a-Judge 1.5: A Toolkit for Robot Process Assessment**|Yuyang Liu et.al.|[2608.14284v1](http://arxiv.org/abs/2608.14284v1)|[link](https://github.com/YuyangLiu2003/PRM-as-a-Judge)|[🤗👍14](https://huggingface.co/papers/2608.14284) [αX↑50](https://alphaxiv.org/abs/2608.14284)|
 |**2026-08-14**|**AdvDex: Learning Dexterous Manipulation from Human Demonstrations via Joint-Aligned Actions and Adversarial Learning**|Zhiyue Zhao et.al.|[2608.14028v1](http://arxiv.org/abs/2608.14028v1)|null|[αX↑18](https://alphaxiv.org/abs/2608.14028)|
 |**2026-08-10**|**WorldSimProbe: Diagnosing Simulator Faithfulness in Action-Conditioned World Models for Embodied Manipulation**|Peterson Co et.al.|[2608.09298v1](http://arxiv.org/abs/2608.09298v1)|null|[αX↑34](https://alphaxiv.org/abs/2608.09298)|
+|**2026-08-06**|**GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models**|Shuai Wang et.al.|[2608.05948v1](http://arxiv.org/abs/2608.05948v1)|null|[αX↑24](https://alphaxiv.org/abs/2608.05948)|
 |**2026-08-06**|**LAWM-3D: Learning 3D-Aware Latent Actions from Human Videos for Generalizable Robot World Models**|Jiarui Yang et.al.|[2608.05706v1](http://arxiv.org/abs/2608.05706v1)|null|[αX↑13](https://alphaxiv.org/abs/2608.05706)|
 |**2026-07-30**|**ACE-Data-0: Human-Centric Ambient Capture as Embodied Data Engine**|Yukang Cao et.al.|[2607.28625v1](http://arxiv.org/abs/2607.28625v1)|null|[🤗👍46](https://huggingface.co/papers/2607.28625) [αX↑36](https://alphaxiv.org/abs/2607.28625)|
 |**2026-07-30**|**EgoGenesis: Egocentric World-Action Modeling with Online Anchored Projective Memory and Action-3D RoPE**|Zexuan Yan et.al.|[2607.28243v1](http://arxiv.org/abs/2607.28243v1)|null|[αX↑34](https://alphaxiv.org/abs/2607.28243)|
@@ -562,6 +563,8 @@
 |**2026-04-22**|**CARLA-Air: Fly Drones Inside a CARLA World -- A Unified Infrastructure for Air-Ground Embodied Intelligence**|Tianle Zeng et.al.|[2603.28032v2](http://arxiv.org/abs/2603.28032v2)|[link](https://github.com/louiszengCN/CarlaAir)|[🤗👍340](https://huggingface.co/papers/2603.28032) [αX↑31](https://alphaxiv.org/abs/2603.28032)|
 |**2026-03-26**|**Policy-Guided World Model Planning for Language-Conditioned Visual Navigation**|Amirhosein Chahe et.al.|[2603.25981v1](http://arxiv.org/abs/2603.25981v1)|[link](https://github.com/AmirhoseinCh/PiJEPA)|[αX↑15](https://alphaxiv.org/abs/2603.25981)|
 |**2026-03-24**|**VTAM: Video-Tactile-Action Models for Complex Physical Interaction Beyond VLAs**|Haoran Yuan et.al.|[2603.23481v1](http://arxiv.org/abs/2603.23481v1)|[link](https://github.com/nktkt/paper-2026-03-25-vtam-video-tactile-action-models-for-complex-physi)|[🤗👍7](https://huggingface.co/papers/2603.23481) [αX↑40](https://alphaxiv.org/abs/2603.23481)|
+|**2026-03-24**|**SIMART: Decomposing Monolithic Meshes into Sim-ready Articulated Assets via MLLM**|Chuanrui Zhang et.al.|[2603.23386v1](http://arxiv.org/abs/2603.23386v1)|[link](https://github.com/nktkt/paper-2026-03-25-simart-decomposing-monolithic-meshes-into-sim-read)|[🤗👍40](https://huggingface.co/papers/2603.23386) [αX↑19](https://alphaxiv.org/abs/2603.23386)|
+|**2026-04-02**|**PAM: A Pose-Appearance-Motion Engine for Sim-to-Real HOI Video Generation**|Mingju Gao et.al.|[2603.22193v3](http://arxiv.org/abs/2603.22193v3)|[link](https://github.com/GasaiYU/PAM)|[αX↑8](https://alphaxiv.org/abs/2603.22193)|
 |**2026-03-19**|**NymeriaPlus: Enriching Nymeria Dataset with Additional Annotations and Data**|Daniel DeTone et.al.|[2603.18496v1](http://arxiv.org/abs/2603.18496v1)|[link](https://github.com/facebookresearch/nymeria_dataset)|[αX↑19](https://alphaxiv.org/abs/2603.18496)|
 |**2026-03-18**|**Offload or Overload: A Platform Measurement Study of Mobile Robotic Manipulation Workloads**|Sara Pohland et.al.|[2603.18284v1](http://arxiv.org/abs/2603.18284v1)|null|[αX↑8](https://alphaxiv.org/abs/2603.18284)|
 |**2026-03-17**|**Kinema4D: Kinematic 4D World Modeling for Spatiotemporal Embodied Simulation**|Mutian Xu et.al.|[2603.16669v1](http://arxiv.org/abs/2603.16669v1)|[link](https://github.com/mutianxu/Kinema4D)|[🤗👍70](https://huggingface.co/papers/2603.16669) [αX↑35](https://alphaxiv.org/abs/2603.16669)|

@@ -1,6 +1,6 @@
 ## Humanoid & Locomotion
 
-### Updated on 2026.12.18
+### Updated on 2026.12.19
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -790,6 +790,7 @@
 |**2026-08-29**|**FetchMan: Learning Visual Humanoid Loco-Manipulation Policies from Simulated Experiences**|Omar Rayyan et.al.|[2608.17027v2](http://arxiv.org/abs/2608.17027v2)|null|[αX↑50](https://alphaxiv.org/abs/2608.17027)|
 |**2026-08-17**|**HAF: Adapting Generalist VLAs to Humanoid Whole-Body Loco-manipulation via Hierarchical Action Flow and Spectral Latent RL**|Langzhe Gu et.al.|[2608.16837v1](http://arxiv.org/abs/2608.16837v1)|null|[αX↑36](https://alphaxiv.org/abs/2608.16837)|
 |**2026-08-09**|**$ω$ -0: A Latent Predictive World Action Model for Concurrent Humanoid Loco-Manipulation**|Zhe Li et.al.|[2608.06375v2](http://arxiv.org/abs/2608.06375v2)|null|[αX↑102](https://alphaxiv.org/abs/2608.06375)|
+|**2026-08-03**|**Teleopit: A Full-Embodiment Humanoid Teleoperation System**|Bingqian Wu et.al.|[2608.01834v1](http://arxiv.org/abs/2608.01834v1)|null|[αX↑23](https://alphaxiv.org/abs/2608.01834)|
 |**2026-09-29**|**PAC-MAN: Perception-Aware CBF-RL for Whole-Body Safety in Humanoid Dodgeball**|Lizhi Yang et.al.|[2607.28623v2](http://arxiv.org/abs/2607.28623v2)|null|[αX↑10](https://alphaxiv.org/abs/2607.28623)|
 |**2026-07-22**|**Extreme-RGMT: Continual Learning of Highly Dynamic Skills for Robust Generalist Humanoid Control**|Yubiao Ma et.al.|[2607.20110v1](http://arxiv.org/abs/2607.20110v1)|null|[αX↑31](https://alphaxiv.org/abs/2607.20110)|
 |**2026-07-22**|**ReferTrack: Referring Then Tracking for Embodied Visual Tracking**|Hanjing Ye et.al.|[2607.20061v1](http://arxiv.org/abs/2607.20061v1)|[link](https://github.com/MedlarTea/referTrack)|[🤗👍53](https://huggingface.co/papers/2607.20061) [αX↑21](https://alphaxiv.org/abs/2607.20061)|
@@ -798,6 +799,7 @@
 |**2026-07-13**|**AgenticFocus: Object-Preserving Mixed Reality Synthesis from Human FPV Video for Dexterous Humanoid Learning**|Iaroslav Kolomiets et.al.|[2607.08857v2](http://arxiv.org/abs/2607.08857v2)|null|[αX↑10](https://alphaxiv.org/abs/2607.08857)|
 |**2026-07-09**|**ContactMimic: Humanoid Object Interaction via Contact Control**|Xinyao Li et.al.|[2607.08742v1](http://arxiv.org/abs/2607.08742v1)|null|[αX↑26](https://alphaxiv.org/abs/2607.08742)|
 |**2026-07-09**|**ARDY: Autoregressive Diffusion with Hybrid Representation for Interactive Human Motion Generation**|Kaifeng Zhao et.al.|[2607.08741v1](http://arxiv.org/abs/2607.08741v1)|[link](https://github.com/nv-tlabs/ardy)|[🤗👍12](https://huggingface.co/papers/2607.08741) [αX↑42](https://alphaxiv.org/abs/2607.08741)|
+|**2026-12-16**|**WBI-Arena: Benchmarking Humanoid Whole-Body Intelligence in Physical Interaction**|Chenhao Yu et.al.|[2607.06052v2](http://arxiv.org/abs/2607.06052v2)|null|[αX↑8](https://alphaxiv.org/abs/2607.06052)|
 |**2026-07-02**|**HEFT: Heavy-Payload Full-size Humanoid Teleoperation with Privileged Motion Guidance and Windowed Payload Curriculum**|Chenxin Liu et.al.|[2607.02332v1](http://arxiv.org/abs/2607.02332v1)|null|[αX↑28](https://alphaxiv.org/abs/2607.02332)|
 |**2026-07-01**|**Labimus: A Simulation and Benchmark for Humanoid Dexterous Manipulation in Chemical Laboratory**|Yuhan Wu et.al.|[2606.31037v2](http://arxiv.org/abs/2606.31037v2)|null|[αX↑10](https://alphaxiv.org/abs/2606.31037)|
 |**2026-06-29**|**VLK: Learning Humanoid Loco-Manipulation from Synthetic Interactions in Reconstructed Scenes**|Yen-Jen Wang et.al.|[2606.30645v1](http://arxiv.org/abs/2606.30645v1)|null|[αX↑62](https://alphaxiv.org/abs/2606.30645)|
