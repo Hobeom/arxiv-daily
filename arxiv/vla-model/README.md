@@ -1,6 +1,6 @@
 ## Vision Language Action Model
 
-### Updated on 2026.12.19
+### Updated on 2026.12.20
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -30,7 +30,7 @@
 |**2026-12-15**|**STAR: Stratified Invariance and Action Refinement Empower Tiny Policies to Rival Billion-Parameter VLAs**|Yukun Zuo et.al.|[2612.23995v1](http://arxiv.org/abs/2612.23995v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23995)|
 |**2026-12-15**|**SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference**|Woo-Jin Wang et.al.|[2612.23894v1](http://arxiv.org/abs/2612.23894v1)|[link](https://github.com/KU-AIVS/SIFT-VLA)|[αX↑0](https://alphaxiv.org/abs/2612.23894)|
 |**2026-12-15**|**GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance**|Trong-Thang Pham et.al.|[2612.23479v1](http://arxiv.org/abs/2612.23479v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23479)|
-|**2026-12-14**|**What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models**|Shuai Liu et.al.|[2612.23105v1](http://arxiv.org/abs/2612.23105v1)|[link](https://github.com/choiszt/context-for-vla)|[🤗👍20](https://huggingface.co/papers/2612.23105) [αX↑4](https://alphaxiv.org/abs/2612.23105)|
+|**2026-12-14**|**What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models**|Shuai Liu et.al.|[2612.23105v1](http://arxiv.org/abs/2612.23105v1)|[link](https://github.com/choiszt/context-for-vla)|[🤗👍20](https://huggingface.co/papers/2612.23105) [αX↑6](https://alphaxiv.org/abs/2612.23105)|
 |**2026-12-14**|**BitVLA on an Edge FPGA: Ternary Vision-Language-Action Inference End to End**|Sangram Rout et.al.|[2612.23092v1](http://arxiv.org/abs/2612.23092v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23092)|
 |**2026-12-14**|**AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots**|Wenrui Bao et.al.|[2612.22959v1](http://arxiv.org/abs/2612.22959v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.22959)|
 |**2026-12-14**|**CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models**|Lei Xiong et.al.|[2612.22363v1](http://arxiv.org/abs/2612.22363v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22363)|

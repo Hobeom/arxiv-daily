@@ -1,6 +1,6 @@
 ## World Models
 
-### Updated on 2026.12.19
+### Updated on 2026.12.20
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -56,7 +56,7 @@
 |**2026-12-16**|**Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning**|Daniel Zhao et.al.|[2612.25726v1](http://arxiv.org/abs/2612.25726v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.25726)|
 |**2026-12-16**|**World-Model-Based System Identification and Adaptive Humanoid Control**|Wenxi Chen et.al.|[2612.25700v1](http://arxiv.org/abs/2612.25700v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.25700)|
 |**2026-12-15**|**Improving Counterfactual Action Faithfulness for Surgical World Models**|Ziyan Wu et.al.|[2612.25474v1](http://arxiv.org/abs/2612.25474v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.25474)|
-|**2026-12-15**|**RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents**|RUABench Team et.al.|[2612.25287v1](http://arxiv.org/abs/2612.25287v1)|null|[αX↑5](https://alphaxiv.org/abs/2612.25287)|
+|**2026-12-15**|**RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents**|RUABench Team et.al.|[2612.25287v1](http://arxiv.org/abs/2612.25287v1)|null|[αX↑7](https://alphaxiv.org/abs/2612.25287)|
 |**2026-12-15**|**Tour the World Using Internet Photos**|Laith Tahboub et.al.|[2612.25140v1](http://arxiv.org/abs/2612.25140v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.25140)|
 |**2026-12-15**|**BADAS-3-Edge: A Driving World Model That Runs on the Dashcam**|Roni Goldshmidt et.al.|[2612.25011v1](http://arxiv.org/abs/2612.25011v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.25011)|
 |**2026-12-15**|**HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling**|Xinjiang Wang et.al.|[2612.24933v1](http://arxiv.org/abs/2612.24933v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.24933)|
@@ -114,6 +114,7 @@
 |**2026-12-13**|**VoxWeave: Watertight Mesh Reconstruction via Differentiable Parametric Surfaces**|Dongdong Bai et.al.|[2612.20533v1](http://arxiv.org/abs/2612.20533v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.20533)|
 |**2026-12-12**|**Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models**|Dan Haramati et.al.|[2612.20272v1](http://arxiv.org/abs/2612.20272v1)|[link](https://github.com/DanHrmti/TeLAWM)|[αX↑0](https://alphaxiv.org/abs/2612.20272)|
 |**2026-12-12**|**Towards Generalizable Medical Vision-Language Models for Pathology Classification via Reinforcement Learning**|Ahmet Salih Yaman et.al.|[2612.20265v1](http://arxiv.org/abs/2612.20265v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.20265)|
+|**2026-12-12**|**Planning Far by Imagining Near: Long-Horizon Control with Short-Horizon World Models**|Shilong Xiang et.al.|[2612.20149v1](http://arxiv.org/abs/2612.20149v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.20149)|
 |**2026-12-11**|**Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering**|Howard Ji et.al.|[2612.19475v1](http://arxiv.org/abs/2612.19475v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.19475)|
 |**2026-12-11**|**Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy**|Ming Liu et.al.|[2612.19314v1](http://arxiv.org/abs/2612.19314v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.19314)|
 |**2026-12-11**|**PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics**|Guoyue Xu et.al.|[2612.19022v1](http://arxiv.org/abs/2612.19022v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.19022)|
@@ -211,6 +212,7 @@
 |**2026-12-07**|**RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play**|Haowen Gong et.al.|[2612.11069v1](http://arxiv.org/abs/2612.11069v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.11069)|
 |**2026-12-07**|**W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts**|Xintao Chao et.al.|[2612.11015v1](http://arxiv.org/abs/2612.11015v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.11015)|
 |**2026-12-07**|**PhysTune: Closed-Loop Physical Alignment of Autoregressive Motion Diffusion**|Dohun Lim et.al.|[2612.10992v1](http://arxiv.org/abs/2612.10992v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.10992)|
+|**2026-12-04**|**JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control**|Yanxu Meng et.al.|[2612.10944v1](http://arxiv.org/abs/2612.10944v1)|[link](https://github.com/Mengmouxu/JAM)|[🤗👍4](https://huggingface.co/papers/2612.10944) [αX↑0](https://alphaxiv.org/abs/2612.10944)|
 |**2026-12-07**|**OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination**|Xuhang Chen et.al.|[2612.10940v1](http://arxiv.org/abs/2612.10940v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.10940)|
 |**2026-12-07**|**NFL-World: A Multimodal World Model for Understanding American Football Plays**|Haisen Kang et.al.|[2612.10827v1](http://arxiv.org/abs/2612.10827v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.10827)|
 |**2026-12-07**|**What Does a Model Learn from a Changing World?**|Gaurav R. Ghosal et.al.|[2612.10737v1](http://arxiv.org/abs/2612.10737v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.10737)|

@@ -1,6 +1,6 @@
 ## Robot & Agent
 
-### Updated on 2026.12.19
+### Updated on 2026.12.20
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -19,25 +19,25 @@
 |**2026-12-17**|**Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents**|Yuen Fui Lau et.al.|[2612.27860v1](http://arxiv.org/abs/2612.27860v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27860)|
 |**2026-12-16**|**Improving Generalist Policies via Contrastive Flow at Test-Time**|Dwip Dalal et.al.|[2612.27445v1](http://arxiv.org/abs/2612.27445v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27445)|
 |**2026-12-16**|**COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks**|Jin Hyeon Kim et.al.|[2612.27404v1](http://arxiv.org/abs/2612.27404v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.27404)|
-|**2026-12-16**|**Cardea: Learning How Much Robot Policies Should Rely on Imagination**|Xiuyu Yang et.al.|[2612.27229v1](http://arxiv.org/abs/2612.27229v1)|[link](https://github.com/UMass-Embodied-AGI/Cardea)|[🤗👍2](https://huggingface.co/papers/2612.27229) [αX↑2](https://alphaxiv.org/abs/2612.27229)|
+|**2026-12-16**|**Cardea: Learning How Much Robot Policies Should Rely on Imagination**|Xiuyu Yang et.al.|[2612.27229v1](http://arxiv.org/abs/2612.27229v1)|[link](https://github.com/UMass-Embodied-AGI/Cardea)|[🤗👍2](https://huggingface.co/papers/2612.27229) [αX↑5](https://alphaxiv.org/abs/2612.27229)|
 |**2026-12-16**|**Force Sensorless Learning-Based Adaptive Admittance Control for Cooperative Dual-Arm Manipulations**|Nuo Chen et.al.|[2612.27036v1](http://arxiv.org/abs/2612.27036v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27036)|
 |**2026-12-16**|**HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction**|Junzhou Chen et.al.|[2612.27022v1](http://arxiv.org/abs/2612.27022v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27022)|
 |**2026-12-16**|**Learn Your Geometry: Camera Geometry-Aware Multi-View Transformers for View-Robust Robot Imitation Policies**|Momen Khalil et.al.|[2612.26913v1](http://arxiv.org/abs/2612.26913v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.26913)|
 |**2026-12-16**|**Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control**|Qihang Chen et.al.|[2612.26909v1](http://arxiv.org/abs/2612.26909v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26909)|
 |**2026-12-16**|**WAIM: Scaling Cross-Embodiment Manipulation with World Action Image Models**|Xuan Lv et.al.|[2612.26898v1](http://arxiv.org/abs/2612.26898v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26898)|
 |**2026-12-16**|**Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in Healthcare Environments**|Aydin Saberi et.al.|[2612.26796v1](http://arxiv.org/abs/2612.26796v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26796)|
-|**2026-12-16**|**Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation**|Zhonghao Yan et.al.|[2612.26675v1](http://arxiv.org/abs/2612.26675v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.26675)|
+|**2026-12-16**|**Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation**|Zhonghao Yan et.al.|[2612.26675v1](http://arxiv.org/abs/2612.26675v1)|null|[αX↑4](https://alphaxiv.org/abs/2612.26675)|
 |**2026-12-16**|**BlueprintAgent v2: Relation-Level Agent Control for Constructing Structural Digital Assets from Technical Drawings**|Zhouyuan Xu et.al.|[2612.26617v1](http://arxiv.org/abs/2612.26617v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26617)|
 |**2026-12-16**|**MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids**|Tianyu Xiong et.al.|[2612.26521v1](http://arxiv.org/abs/2612.26521v1)|[link](https://github.com/bear-ty/MooM)|[αX↑2](https://alphaxiv.org/abs/2612.26521)|
 |**2026-12-16**|**Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators**|Qin Zhao et.al.|[2612.26425v1](http://arxiv.org/abs/2612.26425v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.26425)|
 |**2026-12-16**|**EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance**|Lisheng Chen et.al.|[2612.26362v1](http://arxiv.org/abs/2612.26362v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26362)|
 |**2026-12-16**|**Correct Me (Not): Effect of Robot Motion Predictability on Human Corrections**|Yijun Zhou et.al.|[2612.26165v1](http://arxiv.org/abs/2612.26165v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26165)|
 |**2026-12-16**|**asFinger: Harnessing Parametric Design for Robot Learning with A Simple Finger**|Jinqi Wei et.al.|[2612.26141v1](http://arxiv.org/abs/2612.26141v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26141)|
-|**2026-12-16**|**Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution**|Jin Cao et.al.|[2612.26114v1](http://arxiv.org/abs/2612.26114v1)|null|[αX↑51](https://alphaxiv.org/abs/2612.26114)|
+|**2026-12-16**|**Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution**|Jin Cao et.al.|[2612.26114v1](http://arxiv.org/abs/2612.26114v1)|null|[αX↑84](https://alphaxiv.org/abs/2612.26114)|
 |**2026-12-16**|**RAMP: Risk-Aware Memory-Guided Planning for Embodied Agents**|Ziyang Sun et.al.|[2612.25795v1](http://arxiv.org/abs/2612.25795v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.25795)|
 |**2026-12-16**|**Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos**|Feng Jiang et.al.|[2612.25745v1](http://arxiv.org/abs/2612.25745v1)|[link](https://github.com/fffstrong/Web-VLA)|[αX↑0](https://alphaxiv.org/abs/2612.25745)|
 |**2026-12-16**|**Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning**|Daniel Zhao et.al.|[2612.25726v1](http://arxiv.org/abs/2612.25726v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.25726)|
-|**2026-12-16**|**World-Model-Based System Identification and Adaptive Humanoid Control**|Wenxi Chen et.al.|[2612.25700v1](http://arxiv.org/abs/2612.25700v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.25700)|
+|**2026-12-16**|**World-Model-Based System Identification and Adaptive Humanoid Control**|Wenxi Chen et.al.|[2612.25700v1](http://arxiv.org/abs/2612.25700v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.25700)|
 |**2026-12-15**|**RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents**|Weiye Hu et.al.|[2612.25122v1](http://arxiv.org/abs/2612.25122v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.25122)|
 |**2026-12-16**|**Grounding Dexterous World Action Models in Physical Representations**|Chaojian Shi et.al.|[2612.24998v2](http://arxiv.org/abs/2612.24998v2)|[link](https://github.com/Sage-PhysicalAI/Sage-DexMan)|[🤗👍9](https://huggingface.co/papers/2612.24998) [αX↑5](https://alphaxiv.org/abs/2612.24998)|
 |**2026-12-15**|**HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling**|Xinjiang Wang et.al.|[2612.24933v1](http://arxiv.org/abs/2612.24933v1)|null|[αX↑4](https://alphaxiv.org/abs/2612.24933)|
@@ -51,7 +51,7 @@
 |**2026-12-15**|**Object-Centric Tactile Sensing for Human-to-Robot Grasp Interaction**|Yatao Leng et.al.|[2612.24003v1](http://arxiv.org/abs/2612.24003v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24003)|
 |**2026-12-15**|**SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning**|Yunxi Tang et.al.|[2612.23756v1](http://arxiv.org/abs/2612.23756v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23756)|
 |**2026-12-15**|**SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies**|Yihua Ren et.al.|[2612.23648v1](http://arxiv.org/abs/2612.23648v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23648)|
-|**2026-12-15**|**Knowing How Far Is Not Knowing Which Way: Robotics Progress Ranking Model for Test-Time Steering**|Wenqi Wang et.al.|[2612.23627v1](http://arxiv.org/abs/2612.23627v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.23627)|
+|**2026-12-15**|**Knowing How Far Is Not Knowing Which Way: Robotics Progress Ranking Model for Test-Time Steering**|Wenqi Wang et.al.|[2612.23627v1](http://arxiv.org/abs/2612.23627v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.23627)|
 |**2026-12-14**|**Resonating with Machinelike Bodies: The Human-Robot Experience (HRX) Theatre Methodology for Embodied, More-than-Human Prototyping**|Petra Gemeinboeck et.al.|[2612.23233v1](http://arxiv.org/abs/2612.23233v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23233)|
 |**2026-12-14**|**CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities**|Anatoly Onishchenko et.al.|[2612.23203v1](http://arxiv.org/abs/2612.23203v1)|[link](https://github.com/CognitiveAISystems/CapabilityBench)|[αX↑0](https://alphaxiv.org/abs/2612.23203)|
 |**2026-12-13**|**FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure**|Wonyong Jeong et.al.|[2612.23083v1](http://arxiv.org/abs/2612.23083v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23083)|

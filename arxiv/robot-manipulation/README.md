@@ -1,6 +1,6 @@
 ## Robot Manipulation
 
-### Updated on 2026.12.19
+### Updated on 2026.12.20
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -32,11 +32,11 @@
 |**2026-12-16**|**You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models**|Haodong Li et.al.|[2612.27170v1](http://arxiv.org/abs/2612.27170v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27170)|
 |**2026-12-16**|**Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems**|Milan Ganai et.al.|[2612.27056v1](http://arxiv.org/abs/2612.27056v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27056)|
 |**2026-12-16**|**MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand**|Xiyue Dong et.al.|[2612.26945v1](http://arxiv.org/abs/2612.26945v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26945)|
-|**2026-12-16**|**StreamRUA: Full-Duplex Streaming Robot-Use Agents**|Lin Yao et.al.|[2612.26902v1](http://arxiv.org/abs/2612.26902v1)|null|[αX↑4](https://alphaxiv.org/abs/2612.26902)|
+|**2026-12-16**|**StreamRUA: Full-Duplex Streaming Robot-Use Agents**|Lin Yao et.al.|[2612.26902v1](http://arxiv.org/abs/2612.26902v1)|null|[αX↑5](https://alphaxiv.org/abs/2612.26902)|
 |**2026-12-16**|**GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation**|GigaBrain Team et.al.|[2612.26856v1](http://arxiv.org/abs/2612.26856v1)|[link](https://github.com/open-gigaai/giga-brain-r0)|[αX↑0](https://alphaxiv.org/abs/2612.26856)|
 |**2026-12-16**|**High-Order Adaptive Inverse Optimal Safety Filters For Uncertain Robotic Manipulators**|Kaixin Lu et.al.|[2612.26747v1](http://arxiv.org/abs/2612.26747v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26747)|
 |**2026-12-16**|**Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation**|Xingping Chen et.al.|[2612.26742v1](http://arxiv.org/abs/2612.26742v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26742)|
-|**2026-12-16**|**Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation**|Zhonghao Yan et.al.|[2612.26675v1](http://arxiv.org/abs/2612.26675v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.26675)|
+|**2026-12-16**|**Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation**|Zhonghao Yan et.al.|[2612.26675v1](http://arxiv.org/abs/2612.26675v1)|null|[αX↑4](https://alphaxiv.org/abs/2612.26675)|
 |**2026-12-16**|**TLS: Transitional Limit Surface Theory for Modeling Frictional Contact during Incipient Slip**|Mingxuan Li et.al.|[2612.26550v1](http://arxiv.org/abs/2612.26550v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26550)|
 |**2026-12-17**|**RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks**|Kai Ye et.al.|[2612.26252v2](http://arxiv.org/abs/2612.26252v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.26252)|
 |**2026-12-16**|**APSNet: Adaptive Priority Safety Network for Safety-Critical Control with Multiple Constraints**|Zeyi Liu et.al.|[2612.26229v1](http://arxiv.org/abs/2612.26229v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26229)|
@@ -382,7 +382,7 @@
 |**2026-11-27**|**Dex-S0: A Hand-Object Interaction Controller to Map Coarse Behaviors into Fine-Grained Actions**|Anas Houssaini et.al.|[2611.38281v1](http://arxiv.org/abs/2611.38281v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38281)|
 |**2026-11-27**|**Focus4Dex: Action-Guided Visual Information Selection and Utilization for Dexterous Manipulation**|Wensi Huang et.al.|[2611.38172v1](http://arxiv.org/abs/2611.38172v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38172)|
 |**2026-11-27**|**RT $^2$ C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation**|Xingyu Ji et.al.|[2611.38170v1](http://arxiv.org/abs/2611.38170v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.38170)|
-|**2026-11-27**|**CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation**|Yaobo Liang et.al.|[2611.37948v1](http://arxiv.org/abs/2611.37948v1)|null|[αX↑22](https://alphaxiv.org/abs/2611.37948)|
+|**2026-11-27**|**CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation**|Yaobo Liang et.al.|[2611.37948v1](http://arxiv.org/abs/2611.37948v1)|null|[αX↑23](https://alphaxiv.org/abs/2611.37948)|
 |**2026-11-27**|**Parvulus: A 10M-Scale World Action Model for Robot Manipulation**|Abdullah Ali Sivas et.al.|[2611.37870v1](http://arxiv.org/abs/2611.37870v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37870)|
 |**2026-11-27**|**ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision**|Cao Zhuo et.al.|[2611.37854v1](http://arxiv.org/abs/2611.37854v1)|[link](https://github.com/GalaxyGeneralRobotics/ALV)|[αX↑0](https://alphaxiv.org/abs/2611.37854)|
 |**2026-11-27**|**Bridging Stability and Flexibility in Deformable Object Robotics Grasping across FEM, SPH and Spring-Regularized SPH Models**|Leyi Ye et.al.|[2611.37740v1](http://arxiv.org/abs/2611.37740v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.37740)|
