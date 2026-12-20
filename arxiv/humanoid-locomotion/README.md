@@ -4,10 +4,10 @@
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
-|**2026-12-17**|**MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models**|Chuye Hong et.al.|[2612.29267v1](http://arxiv.org/abs/2612.29267v1)|null|[αX↑10](https://alphaxiv.org/abs/2612.29267)|
+|**2026-12-17**|**MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models**|Chuye Hong et.al.|[2612.29267v1](http://arxiv.org/abs/2612.29267v1)|null|[αX↑19](https://alphaxiv.org/abs/2612.29267)|
 |**2026-12-17**|**URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes**|Haozhe Jia et.al.|[2612.29055v1](http://arxiv.org/abs/2612.29055v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29055)|
 |**2026-12-17**|**MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers**|Jooyoung Bae et.al.|[2612.28923v1](http://arxiv.org/abs/2612.28923v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28923)|
-|**2026-12-17**|**RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments**|Mengyang Li et.al.|[2612.28726v1](http://arxiv.org/abs/2612.28726v1)|[link](https://github.com/SII-ESILab/RAC-Nav)|[αX↑2](https://alphaxiv.org/abs/2612.28726)|
+|**2026-12-17**|**RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments**|Mengyang Li et.al.|[2612.28726v1](http://arxiv.org/abs/2612.28726v1)|[link](https://github.com/SII-ESILab/RAC-Nav)|[αX↑3](https://alphaxiv.org/abs/2612.28726)|
 |**2026-12-17**|**IMA-XR: A Modular Architecture for Lifelong-Learning Motion Agents in XR**|Bertram Taetz et.al.|[2612.28180v1](http://arxiv.org/abs/2612.28180v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28180)|
 |**2026-12-16**|**TGS-Planner: Trajectory-Guided Surface Mapping and Planning for Ground Robot Navigation in Multi-Level Environments**|Xin Li et.al.|[2612.26670v1](http://arxiv.org/abs/2612.26670v1)|[link](https://github.com/DXL-robotlab/TGS-Planner)|[αX↑0](https://alphaxiv.org/abs/2612.26670)|
 |**2026-12-16**|**FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives**|Bozhou Chen et.al.|[2612.26546v1](http://arxiv.org/abs/2612.26546v1)|[link](https://github.com/ailab-pku/BadmintonLab-Motion/tree/main)|[αX↑0](https://alphaxiv.org/abs/2612.26546)|
@@ -68,7 +68,7 @@
 |**2026-12-11**|**RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation**|Jiankun Peng et.al.|[2612.18229v1](http://arxiv.org/abs/2612.18229v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18229)|
 |**2026-12-11**|**Kin- $Π$ : Physics-Normalized Policies for Zero-Shot Humanoid Control**|Mohamed Adjel et.al.|[2612.18220v1](http://arxiv.org/abs/2612.18220v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.18220)|
 |**2026-12-11**|**HumarGen: Human-Like Arm Posture Generation for Long-Horizon Wrist Tracking in Humanoids**|Lequn Fu et.al.|[2612.17873v1](http://arxiv.org/abs/2612.17873v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17873)|
-|**2026-12-10**|**What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?**|StarVLA Community et.al.|[2612.17522v1](http://arxiv.org/abs/2612.17522v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.17522)|
+|**2026-12-10**|**What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?**|StarVLA Community et.al.|[2612.17522v1](http://arxiv.org/abs/2612.17522v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.17522)|
 |**2026-12-10**|**CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids**|Gaoxiang Zhao et.al.|[2612.17317v1](http://arxiv.org/abs/2612.17317v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17317)|
 |**2026-12-10**|**Model-Based Reinforcement Learning Through Hybrid Transitions**|Noam Smilovich et.al.|[2612.17195v1](http://arxiv.org/abs/2612.17195v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17195)|
 |**2026-12-10**|**Learning When to Stiffen: Online Spine Impedance Scheduling for Quadrupedal Bounding**|Yue Wang et.al.|[2612.16946v1](http://arxiv.org/abs/2612.16946v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16946)|
@@ -804,6 +804,7 @@
 |**2026-07-01**|**Labimus: A Simulation and Benchmark for Humanoid Dexterous Manipulation in Chemical Laboratory**|Yuhan Wu et.al.|[2606.31037v2](http://arxiv.org/abs/2606.31037v2)|null|[αX↑10](https://alphaxiv.org/abs/2606.31037)|
 |**2026-06-29**|**VLK: Learning Humanoid Loco-Manipulation from Synthetic Interactions in Reconstructed Scenes**|Yen-Jen Wang et.al.|[2606.30645v1](http://arxiv.org/abs/2606.30645v1)|null|[αX↑62](https://alphaxiv.org/abs/2606.30645)|
 |**2026-10-22**|**ReactiveBFM: Reactive Closed-Loop Motion Planning Towards Universal Humanoid Whole-Body Control**|Xiao Chen et.al.|[2606.30362v3](http://arxiv.org/abs/2606.30362v3)|null|[αX↑23](https://alphaxiv.org/abs/2606.30362)|
+|**2026-10-09**|**FADA: Few-Shot Domain Adaptation via Dynamics Alignment for Humanoid Control**|Angchen Xie et.al.|[2606.28476v2](http://arxiv.org/abs/2606.28476v2)|null|[αX↑29](https://alphaxiv.org/abs/2606.28476)|
 |**2026-06-25**|**SceneBot: Contact-Prompted General Humanoid Whole Body Tracking with Scene-Interaction**|Sirui Chen et.al.|[2606.27581v1](http://arxiv.org/abs/2606.27581v1)|null|[αX↑52](https://alphaxiv.org/abs/2606.27581)|
 |**2026-07-07**|**HumanoidUMI: Bridging Robot-Free Demonstrations and Humanoid Whole-Body Manipulation**|Hongwu Wang et.al.|[2606.27239v2](http://arxiv.org/abs/2606.27239v2)|null|[αX↑21](https://alphaxiv.org/abs/2606.27239)|
 |**2026-06-24**|**TaskNPoint: How to Teach Your Humanoid to Hit a Backhand in Minutes**|Blake Werner et.al.|[2606.26215v1](http://arxiv.org/abs/2606.26215v1)|null|[αX↑14](https://alphaxiv.org/abs/2606.26215)|

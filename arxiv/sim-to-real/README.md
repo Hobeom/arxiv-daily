@@ -4,7 +4,7 @@
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
-|**2026-12-17**|**Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics**|Erwin Coumans et.al.|[2612.29337v1](http://arxiv.org/abs/2612.29337v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.29337)|
+|**2026-12-17**|**Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics**|Erwin Coumans et.al.|[2612.29337v1](http://arxiv.org/abs/2612.29337v1)|null|[αX↑11](https://alphaxiv.org/abs/2612.29337)|
 |**2026-12-17**|**Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling**|Pingping Cai et.al.|[2612.29009v1](http://arxiv.org/abs/2612.29009v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.29009)|
 |**2026-12-17**|**Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra**|Jianli Sun et.al.|[2612.28251v1](http://arxiv.org/abs/2612.28251v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28251)|
 |**2026-12-17**|**DAS-Sim2Real: A Decoupled Actuator--Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio, Low-Stiffness Series Elastic Actuators**|Manabu Endo et.al.|[2612.28140v1](http://arxiv.org/abs/2612.28140v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28140)|
@@ -24,7 +24,7 @@
 |**2026-12-14**|**InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation**|InSpatio Team et.al.|[2612.21930v1](http://arxiv.org/abs/2612.21930v1)|null|[αX↑14](https://alphaxiv.org/abs/2612.21930)|
 |**2026-12-13**|**OrthoCities: A Cross-City Aerial Benchmark and Height-Consistent Point Diffusion for Metric Roof Reconstruction**|Youssef Korny et.al.|[2612.21146v1](http://arxiv.org/abs/2612.21146v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21146)|
 |**2026-12-13**|**Agentic Real-to-Sim Mapping for Robot Localisation**|Shaohong Zhong et.al.|[2612.21012v1](http://arxiv.org/abs/2612.21012v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21012)|
-|**2026-12-13**|**Nav2Manip: Bridging Long-Horizon Navigation and Physical Manipulation with a Unified Model**|Jiahang Liu et.al.|[2612.20732v1](http://arxiv.org/abs/2612.20732v1)|null|[αX↑5](https://alphaxiv.org/abs/2612.20732)|
+|**2026-12-13**|**Nav2Manip: Bridging Long-Horizon Navigation and Physical Manipulation with a Unified Model**|Jiahang Liu et.al.|[2612.20732v1](http://arxiv.org/abs/2612.20732v1)|null|[αX↑7](https://alphaxiv.org/abs/2612.20732)|
 |**2026-12-12**|**LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting**|Xuanwei Chang et.al.|[2612.19636v1](http://arxiv.org/abs/2612.19636v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.19636)|
 |**2026-12-15**|**PurCA: a physics-based generative model for cardiac digital twins**|Francisco Sahli Costabal et.al.|[2612.19380v2](http://arxiv.org/abs/2612.19380v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.19380)|
 |**2026-12-11**|**Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing**|Rodrigo Da-Silva-Gomez et.al.|[2612.19001v1](http://arxiv.org/abs/2612.19001v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.19001)|
@@ -477,6 +477,7 @@
 |**2026-06-30**|**ASPIRE: Agentic /Skills Discovery for Robotics**|Runyu Lu et.al.|[2607.00272v1](http://arxiv.org/abs/2607.00272v1)|null|[🤗👍24](https://huggingface.co/papers/2607.00272) [αX↑125](https://alphaxiv.org/abs/2607.00272)|
 |**2026-07-01**|**Labimus: A Simulation and Benchmark for Humanoid Dexterous Manipulation in Chemical Laboratory**|Yuhan Wu et.al.|[2606.31037v2](http://arxiv.org/abs/2606.31037v2)|null|[αX↑10](https://alphaxiv.org/abs/2606.31037)|
 |**2026-06-29**|**VLK: Learning Humanoid Loco-Manipulation from Synthetic Interactions in Reconstructed Scenes**|Yen-Jen Wang et.al.|[2606.30645v1](http://arxiv.org/abs/2606.30645v1)|null|[αX↑62](https://alphaxiv.org/abs/2606.30645)|
+|**2026-10-15**|**Play2Perfect: What Matters in Dexterous Play Pretraining for Precise Assembly?**|Tyler Ga Wei Lum et.al.|[2606.26428v4](http://arxiv.org/abs/2606.26428v4)|[link](https://github.com/kushal2000/play2perfect)|[🤗👍17](https://huggingface.co/papers/2606.26428) [αX↑25](https://alphaxiv.org/abs/2606.26428)|
 |**2026-10-08**|**Recover, Discover, Plan: Learning Skills and Concepts from Robot Failures**|Bowen Li et.al.|[2606.18328v2](http://arxiv.org/abs/2606.18328v2)|null|[αX↑17](https://alphaxiv.org/abs/2606.18328)|
 |**2026-06-11**|**Mana: Dexterous Manipulation of Articulated Tools**|Zhao-Heng Yin et.al.|[2606.13677v1](http://arxiv.org/abs/2606.13677v1)|null|[αX↑47](https://alphaxiv.org/abs/2606.13677)|
 |**2026-11-02**|**DuoBench: A Reproducible Benchmark for Bimanual Manipulation in Simulation and the Real World**|Tobias Jülg et.al.|[2606.11901v2](http://arxiv.org/abs/2606.11901v2)|[link](https://github.com/RobotControlStack/rcs_duobench)|[αX↑13](https://alphaxiv.org/abs/2606.11901)|
