@@ -1,9 +1,13 @@
 ## Physical AI
 
-### Updated on 2026.12.20
+### Updated on 2026.12.21
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-18**|**CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies**|Zhengxian Huang et.al.|[2612.30271v1](http://arxiv.org/abs/2612.30271v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30271)|
+|**2026-12-18**|**WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents**|Yang Zhou et.al.|[2612.30215v1](http://arxiv.org/abs/2612.30215v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30215)|
+|**2026-12-18**|**CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence**|Peng Yin et.al.|[2612.30179v1](http://arxiv.org/abs/2612.30179v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30179)|
+|**2026-12-18**|**GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation**|Hongxiao Yu et.al.|[2612.29886v1](http://arxiv.org/abs/2612.29886v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.29886)|
 |**2026-12-17**|**WAMology: What Matters in World Action Modeling**|Elie Aljalbout et.al.|[2612.29375v1](http://arxiv.org/abs/2612.29375v1)|null|[αX↑13](https://alphaxiv.org/abs/2612.29375)|
 |**2026-12-17**|**Flow Policy Optimization with Steerable Editing**|Wenkai Guo et.al.|[2612.29330v1](http://arxiv.org/abs/2612.29330v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.29330)|
 |**2026-12-17**|**Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction**|Shilong Zou et.al.|[2612.28983v1](http://arxiv.org/abs/2612.28983v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28983)|
@@ -18,9 +22,9 @@
 |**2026-12-16**|**Think, SteerACT, and Verify: Orchestrating Intent-Driven Robot Systems in Real Time**|Qianpu Sun et.al.|[2612.24688v2](http://arxiv.org/abs/2612.24688v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.24688)|
 |**2026-12-15**|**27 Years of Robofest: Design Principles and an AI-Era Framework for Pre-College Autonomous Robotics Competitions**|Chan-Jin Chung et.al.|[2612.24621v1](http://arxiv.org/abs/2612.24621v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24621)|
 |**2026-12-15**|**Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems**|Wanfang Yang et.al.|[2612.24283v1](http://arxiv.org/abs/2612.24283v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24283)|
-|**2026-12-15**|**Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution**|Weicheng Zheng et.al.|[2612.24279v1](http://arxiv.org/abs/2612.24279v1)|[link](https://github.com/Tsinghua-MARS-Lab/AgenticDrive)|[αX↑1](https://alphaxiv.org/abs/2612.24279)|
+|**2026-12-15**|**Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution**|Weicheng Zheng et.al.|[2612.24279v1](http://arxiv.org/abs/2612.24279v1)|[link](https://github.com/Tsinghua-MARS-Lab/AgenticDrive)|[αX↑2](https://alphaxiv.org/abs/2612.24279)|
 |**2026-12-15**|**Cross-Vehicle Benchmarking of Lateral Path-Tracking Controllers for Autonomous Driving: Tracking Accuracy, Steering Oscillation, and Computational Feasibility**|Le Yuan et.al.|[2612.24035v1](http://arxiv.org/abs/2612.24035v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24035)|
-|**2026-12-15**|**UW-Evolve: Failure-Driven Recursive Evolution for Underwater Perception and Control**|Chenghao Liu et.al.|[2612.23990v1](http://arxiv.org/abs/2612.23990v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.23990)|
+|**2026-12-15**|**UW-Evolve: Failure-Driven Recursive Evolution for Underwater Perception and Control**|Chenghao Liu et.al.|[2612.23990v1](http://arxiv.org/abs/2612.23990v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.23990)|
 |**2026-12-14**|**PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation**|Yuanzhe Ni et.al.|[2612.22936v1](http://arxiv.org/abs/2612.22936v1)|null|[αX↑5](https://alphaxiv.org/abs/2612.22936)|
 |**2026-12-14**|**WindowWorld0: The Interface Between Video Prediction and Robot Control**|Bingye Chen et.al.|[2612.22650v1](http://arxiv.org/abs/2612.22650v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22650)|
 |**2026-12-14**|**Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation**|Wentao Huang et.al.|[2612.22290v1](http://arxiv.org/abs/2612.22290v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22290)|
@@ -56,7 +60,7 @@
 |**2026-12-09**|**WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction**|Jianjie Fang et.al.|[2612.15307v1](http://arxiv.org/abs/2612.15307v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.15307)|
 |**2026-12-09**|**The Road to Physical AI in Wireless Networks**|Afan Ali et.al.|[2612.15067v1](http://arxiv.org/abs/2612.15067v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.15067)|
 |**2026-12-09**|**GeoAct: Explicit Geometric Action Decoding for Vision-Language-Action Models**|Jiahui Zhang et.al.|[2612.14599v1](http://arxiv.org/abs/2612.14599v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.14599)|
-|**2026-12-10**|**EXSM: A Compiled Physical Self-Model Framework for Embodied Foundation Models**|Qibin Gu et.al.|[2612.14455v2](http://arxiv.org/abs/2612.14455v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.14455)|
+|**2026-12-18**|**PhysSelf: Robots Recursively Refine Their Physical Self-Knowledge Through Self-World Reasoning**|Qibin Gu et.al.|[2612.14455v4](http://arxiv.org/abs/2612.14455v4)|null|[αX↑0](https://alphaxiv.org/abs/2612.14455)|
 |**2026-12-17**|**Large Language Models Can Edit Robot Policies in Weight Space**|Sungmin Cho et.al.|[2612.14417v2](http://arxiv.org/abs/2612.14417v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.14417)|
 |**2026-12-12**|**MobileRUA: An Agent Framework for Household Mobile Manipulation**|Zetian Song et.al.|[2612.14377v2](http://arxiv.org/abs/2612.14377v2)|[link](https://github.com/kaname-madoka18/MobileRUA)|[🤗👍39](https://huggingface.co/papers/2612.14377) [αX↑15](https://alphaxiv.org/abs/2612.14377)|
 |**2026-12-09**|**FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models**|Omar Alama et.al.|[2612.14271v1](http://arxiv.org/abs/2612.14271v1)|[link](https://github.com/FreeGround/FreeGround)|[🤗👍3](https://huggingface.co/papers/2612.14271) [αX↑3](https://alphaxiv.org/abs/2612.14271)|
@@ -67,7 +71,7 @@
 |**2026-12-04**|**Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation**|Mohsen Kaboli et.al.|[2612.13773v1](http://arxiv.org/abs/2612.13773v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.13773)|
 |**2026-12-08**|**Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models**|Sweta Jena et.al.|[2612.13645v1](http://arxiv.org/abs/2612.13645v1)|[link](https://github.com/sweta-98/RSAI_VLA_interp)|[αX↑0](https://alphaxiv.org/abs/2612.13645)|
 |**2026-12-08**|**VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models**|Zijing Hu et.al.|[2612.13611v1](http://arxiv.org/abs/2612.13611v1)|[link](https://github.com/hu-zijing/VAGA)|[🤗👍6](https://huggingface.co/papers/2612.13611) [αX↑0](https://alphaxiv.org/abs/2612.13611)|
-|**2026-12-08**|**LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models**|Daojie Peng et.al.|[2612.13438v1](http://arxiv.org/abs/2612.13438v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.13438)|
+|**2026-12-18**|**LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models**|Daojie Peng et.al.|[2612.13438v2](http://arxiv.org/abs/2612.13438v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.13438)|
 |**2026-12-08**|**PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience**|Shenghan Lin et.al.|[2612.13002v1](http://arxiv.org/abs/2612.13002v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.13002)|
 |**2026-12-07**|**RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies**|Yi Ru Wang et.al.|[2612.12064v1](http://arxiv.org/abs/2612.12064v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.12064)|
 |**2026-12-07**|**CoWorld: Expanding World Modeling to Diverse and Realistic Multi-Agent Environments**|Teng Hu et.al.|[2612.11927v1](http://arxiv.org/abs/2612.11927v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.11927)|

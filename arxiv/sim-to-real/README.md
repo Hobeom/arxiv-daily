@@ -1,9 +1,13 @@
 ## Sim-to-Real
 
-### Updated on 2026.12.20
+### Updated on 2026.12.21
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-18**|**Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis**|Yifan Lin et.al.|[2612.31359v1](http://arxiv.org/abs/2612.31359v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31359)|
+|**2026-12-18**|**CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence**|Peng Yin et.al.|[2612.30179v1](http://arxiv.org/abs/2612.30179v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30179)|
+|**2026-12-18**|**Memento: Separating the Object from the Moment in Deformable Digital Twins**|Xinying Guo et.al.|[2612.29875v1](http://arxiv.org/abs/2612.29875v1)|[link](https://github.com/gxyes/memento)|[αX↑0](https://alphaxiv.org/abs/2612.29875)|
+|**2026-12-17**|**Targeted Reinforcement Learning via Agentic Programmatic Exploration**|Bowen Li et.al.|[2612.29497v1](http://arxiv.org/abs/2612.29497v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29497)|
 |**2026-12-17**|**Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics**|Erwin Coumans et.al.|[2612.29337v1](http://arxiv.org/abs/2612.29337v1)|null|[αX↑11](https://alphaxiv.org/abs/2612.29337)|
 |**2026-12-17**|**Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling**|Pingping Cai et.al.|[2612.29009v1](http://arxiv.org/abs/2612.29009v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.29009)|
 |**2026-12-17**|**Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra**|Jianli Sun et.al.|[2612.28251v1](http://arxiv.org/abs/2612.28251v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28251)|
@@ -11,7 +15,7 @@
 |**2026-12-16**|**MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand**|Xiyue Dong et.al.|[2612.26945v1](http://arxiv.org/abs/2612.26945v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.26945)|
 |**2026-12-16**|**Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments**|Jianfei Guo et.al.|[2612.26639v1](http://arxiv.org/abs/2612.26639v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.26639)|
 |**2026-12-16**|**Hearing the Vehicle's Shadow: Vehicle-Related Transfer Functions for Acoustic Digital Twins**|Marvin Seegert et.al.|[2612.26433v1](http://arxiv.org/abs/2612.26433v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.26433)|
-|**2026-12-16**|**Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution**|Jin Cao et.al.|[2612.26114v1](http://arxiv.org/abs/2612.26114v1)|null|[αX↑84](https://alphaxiv.org/abs/2612.26114)|
+|**2026-12-16**|**Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution**|Jin Cao et.al.|[2612.26114v1](http://arxiv.org/abs/2612.26114v1)|null|[αX↑91](https://alphaxiv.org/abs/2612.26114)|
 |**2026-12-16**|**Extending Behavior Foundation Models for Interaction-Aware Humanoid Control**|Kangning Yin et.al.|[2612.26057v1](http://arxiv.org/abs/2612.26057v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.26057)|
 |**2026-12-16**|**World-Model-Based System Identification and Adaptive Humanoid Control**|Wenxi Chen et.al.|[2612.25700v1](http://arxiv.org/abs/2612.25700v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.25700)|
 |**2026-12-15**|**PokeBot: Physics-Ready Digital Twins from a Phone and a Poke**|Yuze Cai et.al.|[2612.25144v1](http://arxiv.org/abs/2612.25144v1)|[link](https://github.com/curryabalone/PokeBot-Code)|[αX↑4](https://alphaxiv.org/abs/2612.25144)|
@@ -34,7 +38,7 @@
 |**2026-12-11**|**Sim-to-Real Policy Repair using Weight-Space Programming**|Minahil Raza et.al.|[2612.17806v1](http://arxiv.org/abs/2612.17806v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.17806)|
 |**2026-12-10**|**Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need**|Axel Huebl et.al.|[2612.17314v1](http://arxiv.org/abs/2612.17314v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.17314)|
 |**2026-12-10**|**INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins**|Jeffrey Liu et.al.|[2612.17098v1](http://arxiv.org/abs/2612.17098v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.17098)|
-|**2026-12-11**|**From My Robot to Yours: Turning Local Experience into Transferable Robot Skills**|Peiyan Li et.al.|[2612.17072v2](http://arxiv.org/abs/2612.17072v2)|null|[🤗👍78](https://huggingface.co/papers/2612.17072) [αX↑23](https://alphaxiv.org/abs/2612.17072)|
+|**2026-12-11**|**From My Robot to Yours: Turning Local Experience into Transferable Robot Skills**|Peiyan Li et.al.|[2612.17072v2](http://arxiv.org/abs/2612.17072v2)|null|[🤗👍78](https://huggingface.co/papers/2612.17072) [αX↑27](https://alphaxiv.org/abs/2612.17072)|
 |**2026-12-10**|**A Feasibility-Aware Attitude Trajectory Planner for Small Satellites**|Patrick McKeen et.al.|[2612.16983v1](http://arxiv.org/abs/2612.16983v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16983)|
 |**2026-12-10**|**Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control**|Yeonseok Lee et.al.|[2612.16461v1](http://arxiv.org/abs/2612.16461v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.16461)|
 |**2026-12-09**|**AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim**|Congrong Xu et.al.|[2612.15487v1](http://arxiv.org/abs/2612.15487v1)|null|[αX↑8](https://alphaxiv.org/abs/2612.15487)|
@@ -501,6 +505,7 @@
 |**2026-05-12**|**Tacmap: Bridging the Tactile Sim-to-Real Gap via Geometry-Consistent Penetration Depth Map**|Lei Su et.al.|[2602.21625v2](http://arxiv.org/abs/2602.21625v2)|null|[αX↑11](https://alphaxiv.org/abs/2602.21625)|
 |**2026-10-06**|**SimToolReal: An Object-Centric Policy for Zero-Shot Dexterous Tool Manipulation**|Kushal Kedia et.al.|[2602.16863v3](http://arxiv.org/abs/2602.16863v3)|[link](https://github.com/tylerlum/simtoolreal)|[🤗👍18](https://huggingface.co/papers/2602.16863) [αX↑49](https://alphaxiv.org/abs/2602.16863)|
 |**2026-02-20**|**CLOT: Closed-Loop Global Motion Tracking for Whole-Body Humanoid Teleoperation**|Tengjie Zhu et.al.|[2602.15060v2](http://arxiv.org/abs/2602.15060v2)|[link](https://github.com/google/nerfies)|[αX↑21](https://alphaxiv.org/abs/2602.15060)|
+|**2026-09-14**|**Learning Human-Like Badminton Skills for Humanoid Robots**|Yeke Chen et.al.|[2602.08370v2](http://arxiv.org/abs/2602.08370v2)|null|[αX↑22](https://alphaxiv.org/abs/2602.08370)|
 |**2026-02-12**|**Humanoid Manipulation Interface: Humanoid Whole-Body Manipulation from Robot-Free Demonstrations**|Ruiqian Nai et.al.|[2602.06643v2](http://arxiv.org/abs/2602.06643v2)|null|[αX↑56](https://alphaxiv.org/abs/2602.06643)|
 |**2026-05-10**|**Now You See That: Learning End-to-End Humanoid Locomotion from Raw Pixels**|Wandong Sun et.al.|[2602.06382v2](http://arxiv.org/abs/2602.06382v2)|[link](https://github.com/Hellod035/Now_You_See_That)|[αX↑19](https://alphaxiv.org/abs/2602.06382)|
 |**2026-02-06**|**HiWET: Hierarchical World-Frame End-Effector Tracking for Long-Horizon Humanoid Loco-Manipulation**|Zhanxiang Cao et.al.|[2602.06341v1](http://arxiv.org/abs/2602.06341v1)|null|[αX↑21](https://alphaxiv.org/abs/2602.06341)|

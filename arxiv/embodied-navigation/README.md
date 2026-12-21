@@ -1,9 +1,24 @@
 ## Embodied Navigation & Driving
 
-### Updated on 2026.12.20
+### Updated on 2026.12.21
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-18**|**Whose Motion Is It? Learning Motion-Source Attribution in Vision-Language Models**|Yao Fu et.al.|[2612.31264v1](http://arxiv.org/abs/2612.31264v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31264)|
+|**2026-12-18**|**Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs**|Hua Hu et.al.|[2612.30683v1](http://arxiv.org/abs/2612.30683v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30683)|
+|**2026-12-18**|**PICS: a billion-scale 3D point cloud dataset of synthetic indoor environments**|Maxime Mérizette et.al.|[2612.30678v1](http://arxiv.org/abs/2612.30678v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30678)|
+|**2026-12-18**|**AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation**|Jiabin Lou et.al.|[2612.30655v1](http://arxiv.org/abs/2612.30655v1)|[link](https://github.com/Admire-ljb/AeroDive)|[αX↑0](https://alphaxiv.org/abs/2612.30655)|
+|**2026-12-18**|**NaviWAM: Coupled World-Action Prediction for Embodied Navigation**|Lu Yue et.al.|[2612.30565v1](http://arxiv.org/abs/2612.30565v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30565)|
+|**2026-12-18**|**Learning Occlusion-Aware Driving with Self-Play: Seeing Less Does Not Teach More**|Anna Rothenhaeusler et.al.|[2612.30369v1](http://arxiv.org/abs/2612.30369v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30369)|
+|**2026-12-18**|**Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness**|Yuxuan Yan et.al.|[2612.30218v1](http://arxiv.org/abs/2612.30218v1)|[link](https://github.com/I-ESC/Etak)|[αX↑0](https://alphaxiv.org/abs/2612.30218)|
+|**2026-12-18**|**WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents**|Yang Zhou et.al.|[2612.30215v1](http://arxiv.org/abs/2612.30215v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30215)|
+|**2026-12-18**|**R $^2$ -VLA: From Post-training to Representation Repair for Driving VLAs**|Tian Zhang et.al.|[2612.30211v1](http://arxiv.org/abs/2612.30211v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30211)|
+|**2026-12-18**|**SHARP: Stealthy Adversarial Road Patch Attack on Monocular Depth Estimation**|Jiyoon Kim et.al.|[2612.30118v1](http://arxiv.org/abs/2612.30118v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30118)|
+|**2026-12-18**|**DriveDiffuse: Iterative Multi-Camera Diffusion Feedback for Structured Driving Scene Reconstruction**|Jia Zhou et.al.|[2612.30103v1](http://arxiv.org/abs/2612.30103v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30103)|
+|**2026-12-18**|**ARDrive: Adaptive Retrieval-Augmented Generation for Autonomous Driving**|Xiaohan Zhang et.al.|[2612.29987v1](http://arxiv.org/abs/2612.29987v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29987)|
+|**2026-12-18**|**Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation**|Hansheng Liang et.al.|[2612.29957v1](http://arxiv.org/abs/2612.29957v1)|[link](https://github.com/Haidarshow/Canvas-VLN)|[αX↑0](https://alphaxiv.org/abs/2612.29957)|
+|**2026-12-18**|**HeLi-Loc: Heterogeneous LiDAR Global Localization for Autonomous Driving Systems**|Ziyue Wang et.al.|[2612.29948v1](http://arxiv.org/abs/2612.29948v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29948)|
+|**2026-12-17**|**SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving**|Edoardo Palladin et.al.|[2612.29704v1](http://arxiv.org/abs/2612.29704v1)|[link](https://github.com/torc-ai/SkipDreaming)|[αX↑0](https://alphaxiv.org/abs/2612.29704)|
 |**2026-12-17**|**DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies**|Shuhong Zheng et.al.|[2612.29367v1](http://arxiv.org/abs/2612.29367v1)|null|[αX↑6](https://alphaxiv.org/abs/2612.29367)|
 |**2026-12-17**|**Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving**|Yuxiao Chen et.al.|[2612.29249v1](http://arxiv.org/abs/2612.29249v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.29249)|
 |**2026-12-17**|**Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction**|Shilong Zou et.al.|[2612.28983v1](http://arxiv.org/abs/2612.28983v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28983)|
@@ -19,7 +34,7 @@
 |**2026-12-15**|**Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle**|Yuanbiao Cao et.al.|[2612.24753v1](http://arxiv.org/abs/2612.24753v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24753)|
 |**2026-12-15**|**LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation**|Juan Luis Hortelano et.al.|[2612.24727v1](http://arxiv.org/abs/2612.24727v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24727)|
 |**2026-12-15**|**SCProtoNet: Spatial and Channel Reconstruction Prototype Network for Real Time instance Segmentation**|Zhou Fang et.al.|[2612.24633v1](http://arxiv.org/abs/2612.24633v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24633)|
-|**2026-12-15**|**Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution**|Weicheng Zheng et.al.|[2612.24279v1](http://arxiv.org/abs/2612.24279v1)|[link](https://github.com/Tsinghua-MARS-Lab/AgenticDrive)|[αX↑1](https://alphaxiv.org/abs/2612.24279)|
+|**2026-12-15**|**Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution**|Weicheng Zheng et.al.|[2612.24279v1](http://arxiv.org/abs/2612.24279v1)|[link](https://github.com/Tsinghua-MARS-Lab/AgenticDrive)|[αX↑2](https://alphaxiv.org/abs/2612.24279)|
 |**2026-12-15**|**DRUM: Dense Reliability Utilization Module for Robust Autonomous Driving Perception**|Junhyung Kim et.al.|[2612.24207v1](http://arxiv.org/abs/2612.24207v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24207)|
 |**2026-12-15**|**Cross-Vehicle Benchmarking of Lateral Path-Tracking Controllers for Autonomous Driving: Tracking Accuracy, Steering Oscillation, and Computational Feasibility**|Le Yuan et.al.|[2612.24035v1](http://arxiv.org/abs/2612.24035v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24035)|
 |**2026-12-17**|**Control First, Robustness Next: Decoupled Representation Learning for Visual RL Generalization**|Chanyong Heo et.al.|[2612.23883v2](http://arxiv.org/abs/2612.23883v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.23883)|
