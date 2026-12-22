@@ -1,9 +1,20 @@
 ## Physical AI
 
-### Updated on 2026.12.21
+### Updated on 2026.12.22
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-21**|**Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment**|Yongzheng Lai et.al.|[2612.34431v1](http://arxiv.org/abs/2612.34431v1)|[link](https://github.com/unisis-lab/unisis)|[αX↑0](https://alphaxiv.org/abs/2612.34431)|
+|**2026-12-21**|**Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence**|Haoxiang Ren et.al.|[2612.34257v1](http://arxiv.org/abs/2612.34257v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34257)|
+|**2026-12-21**|**VLA-PIM: LPDDR-PIM Architecture-Dataflow Co-Design for Heterogeneous Acceleration of Edge VLA Inference**|Xinyao Wang et.al.|[2612.34230v1](http://arxiv.org/abs/2612.34230v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34230)|
+|**2026-12-21**|**HATSUNE: Human-Reset-Aware Temporally Local Residual Policy for Online VLA Adaptation**|Kaneyoshi Hiratsuka et.al.|[2612.34118v1](http://arxiv.org/abs/2612.34118v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34118)|
+|**2026-12-21**|**Distilling World Understanding from Video Generators for Robot Control**|Zhijing Cheng et.al.|[2612.34092v1](http://arxiv.org/abs/2612.34092v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34092)|
+|**2026-12-21**|**EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works**|Heqing Yang et.al.|[2612.34004v1](http://arxiv.org/abs/2612.34004v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34004)|
+|**2026-12-21**|**Where Thought Meets the World: Anatomy of Embodied Agent Harnesses**|Runyang Xia et.al.|[2612.33998v1](http://arxiv.org/abs/2612.33998v1)|[link](https://github.com/xiarunyang/awesome-Rua-Harness)|[αX↑1](https://alphaxiv.org/abs/2612.33998)|
+|**2026-12-15**|**Reliability-Aware Foundation-Model Supervision for Label-Efficient Robotic Perception**|Mahra Alhosani et.al.|[2612.32462v1](http://arxiv.org/abs/2612.32462v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.32462)|
+|**2026-12-19**|**MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning**|Zhouyingcheng Liao et.al.|[2612.32280v1](http://arxiv.org/abs/2612.32280v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.32280)|
+|**2026-12-19**|**Tesseract Mindflow: Synthaesthetic Robotic Painting via Shared Autonomy to Restore Creative Agency for Diverse Abilities**|Justin Baird et.al.|[2612.31897v1](http://arxiv.org/abs/2612.31897v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31897)|
+|**2026-12-18**|**Scaling Embodiments for Robot Manipulation**|Bo Ai et.al.|[2612.31577v1](http://arxiv.org/abs/2612.31577v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31577)|
 |**2026-12-18**|**CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies**|Zhengxian Huang et.al.|[2612.30271v1](http://arxiv.org/abs/2612.30271v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30271)|
 |**2026-12-18**|**WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents**|Yang Zhou et.al.|[2612.30215v1](http://arxiv.org/abs/2612.30215v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30215)|
 |**2026-12-18**|**CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence**|Peng Yin et.al.|[2612.30179v1](http://arxiv.org/abs/2612.30179v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30179)|
@@ -18,7 +29,7 @@
 |**2026-12-16**|**ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation**|Naman Shah et.al.|[2612.27334v1](http://arxiv.org/abs/2612.27334v1)|[link](https://github.com/allenai/ToyBlocks)|[αX↑1](https://alphaxiv.org/abs/2612.27334)|
 |**2026-12-16**|**CommunityWeaver: Hierarchical Generation of Connected Indoor-Outdoor Communities for Embodied AI**|Yiji Chen et.al.|[2612.26777v1](http://arxiv.org/abs/2612.26777v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.26777)|
 |**2026-12-16**|**Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure**|Annah Augier et.al.|[2612.26213v1](http://arxiv.org/abs/2612.26213v1)|null|[🤗👍8](https://huggingface.co/papers/2612.26213) [αX↑1](https://alphaxiv.org/abs/2612.26213)|
-|**2026-12-15**|**HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling**|Xinjiang Wang et.al.|[2612.24933v1](http://arxiv.org/abs/2612.24933v1)|null|[αX↑4](https://alphaxiv.org/abs/2612.24933)|
+|**2026-12-15**|**HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling**|Xinjiang Wang et.al.|[2612.24933v1](http://arxiv.org/abs/2612.24933v1)|null|[αX↑5](https://alphaxiv.org/abs/2612.24933)|
 |**2026-12-16**|**Think, SteerACT, and Verify: Orchestrating Intent-Driven Robot Systems in Real Time**|Qianpu Sun et.al.|[2612.24688v2](http://arxiv.org/abs/2612.24688v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.24688)|
 |**2026-12-15**|**27 Years of Robofest: Design Principles and an AI-Era Framework for Pre-College Autonomous Robotics Competitions**|Chan-Jin Chung et.al.|[2612.24621v1](http://arxiv.org/abs/2612.24621v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24621)|
 |**2026-12-15**|**Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems**|Wanfang Yang et.al.|[2612.24283v1](http://arxiv.org/abs/2612.24283v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.24283)|

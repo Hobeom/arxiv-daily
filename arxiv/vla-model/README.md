@@ -1,27 +1,46 @@
 ## Vision Language Action Model
 
-### Updated on 2026.12.21
+### Updated on 2026.12.22
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-21**|**When Does Looking Help? Measuring Visuomotor Policies Against a Blind Floor**|Zhenghan Song et.al.|[2612.34519v1](http://arxiv.org/abs/2612.34519v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34519)|
+|**2026-12-21**|**QH Align: Pre-Adaptation Selection of Vision Language Action Models via First-Step Noise-Representation Alignment**|Zheyu Lin et.al.|[2612.34418v1](http://arxiv.org/abs/2612.34418v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34418)|
+|**2026-12-21**|**StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models**|Wenhao Li et.al.|[2612.34336v1](http://arxiv.org/abs/2612.34336v1)|[link](https://github.com/peacelwh/StateVLA)|[αX↑0](https://alphaxiv.org/abs/2612.34336)|
+|**2026-12-21**|**PLATO: A Unified World-State Representation for VLA Perception and Prediction**|Yuyin Yang et.al.|[2612.34276v1](http://arxiv.org/abs/2612.34276v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34276)|
+|**2026-12-21**|**Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence**|Haoxiang Ren et.al.|[2612.34257v1](http://arxiv.org/abs/2612.34257v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34257)|
+|**2026-12-21**|**VLA-PIM: LPDDR-PIM Architecture-Dataflow Co-Design for Heterogeneous Acceleration of Edge VLA Inference**|Xinyao Wang et.al.|[2612.34230v1](http://arxiv.org/abs/2612.34230v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34230)|
+|**2026-12-21**|**HATSUNE: Human-Reset-Aware Temporally Local Residual Policy for Online VLA Adaptation**|Kaneyoshi Hiratsuka et.al.|[2612.34118v1](http://arxiv.org/abs/2612.34118v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34118)|
+|**2026-12-21**|**WeaveMem: Scalable Streaming Memory with Interval Dynamics**|Duo Xu et.al.|[2612.34096v1](http://arxiv.org/abs/2612.34096v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34096)|
+|**2026-12-21**|**Let Tokens Compete Across Frames: Event-Structured Visual Memory Compression for VLN**|Weitao An et.al.|[2612.33969v1](http://arxiv.org/abs/2612.33969v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33969)|
+|**2026-12-21**|**Boosting Compositional Generalization in VLAs with World Understanding from JEPA**|Miao Jin et.al.|[2612.33834v1](http://arxiv.org/abs/2612.33834v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33834)|
+|**2026-12-21**|**Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL**|Niclas Dern et.al.|[2612.33811v1](http://arxiv.org/abs/2612.33811v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33811)|
+|**2026-12-20**|**WeavePace: Multiscale Wavelet Flow for Adaptive Action Pacing in Vision-Language-Action Models**|Weiqi Li et.al.|[2612.33332v1](http://arxiv.org/abs/2612.33332v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33332)|
+|**2026-12-20**|**An Empirical Study of Nonparametric Replay for Few-Shot Robot Manipulation**|Sanghwan Jang et.al.|[2612.33305v1](http://arxiv.org/abs/2612.33305v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33305)|
+|**2026-12-20**|**MatVLA: Material Knowledge to Action in Vision-Language-Action Models**|Minjoo Kim et.al.|[2612.33271v1](http://arxiv.org/abs/2612.33271v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33271)|
+|**2026-12-20**|**NoteVLA: Vision Language Models That Take Notes for Non-Markovian Manipulation Tasks**|Yaxin Zhao et.al.|[2612.33253v1](http://arxiv.org/abs/2612.33253v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33253)|
+|**2026-12-19**|**Which Embodied Reasoning Fields Matter? An Intervention-Guided Compact Textual Interface for VLAs**|Junyi Zhao et.al.|[2612.32213v1](http://arxiv.org/abs/2612.32213v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.32213)|
+|**2026-12-19**|**Ego-LAM: Learning Action-Grounded Latent Actions from Egocentric Human Videos for Robot Manipulation**|Xiang Liu et.al.|[2612.32128v1](http://arxiv.org/abs/2612.32128v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.32128)|
+|**2026-12-19**|**Does Reasoning Autonomously Drive? Enforcing Reasoning In VLAs with REnF**|Anh Dung Dinh et.al.|[2612.31971v1](http://arxiv.org/abs/2612.31971v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31971)|
+|**2026-12-18**|**Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation**|Pablo Valle et.al.|[2612.31680v1](http://arxiv.org/abs/2612.31680v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31680)|
 |**2026-12-18**|**Refusal Does Not Reliably Generalize When Models Are Embodied**|Christopher Leet et.al.|[2612.31228v1](http://arxiv.org/abs/2612.31228v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31228)|
 |**2026-12-18**|**Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models**|Bofang Jia et.al.|[2612.30686v1](http://arxiv.org/abs/2612.30686v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30686)|
-|**2026-12-18**|**The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success**|Kübra Karacan et.al.|[2612.30564v1](http://arxiv.org/abs/2612.30564v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30564)|
+|**2026-12-21**|**The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success**|Kübra Karacan et.al.|[2612.30564v2](http://arxiv.org/abs/2612.30564v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.30564)|
 |**2026-12-18**|**Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models**|Zhaoyang Shi et.al.|[2612.30380v1](http://arxiv.org/abs/2612.30380v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30380)|
 |**2026-12-18**|**CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models**|Wei Chai et.al.|[2612.30283v1](http://arxiv.org/abs/2612.30283v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30283)|
 |**2026-12-18**|**CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies**|Zhengxian Huang et.al.|[2612.30271v1](http://arxiv.org/abs/2612.30271v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30271)|
-|**2026-12-18**|**R $^2$ -VLA: From Post-training to Representation Repair for Driving VLAs**|Tian Zhang et.al.|[2612.30211v1](http://arxiv.org/abs/2612.30211v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30211)|
+|**2026-12-18**|**R $^2$ -VLA: From Post-training to Representation Repair for Driving VLAs**|Tian Zhang et.al.|[2612.30211v1](http://arxiv.org/abs/2612.30211v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.30211)|
 |**2026-12-18**|**Harnessing Frontier Models for Closed-Loop Driving**|Rodrigue de Schaetzen et.al.|[2612.30158v1](http://arxiv.org/abs/2612.30158v1)|[link](https://github.com/torc-ai/DriveTutor)|[αX↑0](https://alphaxiv.org/abs/2612.30158)|
 |**2026-12-18**|**RelVerify: Detecting VLA Execution Failures via Task-Critical Relational State Specifications**|Hui Li et.al.|[2612.30140v1](http://arxiv.org/abs/2612.30140v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30140)|
-|**2026-12-18**|**RoLT: Robot Learning with Text**|Zhipeng Cai et.al.|[2612.30082v1](http://arxiv.org/abs/2612.30082v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30082)|
+|**2026-12-18**|**RoLT: Robot Learning with Text**|Zhipeng Cai et.al.|[2612.30082v1](http://arxiv.org/abs/2612.30082v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.30082)|
 |**2026-12-18**|**TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models**|Chaoyi Liu et.al.|[2612.30045v1](http://arxiv.org/abs/2612.30045v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30045)|
 |**2026-12-17**|**Measuring the Model, Not the Drive: How Well Do Open-Loop Metrics Predict Closed-Loop Driving Robustness under Visual Degradations?**|Shayok Bagchi et.al.|[2612.29585v1](http://arxiv.org/abs/2612.29585v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29585)|
 |**2026-12-17**|**STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models**|Youssef Ghallab et.al.|[2612.29539v1](http://arxiv.org/abs/2612.29539v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29539)|
 |**2026-12-17**|**Hyper-Dynamic Robot Manipulation**|Zhenyang Feng et.al.|[2612.29536v1](http://arxiv.org/abs/2612.29536v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29536)|
-|**2026-12-17**|**EgoCraft: A Recipe for Turning Human Experience into Robot Skills**|Yan Huang et.al.|[2612.29351v1](http://arxiv.org/abs/2612.29351v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.29351)|
+|**2026-12-19**|**EgoCraft: A Recipe for Turning Human Experience into Robot Skills**|Yan Huang et.al.|[2612.29351v2](http://arxiv.org/abs/2612.29351v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.29351)|
 |**2026-12-17**|**DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising**|Yuanhao Guo et.al.|[2612.29037v1](http://arxiv.org/abs/2612.29037v1)|[link](https://github.com/iPPLab/DirectAct)|[🤗👍21](https://huggingface.co/papers/2612.29037) [αX↑8](https://alphaxiv.org/abs/2612.29037)|
 |**2026-12-17**|**ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation**|Linqi Han et.al.|[2612.28978v1](http://arxiv.org/abs/2612.28978v1)|[link](https://github.com/Linqi-Han/ForceLab)|[αX↑0](https://alphaxiv.org/abs/2612.28978)|
-|**2026-12-17**|**Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals**|Shuai Shao et.al.|[2612.28606v1](http://arxiv.org/abs/2612.28606v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28606)|
+|**2026-12-20**|**Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals**|Shuai Shao et.al.|[2612.28606v2](http://arxiv.org/abs/2612.28606v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.28606)|
 |**2026-12-17**|**GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?**|Wenhui Huang et.al.|[2612.28344v1](http://arxiv.org/abs/2612.28344v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.28344)|
 |**2026-12-17**|**Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference**|Whoi Ree Ha et.al.|[2612.28082v1](http://arxiv.org/abs/2612.28082v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28082)|
 |**2026-12-16**|**Improving Generalist Policies via Contrastive Flow at Test-Time**|Dwip Dalal et.al.|[2612.27445v1](http://arxiv.org/abs/2612.27445v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27445)|
