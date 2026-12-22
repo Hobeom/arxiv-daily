@@ -4,6 +4,10 @@
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-21**|**Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots**|Runpei Dong et.al.|[2612.35514v1](http://arxiv.org/abs/2612.35514v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35514)|
+|**2026-12-21**|**Driving-LRM: 4D Large Reconstruction Model for Driving Scenes**|Junge Zhang et.al.|[2612.35513v1](http://arxiv.org/abs/2612.35513v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35513)|
+|**2026-12-21**|**From AI/machine learning to governed action: a datadriven microservice-based architecture for cognitive agentic digital twins**|Eric Guiffo Kaigom et.al.|[2612.35342v1](http://arxiv.org/abs/2612.35342v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35342)|
+|**2026-12-21**|**RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies**|Andrea Protopapa et.al.|[2612.34831v1](http://arxiv.org/abs/2612.34831v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34831)|
 |**2026-12-21**|**Angular Low-Frequency Modeling and Action Refinement for General Vision-and-Language Navigation**|Xiangzhu Kong et.al.|[2612.34667v1](http://arxiv.org/abs/2612.34667v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34667)|
 |**2026-12-21**|**CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation**|Yongwei Chen et.al.|[2612.34071v1](http://arxiv.org/abs/2612.34071v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34071)|
 |**2026-12-21**|**Twin-DAgger: Synergizing Digital Twins and Human Corrections for Efficient Robot Manipulation**|Jiahang Li et.al.|[2612.33920v1](http://arxiv.org/abs/2612.33920v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33920)|

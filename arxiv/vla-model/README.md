@@ -4,6 +4,10 @@
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-21**|**CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models**|Qipeng Liu et.al.|[2612.35237v1](http://arxiv.org/abs/2612.35237v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35237)|
+|**2026-12-21**|**DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision**|Yonghao Wang et.al.|[2612.35193v1](http://arxiv.org/abs/2612.35193v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35193)|
+|**2026-12-21**|**When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models**|Xutao Wen et.al.|[2612.35168v1](http://arxiv.org/abs/2612.35168v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.35168)|
+|**2026-12-21**|**DyFlow: Learning Motion-aware Representations for Vision-Language-Action Flow Policies**|Qiyu Sun et.al.|[2612.35065v1](http://arxiv.org/abs/2612.35065v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35065)|
 |**2026-12-21**|**When Does Looking Help? Measuring Visuomotor Policies Against a Blind Floor**|Zhenghan Song et.al.|[2612.34519v1](http://arxiv.org/abs/2612.34519v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34519)|
 |**2026-12-21**|**QH Align: Pre-Adaptation Selection of Vision Language Action Models via First-Step Noise-Representation Alignment**|Zheyu Lin et.al.|[2612.34418v1](http://arxiv.org/abs/2612.34418v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34418)|
 |**2026-12-21**|**StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models**|Wenhao Li et.al.|[2612.34336v1](http://arxiv.org/abs/2612.34336v1)|[link](https://github.com/peacelwh/StateVLA)|[αX↑0](https://alphaxiv.org/abs/2612.34336)|
@@ -38,7 +42,7 @@
 |**2026-12-17**|**STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models**|Youssef Ghallab et.al.|[2612.29539v1](http://arxiv.org/abs/2612.29539v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29539)|
 |**2026-12-17**|**Hyper-Dynamic Robot Manipulation**|Zhenyang Feng et.al.|[2612.29536v1](http://arxiv.org/abs/2612.29536v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29536)|
 |**2026-12-19**|**EgoCraft: A Recipe for Turning Human Experience into Robot Skills**|Yan Huang et.al.|[2612.29351v2](http://arxiv.org/abs/2612.29351v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.29351)|
-|**2026-12-17**|**DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising**|Yuanhao Guo et.al.|[2612.29037v1](http://arxiv.org/abs/2612.29037v1)|[link](https://github.com/iPPLab/DirectAct)|[🤗👍21](https://huggingface.co/papers/2612.29037) [αX↑8](https://alphaxiv.org/abs/2612.29037)|
+|**2026-12-17**|**DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising**|Yuanhao Guo et.al.|[2612.29037v1](http://arxiv.org/abs/2612.29037v1)|[link](https://github.com/iPPLab/DirectAct)|[🤗👍22](https://huggingface.co/papers/2612.29037) [αX↑8](https://alphaxiv.org/abs/2612.29037)|
 |**2026-12-17**|**ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation**|Linqi Han et.al.|[2612.28978v1](http://arxiv.org/abs/2612.28978v1)|[link](https://github.com/Linqi-Han/ForceLab)|[αX↑0](https://alphaxiv.org/abs/2612.28978)|
 |**2026-12-20**|**Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals**|Shuai Shao et.al.|[2612.28606v2](http://arxiv.org/abs/2612.28606v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.28606)|
 |**2026-12-17**|**GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?**|Wenhui Huang et.al.|[2612.28344v1](http://arxiv.org/abs/2612.28344v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.28344)|

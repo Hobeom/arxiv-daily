@@ -4,6 +4,15 @@
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-21**|**Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots**|Runpei Dong et.al.|[2612.35514v1](http://arxiv.org/abs/2612.35514v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35514)|
+|**2026-12-21**|**DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation**|Sharpa et.al.|[2612.35449v1](http://arxiv.org/abs/2612.35449v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35449)|
+|**2026-12-21**|**Equivariance Begins at the Source: Characterizing Compatible Sources for Generative Robot Policies**|Keqin Wang et.al.|[2612.35371v1](http://arxiv.org/abs/2612.35371v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35371)|
+|**2026-12-21**|**RoboVIF: Do Robots Follow What They Are Shown?**|Yuyang Liu et.al.|[2612.35352v1](http://arxiv.org/abs/2612.35352v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35352)|
+|**2026-12-21**|**Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents**|Congsheng Xu et.al.|[2612.35350v1](http://arxiv.org/abs/2612.35350v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35350)|
+|**2026-12-21**|**Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming**|Tuğçe Nur Pekçetin et.al.|[2612.35217v1](http://arxiv.org/abs/2612.35217v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35217)|
+|**2026-12-21**|**A Cross-Embodiment Agent for Humanoid Loco-Manipulation**|Jun Xue et.al.|[2612.35138v1](http://arxiv.org/abs/2612.35138v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35138)|
+|**2026-12-21**|**Self-Fulfilling Views: Robot Policies Act Where They Look, Not on What They See**|Chongyi Wang et.al.|[2612.35085v1](http://arxiv.org/abs/2612.35085v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35085)|
+|**2026-12-21**|**Measuring progress in embodied AI for autonomous scientific experimentation**|Yuming Fu et.al.|[2612.35038v1](http://arxiv.org/abs/2612.35038v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35038)|
 |**2026-12-21**|**FS-Nav: A Parallel Fast-Slow Dual-System Framework for Large-Model-Based Zero-Shot Object Navigation**|Enze Zhu et.al.|[2612.34800v1](http://arxiv.org/abs/2612.34800v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34800)|
 |**2026-12-21**|**RealArt: Bridging Generation and Reconstruction for Articulated 3D Objects**|Yuxin Yao et.al.|[2612.34728v1](http://arxiv.org/abs/2612.34728v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34728)|
 |**2026-12-21**|**Fairness-Auditable Lightweight Emotion GraphNet for Real-Time Affective Human-Robot Interaction**|Alam Noor et.al.|[2612.34701v1](http://arxiv.org/abs/2612.34701v1)|[link](https://github.com/Alamnoor/EmoGraphNet)|[αX↑0](https://alphaxiv.org/abs/2612.34701)|

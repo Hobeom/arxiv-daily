@@ -4,6 +4,9 @@
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-21**|**Driving-LRM: 4D Large Reconstruction Model for Driving Scenes**|Junge Zhang et.al.|[2612.35513v1](http://arxiv.org/abs/2612.35513v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35513)|
+|**2026-12-21**|**RoaDSaVe: A Robust Lane Detection Method Based on Validity Borrowing From Reliable Lines**|Hossein Maghsoumi et.al.|[2612.35290v1](http://arxiv.org/abs/2612.35290v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35290)|
+|**2026-12-21**|**ConfluxNav: Unifying RL Specialists via On-Policy Distillation for Generalist Embodied Navigation**|Aocheng Luo et.al.|[2612.34907v1](http://arxiv.org/abs/2612.34907v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34907)|
 |**2026-12-21**|**AutoRSI: Recursive Self-Improvement for End-to-End Autonomous Driving**|Jiwei Yang et.al.|[2612.34776v1](http://arxiv.org/abs/2612.34776v1)|[link](https://github.com/NoctYang/AutoRSI)|[αX↑0](https://alphaxiv.org/abs/2612.34776)|
 |**2026-12-21**|**Benchmarking Multimodal-Language Models for Autonomous Driving in Real-World Conditions**|Daniel Feijoo et.al.|[2612.34399v1](http://arxiv.org/abs/2612.34399v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34399)|
 |**2026-12-21**|**A Recursive Self-Improving Harness for Training-Free Generalist Navigation**|Zeyu Jiang et.al.|[2612.34244v1](http://arxiv.org/abs/2612.34244v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34244)|
@@ -21,8 +24,8 @@
 |**2026-12-18**|**AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation**|Jiabin Lou et.al.|[2612.30655v1](http://arxiv.org/abs/2612.30655v1)|[link](https://github.com/Admire-ljb/AeroDive)|[αX↑0](https://alphaxiv.org/abs/2612.30655)|
 |**2026-12-18**|**NaviWAM: Coupled World-Action Prediction for Embodied Navigation**|Lu Yue et.al.|[2612.30565v1](http://arxiv.org/abs/2612.30565v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30565)|
 |**2026-12-18**|**Learning Occlusion-Aware Driving with Self-Play: Seeing Less Does Not Teach More**|Anna Rothenhaeusler et.al.|[2612.30369v1](http://arxiv.org/abs/2612.30369v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30369)|
-|**2026-12-18**|**Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness**|Yuxuan Yan et.al.|[2612.30218v1](http://arxiv.org/abs/2612.30218v1)|[link](https://github.com/I-ESC/Etak)|[αX↑0](https://alphaxiv.org/abs/2612.30218)|
-|**2026-12-18**|**WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents**|Yang Zhou et.al.|[2612.30215v1](http://arxiv.org/abs/2612.30215v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30215)|
+|**2026-12-18**|**Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness**|Yuxuan Yan et.al.|[2612.30218v1](http://arxiv.org/abs/2612.30218v1)|[link](https://github.com/I-ESC/Etak)|[🤗👍1](https://huggingface.co/papers/2612.30218) [αX↑0](https://alphaxiv.org/abs/2612.30218)|
+|**2026-12-18**|**WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents**|Yang Zhou et.al.|[2612.30215v1](http://arxiv.org/abs/2612.30215v1)|[link](https://github.com/ZYT-AIM/WorldWalker)|[🤗👍6](https://huggingface.co/papers/2612.30215) [αX↑0](https://alphaxiv.org/abs/2612.30215)|
 |**2026-12-18**|**R $^2$ -VLA: From Post-training to Representation Repair for Driving VLAs**|Tian Zhang et.al.|[2612.30211v1](http://arxiv.org/abs/2612.30211v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.30211)|
 |**2026-12-18**|**SHARP: Stealthy Adversarial Road Patch Attack on Monocular Depth Estimation**|Jiyoon Kim et.al.|[2612.30118v1](http://arxiv.org/abs/2612.30118v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30118)|
 |**2026-12-18**|**DriveDiffuse: Iterative Multi-Camera Diffusion Feedback for Structured Driving Scene Reconstruction**|Jia Zhou et.al.|[2612.30103v1](http://arxiv.org/abs/2612.30103v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30103)|
@@ -586,6 +589,7 @@
 |**2026-06-17**|**Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation**|Jie Zhang et.al.|[2606.17030v3](http://arxiv.org/abs/2606.17030v3)|null|[🤗👍47](https://huggingface.co/papers/2606.17030) [αX↑301](https://alphaxiv.org/abs/2606.17030)|
 |**2026-06-15**|**GraphWorld: Long-Horizon Planning with World Models for End-to-End Autonomous Driving**|Ziying Song et.al.|[2606.16274v1](http://arxiv.org/abs/2606.16274v1)|null|[αX↑25](https://alphaxiv.org/abs/2606.16274)|
 |**2026-06-13**|**CausalDrive: Real-time Causal World Models for Autonomous Driving**|Tianyi Yan et.al.|[2606.15341v1](http://arxiv.org/abs/2606.15341v1)|null|[αX↑37](https://alphaxiv.org/abs/2606.15341)|
+|**2026-10-20**|**Test-Time Trajectory Optimization for Autonomous Driving**|Yihong Xu et.al.|[2606.07170v2](http://arxiv.org/abs/2606.07170v2)|null|[αX↑21](https://alphaxiv.org/abs/2606.07170)|
 |**2026-06-05**|**Think Like a Pilot: Fine-Grained Long-Horizon UAV Navigation**|Xiangyi Zheng et.al.|[2606.06836v1](http://arxiv.org/abs/2606.06836v1)|[link](https://github.com/buaa-colalab/FLIGHT)|[αX↑12](https://alphaxiv.org/abs/2606.06836)|
 |**2026-06-09**|**Discrete-WAM: Unified Discrete Vision-Action Token Editing for World-Policy Learning**|Ziyang Yao et.al.|[2606.05645v2](http://arxiv.org/abs/2606.05645v2)|null|[🤗👍2](https://huggingface.co/papers/2606.05645) [αX↑31](https://alphaxiv.org/abs/2606.05645)|
 |**2026-06-02**|**GN0: Toward a Unified Paradigm for Generation, Evaluation, and Policy Learning in Visual-Language Navigation**|Xinhai Li et.al.|[2606.03682v1](http://arxiv.org/abs/2606.03682v1)|null|[αX↑17](https://alphaxiv.org/abs/2606.03682)|
