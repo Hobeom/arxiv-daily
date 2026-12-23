@@ -1,9 +1,11 @@
 ## Physical AI
 
-### Updated on 2026.12.22
+### Updated on 2026.12.23
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-22**|**BBM: Brain-Body Models for Real-Time Embodied Intelligence**|Haoran Lv et.al.|[2612.36600v1](http://arxiv.org/abs/2612.36600v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36600)|
+|**2026-12-21**|**Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge**|Huawei Noah EAI Team et.al.|[2612.35965v1](http://arxiv.org/abs/2612.35965v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35965)|
 |**2026-12-21**|**DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation**|Sharpa et.al.|[2612.35449v1](http://arxiv.org/abs/2612.35449v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35449)|
 |**2026-12-21**|**RoboVIF: Do Robots Follow What They Are Shown?**|Yuyang Liu et.al.|[2612.35352v1](http://arxiv.org/abs/2612.35352v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35352)|
 |**2026-12-21**|**STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models**|Iván del Pino et.al.|[2612.35226v1](http://arxiv.org/abs/2612.35226v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35226)|
@@ -27,11 +29,11 @@
 |**2026-12-18**|**WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents**|Yang Zhou et.al.|[2612.30215v1](http://arxiv.org/abs/2612.30215v1)|[link](https://github.com/ZYT-AIM/WorldWalker)|[🤗👍6](https://huggingface.co/papers/2612.30215) [αX↑0](https://alphaxiv.org/abs/2612.30215)|
 |**2026-12-18**|**CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence**|Peng Yin et.al.|[2612.30179v1](http://arxiv.org/abs/2612.30179v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30179)|
 |**2026-12-18**|**GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation**|Hongxiao Yu et.al.|[2612.29886v1](http://arxiv.org/abs/2612.29886v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.29886)|
-|**2026-12-17**|**WAMology: What Matters in World Action Modeling**|Elie Aljalbout et.al.|[2612.29375v1](http://arxiv.org/abs/2612.29375v1)|null|[αX↑26](https://alphaxiv.org/abs/2612.29375)|
+|**2026-12-17**|**WAMology: What Matters in World Action Modeling**|Elie Aljalbout et.al.|[2612.29375v1](http://arxiv.org/abs/2612.29375v1)|null|[αX↑28](https://alphaxiv.org/abs/2612.29375)|
 |**2026-12-17**|**Flow Policy Optimization with Steerable Editing**|Wenkai Guo et.al.|[2612.29330v1](http://arxiv.org/abs/2612.29330v1)|null|[αX↑11](https://alphaxiv.org/abs/2612.29330)|
 |**2026-12-17**|**Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction**|Shilong Zou et.al.|[2612.28983v1](http://arxiv.org/abs/2612.28983v1)|[link](https://github.com/Open-X-Humanoid/Pelican-Sim2.0)|[🤗👍14](https://huggingface.co/papers/2612.28983) [αX↑0](https://alphaxiv.org/abs/2612.28983)|
-|**2026-12-17**|**Native-RUA: Learning to Use Robots Beyond Action Policies**|Zidong Wang et.al.|[2612.28879v1](http://arxiv.org/abs/2612.28879v1)|[link](https://github.com/WZDTHU/NativeRUA)|[🤗👍21](https://huggingface.co/papers/2612.28879) [αX↑53](https://alphaxiv.org/abs/2612.28879)|
-|**2026-12-17**|**RoboForcing: Streaming Action-Conditioned World Models across Embodiments**|Runjia Qian et.al.|[2612.28590v1](http://arxiv.org/abs/2612.28590v1)|[link](https://github.com/UNIA0735/roboforcing-code)|[🤗👍22](https://huggingface.co/papers/2612.28590) [αX↑6](https://alphaxiv.org/abs/2612.28590)|
+|**2026-12-17**|**Native-RUA: Learning to Use Robots Beyond Action Policies**|Zidong Wang et.al.|[2612.28879v1](http://arxiv.org/abs/2612.28879v1)|[link](https://github.com/WZDTHU/NativeRUA)|[🤗👍21](https://huggingface.co/papers/2612.28879) [αX↑71](https://alphaxiv.org/abs/2612.28879)|
+|**2026-12-17**|**RoboForcing: Streaming Action-Conditioned World Models across Embodiments**|Runjia Qian et.al.|[2612.28590v1](http://arxiv.org/abs/2612.28590v1)|[link](https://github.com/UNIA0735/roboforcing-code)|[🤗👍22](https://huggingface.co/papers/2612.28590) [αX↑7](https://alphaxiv.org/abs/2612.28590)|
 |**2026-12-17**|**Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning**|Zinan Liu et.al.|[2612.28168v1](http://arxiv.org/abs/2612.28168v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28168)|
 |**2026-12-16**|**Improving Generalist Policies via Contrastive Flow at Test-Time**|Dwip Dalal et.al.|[2612.27445v1](http://arxiv.org/abs/2612.27445v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.27445)|
 |**2026-12-16**|**ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation**|Naman Shah et.al.|[2612.27334v1](http://arxiv.org/abs/2612.27334v1)|[link](https://github.com/allenai/ToyBlocks)|[αX↑1](https://alphaxiv.org/abs/2612.27334)|
@@ -48,8 +50,8 @@
 |**2026-12-21**|**WindowWorld0: The Interface Between Video Prediction and Robot Control**|Bingye Chen et.al.|[2612.22650v2](http://arxiv.org/abs/2612.22650v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.22650)|
 |**2026-12-14**|**Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation**|Wentao Huang et.al.|[2612.22290v1](http://arxiv.org/abs/2612.22290v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.22290)|
 |**2026-12-14**|**Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI**|Chaozhuo Li et.al.|[2612.21936v1](http://arxiv.org/abs/2612.21936v1)|null|[🤗👍263](https://huggingface.co/papers/2612.21936) [αX↑3](https://alphaxiv.org/abs/2612.21936)|
-|**2026-12-14**|**InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation**|InSpatio Team et.al.|[2612.21930v1](http://arxiv.org/abs/2612.21930v1)|null|[αX↑15](https://alphaxiv.org/abs/2612.21930)|
-|**2026-12-14**|**Antaedon - React Like a Human, Act One Step at a Time - From Next-Token Prediction to Closed-Loop Robot Manipulation**|Ruoyu Zhang et.al.|[2612.21894v1](http://arxiv.org/abs/2612.21894v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21894)|
+|**2026-12-14**|**InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation**|InSpatio Team et.al.|[2612.21930v1](http://arxiv.org/abs/2612.21930v1)|null|[αX↑18](https://alphaxiv.org/abs/2612.21930)|
+|**2026-12-14**|**Antaedon - React Like a Human, Act One Step at a Time - From Next-Token Prediction to Closed-Loop Robot Manipulation**|Ruoyu Zhang et.al.|[2612.21894v1](http://arxiv.org/abs/2612.21894v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.21894)|
 |**2026-12-14**|**VTL-GraphNet: A Graph-based Visual-Tactile-Language Fusion Framework with Derived High-level Semantic Priors**|Liang Li et.al.|[2612.21599v1](http://arxiv.org/abs/2612.21599v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21599)|
 |**2026-12-13**|**MAGIA: An Open-Source Mesh-of-Tiles Platform for Edge Physical AI**|Francesco Conti et.al.|[2612.21166v1](http://arxiv.org/abs/2612.21166v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21166)|
 |**2026-12-13**|**StereoHOI: Metric 3D Hand-Object Interaction Recovery from Egocentric Stereo Videos**|Qiwei Wang et.al.|[2612.21135v1](http://arxiv.org/abs/2612.21135v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.21135)|
@@ -61,7 +63,7 @@
 |**2026-12-11**|**Phoenix: Cooperative CPU-GPU Scheduling with Automatic Deadline Discovery for Reliable Physical AI Pipelines**|Vlad-Petru Nitu et.al.|[2612.19468v1](http://arxiv.org/abs/2612.19468v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.19468)|
 |**2026-12-11**|**Toward Observability in Physical AI: Offline Diagnostics for Imitation-Learning Policies in Robotics**|Sameer Shah et.al.|[2612.19325v1](http://arxiv.org/abs/2612.19325v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.19325)|
 |**2026-12-11**|**Action-Conditioned Video World Model as a Generalist Robotic Data Platform**|Weiyang Jin et.al.|[2612.18985v1](http://arxiv.org/abs/2612.18985v1)|[link](https://github.com/WayneJin0918/Echo-RoboWorld)|[🤗👍39](https://huggingface.co/papers/2612.18985) [αX↑7](https://alphaxiv.org/abs/2612.18985)|
-|**2026-12-16**|**Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces**|Yixian Zhang et.al.|[2612.18627v2](http://arxiv.org/abs/2612.18627v2)|null|[🤗👍60](https://huggingface.co/papers/2612.18627) [αX↑19](https://alphaxiv.org/abs/2612.18627)|
+|**2026-12-16**|**Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces**|Yixian Zhang et.al.|[2612.18627v2](http://arxiv.org/abs/2612.18627v2)|null|[🤗👍60](https://huggingface.co/papers/2612.18627) [αX↑20](https://alphaxiv.org/abs/2612.18627)|
 |**2026-12-11**|**EmbodiChain: Generative Simulation and Model Learning for Physical AI**|Yueci Deng et.al.|[2612.18550v1](http://arxiv.org/abs/2612.18550v1)|[link](https://github.com/DexForce/EmbodiChain)|[αX↑2](https://alphaxiv.org/abs/2612.18550)|
 |**2026-12-11**|**MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction**|Yifan Wu et.al.|[2612.18207v1](http://arxiv.org/abs/2612.18207v1)|[link](https://github.com/miro-dynamics/mirohand)|[αX↑11](https://alphaxiv.org/abs/2612.18207)|
 |**2026-12-17**|**A Generalist via Latent Actions for Real-World Robot Manipulation**|Jung Min Lee et.al.|[2612.18079v2](http://arxiv.org/abs/2612.18079v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.18079)|

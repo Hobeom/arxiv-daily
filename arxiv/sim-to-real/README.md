@@ -1,27 +1,35 @@
 ## Sim-to-Real
 
-### Updated on 2026.12.22
+### Updated on 2026.12.23
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-22**|**Design and training of error-robust large-scale AI models for zero-touch deployment on photonic tensor train accelerators**|Anferney Walther et.al.|[2612.36956v1](http://arxiv.org/abs/2612.36956v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36956)|
+|**2026-12-22**|**VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation**|Tianqi Zhu et.al.|[2612.36946v1](http://arxiv.org/abs/2612.36946v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36946)|
+|**2026-12-22**|**Generalizable Hip Exoskeleton Control for Community Ambulation via Sim-to-real Reinforcement Learning and Online Optimization**|Zenian Liang et.al.|[2612.36710v1](http://arxiv.org/abs/2612.36710v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36710)|
+|**2026-12-22**|**HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation**|Yihang Zhang et.al.|[2612.36514v1](http://arxiv.org/abs/2612.36514v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36514)|
+|**2026-12-22**|**Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs**|TRI Raiden Team et.al.|[2612.36361v1](http://arxiv.org/abs/2612.36361v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36361)|
+|**2026-12-22**|**4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation**|Haoming Li et.al.|[2612.36281v1](http://arxiv.org/abs/2612.36281v1)|[link](https://github.com/Haoming99/4DTac)|[αX↑0](https://alphaxiv.org/abs/2612.36281)|
+|**2026-12-22**|**Hydrodynamics-Aware Sim-to-Real Direct-Thruster Control for Underwater Robots under Coupled Motion and Flow Disturbances**|Jining Yang et.al.|[2612.36147v1](http://arxiv.org/abs/2612.36147v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36147)|
+|**2026-12-21**|**FOVI-Dex: Foveation enables efficient perceptive learning of dexterous manipulation in simulation**|Nicholas M. Blauch et.al.|[2612.35975v1](http://arxiv.org/abs/2612.35975v1)|[link](https://github.com/nblauch/fovi)|[αX↑0](https://alphaxiv.org/abs/2612.35975)|
 |**2026-12-21**|**Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots**|Runpei Dong et.al.|[2612.35514v1](http://arxiv.org/abs/2612.35514v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35514)|
 |**2026-12-21**|**Driving-LRM: 4D Large Reconstruction Model for Driving Scenes**|Junge Zhang et.al.|[2612.35513v1](http://arxiv.org/abs/2612.35513v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35513)|
 |**2026-12-21**|**From AI/machine learning to governed action: a datadriven microservice-based architecture for cognitive agentic digital twins**|Eric Guiffo Kaigom et.al.|[2612.35342v1](http://arxiv.org/abs/2612.35342v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35342)|
 |**2026-12-21**|**RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies**|Andrea Protopapa et.al.|[2612.34831v1](http://arxiv.org/abs/2612.34831v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34831)|
 |**2026-12-21**|**Angular Low-Frequency Modeling and Action Refinement for General Vision-and-Language Navigation**|Xiangzhu Kong et.al.|[2612.34667v1](http://arxiv.org/abs/2612.34667v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34667)|
 |**2026-12-21**|**CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation**|Yongwei Chen et.al.|[2612.34071v1](http://arxiv.org/abs/2612.34071v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34071)|
-|**2026-12-21**|**Twin-DAgger: Synergizing Digital Twins and Human Corrections for Efficient Robot Manipulation**|Jiahang Li et.al.|[2612.33920v1](http://arxiv.org/abs/2612.33920v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33920)|
+|**2026-12-21**|**Twin-DAgger: Synergizing Digital Twins and Human Corrections for Efficient Robot Manipulation**|Jiahang Li et.al.|[2612.33920v1](http://arxiv.org/abs/2612.33920v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.33920)|
 |**2026-12-20**|**Deformable Fabric State Estimation for Composite Forming via Physics-Informed Data Assimilation**|Joel Janek Dabrowski et.al.|[2612.33648v1](http://arxiv.org/abs/2612.33648v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33648)|
 |**2026-12-20**|**Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation**|Kaifeng Zheng et.al.|[2612.33436v1](http://arxiv.org/abs/2612.33436v1)|[link](https://github.com/SII-LiuLab/Demo2Eval)|[αX↑0](https://alphaxiv.org/abs/2612.33436)|
 |**2026-12-20**|**Certified Exciting Trajectories to Identify the Limbs of a Full-Size Humanoid for Sim-to-Real Imitation**|Constant Roux et.al.|[2612.33252v1](http://arxiv.org/abs/2612.33252v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33252)|
-|**2026-12-20**|**Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation**|Yu Chan et.al.|[2612.32909v1](http://arxiv.org/abs/2612.32909v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.32909)|
+|**2026-12-22**|**Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation**|Yu Chan et.al.|[2612.32909v2](http://arxiv.org/abs/2612.32909v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.32909)|
 |**2026-12-19**|**DANCER: Learning Agile Visual Flight through Clutter**|Xin Guan et.al.|[2612.32090v1](http://arxiv.org/abs/2612.32090v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.32090)|
 |**2026-12-19**|**Demystifying Cross-Domain Policy Adaptation with World Models**|Chenyang Cao et.al.|[2612.31964v1](http://arxiv.org/abs/2612.31964v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31964)|
 |**2026-12-18**|**Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis**|Yifan Lin et.al.|[2612.31359v1](http://arxiv.org/abs/2612.31359v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.31359)|
 |**2026-12-18**|**CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence**|Peng Yin et.al.|[2612.30179v1](http://arxiv.org/abs/2612.30179v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30179)|
 |**2026-12-18**|**Memento: Separating the Object from the Moment in Deformable Digital Twins**|Xinying Guo et.al.|[2612.29875v1](http://arxiv.org/abs/2612.29875v1)|[link](https://github.com/gxyes/memento)|[αX↑0](https://alphaxiv.org/abs/2612.29875)|
 |**2026-12-17**|**Targeted Reinforcement Learning via Agentic Programmatic Exploration**|Bowen Li et.al.|[2612.29497v1](http://arxiv.org/abs/2612.29497v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.29497)|
-|**2026-12-17**|**Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics**|Erwin Coumans et.al.|[2612.29337v1](http://arxiv.org/abs/2612.29337v1)|null|[αX↑27](https://alphaxiv.org/abs/2612.29337)|
+|**2026-12-17**|**Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics**|Erwin Coumans et.al.|[2612.29337v1](http://arxiv.org/abs/2612.29337v1)|null|[αX↑28](https://alphaxiv.org/abs/2612.29337)|
 |**2026-12-17**|**Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling**|Pingping Cai et.al.|[2612.29009v1](http://arxiv.org/abs/2612.29009v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.29009)|
 |**2026-12-17**|**Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra**|Jianli Sun et.al.|[2612.28251v1](http://arxiv.org/abs/2612.28251v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28251)|
 |**2026-12-17**|**DAS-Sim2Real: A Decoupled Actuator--Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio, Low-Stiffness Series Elastic Actuators**|Manabu Endo et.al.|[2612.28140v1](http://arxiv.org/abs/2612.28140v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.28140)|
@@ -514,6 +522,7 @@
 |**2026-06-18**|**PTLD: Sim-to-real Privileged Tactile Latent Distillation for Dexterous Manipulation**|Rosy Chen et.al.|[2603.04531v3](http://arxiv.org/abs/2603.04531v3)|[link](https://github.com/akashsharma02/ptld)|[αX↑16](https://alphaxiv.org/abs/2603.04531)|
 |**2026-03-01**|**D-REX: Differentiable Real-to-Sim-to-Real Engine for Learning Dexterous Grasping**|Haozhe Lou et.al.|[2603.01151v1](http://arxiv.org/abs/2603.01151v1)|[link](https://github.com/louhz/D-rex)|[αX↑12](https://alphaxiv.org/abs/2603.01151)|
 |**2026-03-01**|**Minimalist Compliance Control**|Haochen Shi et.al.|[2603.00913v1](http://arxiv.org/abs/2603.00913v1)|[link](https://github.com/real-stanford/minimalist_compliance_control)|[αX↑36](https://alphaxiv.org/abs/2603.00913)|
+|**2026-10-16**|**HydroShear: Hydroelastic Shear Simulation for Tactile Sim-to-Real Reinforcement Learning**|An Dang et.al.|[2603.00446v2](http://arxiv.org/abs/2603.00446v2)|[link](https://github.com/MMintLab/hydroshear)|[🤗👍3](https://huggingface.co/papers/2603.00446) [αX↑7](https://alphaxiv.org/abs/2603.00446)|
 |**2026-02-27**|**OmniXtreme: Breaking the Generality Barrier in High-Dynamic Humanoid Control**|Yunshen Wang et.al.|[2602.23843v1](http://arxiv.org/abs/2602.23843v1)|[link](https://github.com/Perkins729/OmniXtreme)|[αX↑89](https://alphaxiv.org/abs/2602.23843)|
 |**2026-05-12**|**Tacmap: Bridging the Tactile Sim-to-Real Gap via Geometry-Consistent Penetration Depth Map**|Lei Su et.al.|[2602.21625v2](http://arxiv.org/abs/2602.21625v2)|null|[αX↑11](https://alphaxiv.org/abs/2602.21625)|
 |**2026-10-06**|**SimToolReal: An Object-Centric Policy for Zero-Shot Dexterous Tool Manipulation**|Kushal Kedia et.al.|[2602.16863v3](http://arxiv.org/abs/2602.16863v3)|[link](https://github.com/tylerlum/simtoolreal)|[🤗👍18](https://huggingface.co/papers/2602.16863) [αX↑49](https://alphaxiv.org/abs/2602.16863)|

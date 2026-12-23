@@ -1,9 +1,35 @@
 ## Robot Manipulation
 
-### Updated on 2026.12.22
+### Updated on 2026.12.23
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-22**|**Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video**|Hojune Kim et.al.|[2612.37691v1](http://arxiv.org/abs/2612.37691v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37691)|
+|**2026-12-22**|**PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh**|Di Wu et.al.|[2612.37657v1](http://arxiv.org/abs/2612.37657v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37657)|
+|**2026-12-22**|**Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning**|Bowen Li et.al.|[2612.37604v1](http://arxiv.org/abs/2612.37604v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37604)|
+|**2026-12-22**|**Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model**|Ciem Cornelissen et.al.|[2612.37544v1](http://arxiv.org/abs/2612.37544v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37544)|
+|**2026-12-22**|**PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction**|Wenjiang Xu et.al.|[2612.37531v1](http://arxiv.org/abs/2612.37531v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37531)|
+|**2026-12-22**|**Roll-JEPA: Compressing the World Without Losing Control**|Fan Yang et.al.|[2612.37438v1](http://arxiv.org/abs/2612.37438v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.37438)|
+|**2026-12-22**|**AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills**|Xin Fei et.al.|[2612.37328v1](http://arxiv.org/abs/2612.37328v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37328)|
+|**2026-12-22**|**Ego4Wrist: What the Wrist Sees from Egocentric Videos**|Tomoya Kaichi et.al.|[2612.37306v1](http://arxiv.org/abs/2612.37306v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37306)|
+|**2026-12-22**|**Agentic Robotic Ultrasound with an LLM Coding Agent**|Joonho Seo et.al.|[2612.37225v1](http://arxiv.org/abs/2612.37225v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37225)|
+|**2026-12-22**|**Linker-IRIS: Imagined References for Interaction Synthesis**|Tongyu Wei et.al.|[2612.37123v1](http://arxiv.org/abs/2612.37123v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37123)|
+|**2026-12-22**|**TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation**|Jiawen Wen et.al.|[2612.37035v1](http://arxiv.org/abs/2612.37035v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37035)|
+|**2026-12-22**|**Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation**|Yifan Yang et.al.|[2612.37032v1](http://arxiv.org/abs/2612.37032v1)|[link](https://github.com/ant-research/Touch-AoE)|[αX↑0](https://alphaxiv.org/abs/2612.37032)|
+|**2026-12-22**|**CAFT: Unified Tactile Encoding with Contact-Anchored Force over Time**|Yan Yang et.al.|[2612.36765v1](http://arxiv.org/abs/2612.36765v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36765)|
+|**2026-12-22**|**HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation**|Yihang Zhang et.al.|[2612.36514v1](http://arxiv.org/abs/2612.36514v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36514)|
+|**2026-12-22**|**TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics**|Zhe Liu et.al.|[2612.36513v1](http://arxiv.org/abs/2612.36513v1)|[link](https://github.com/hbhuiyou/TempoPlan)|[αX↑0](https://alphaxiv.org/abs/2612.36513)|
+|**2026-12-22**|**Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations**|Jie Zhang et.al.|[2612.36489v1](http://arxiv.org/abs/2612.36489v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36489)|
+|**2026-12-22**|**PIVOT: Reference-Calibrated Progress from Vision-Language-Action Representations**|Anda He et.al.|[2612.36440v1](http://arxiv.org/abs/2612.36440v1)|[link](https://github.com/Anda-he/PIVOT-CodeBase)|[αX↑0](https://alphaxiv.org/abs/2612.36440)|
+|**2026-12-22**|**SLOVA: Multi-Task Policy Learning via Visual-Action Alignment for Separating Look-Alike Observations Whose Actions Differ**|Yichen Wang et.al.|[2612.36421v1](http://arxiv.org/abs/2612.36421v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36421)|
+|**2026-12-22**|**Grasp2Use: Human-Guided Grasp Scoring for Reinforcement Learning in Functional Tool Manipulation**|Zhangcong She et.al.|[2612.36388v1](http://arxiv.org/abs/2612.36388v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36388)|
+|**2026-12-22**|**Visual Memory as Evidence: Persistent Task-State Reasoning in World-Action Models**|Junjie Gao et.al.|[2612.36341v1](http://arxiv.org/abs/2612.36341v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36341)|
+|**2026-12-22**|**PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models**|Aleksandar Krnjaic et.al.|[2612.36206v1](http://arxiv.org/abs/2612.36206v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36206)|
+|**2026-12-22**|**DexDual: Coordination-Aware and Contact-Guided Action Generation for High-DoF Bimanual Dexterous Manipulation**|Di Wu et.al.|[2612.36161v1](http://arxiv.org/abs/2612.36161v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36161)|
+|**2026-12-22**|**LongRua-Mech: Agency Above, Accountability Below for Compositional Robot-Use Agents**|Dongping Liu et.al.|[2612.36158v1](http://arxiv.org/abs/2612.36158v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36158)|
+|**2026-12-22**|**Design, Development, and Preliminary Validation of a Novel 9-DOF Hybrid Manipulator for High-Throughput Agricultural Operations**|Md Masiat Roushan Masrafee et.al.|[2612.36126v1](http://arxiv.org/abs/2612.36126v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36126)|
+|**2026-12-21**|**FOVI-Dex: Foveation enables efficient perceptive learning of dexterous manipulation in simulation**|Nicholas M. Blauch et.al.|[2612.35975v1](http://arxiv.org/abs/2612.35975v1)|[link](https://github.com/nblauch/fovi)|[αX↑0](https://alphaxiv.org/abs/2612.35975)|
+|**2026-12-21**|**Continuous Force-Torque Sensor Bias Estimation Integrated With Payload Identification**|Philippe Nadeau et.al.|[2612.35689v1](http://arxiv.org/abs/2612.35689v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35689)|
 |**2026-12-21**|**DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation**|Sharpa et.al.|[2612.35449v1](http://arxiv.org/abs/2612.35449v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35449)|
 |**2026-12-21**|**Equivariance Begins at the Source: Characterizing Compatible Sources for Generative Robot Policies**|Keqin Wang et.al.|[2612.35371v1](http://arxiv.org/abs/2612.35371v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35371)|
 |**2026-12-21**|**RoboVIF: Do Robots Follow What They Are Shown?**|Yuyang Liu et.al.|[2612.35352v1](http://arxiv.org/abs/2612.35352v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35352)|
