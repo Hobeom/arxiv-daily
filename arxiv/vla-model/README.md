@@ -34,7 +34,7 @@
 |**2026-12-20**|**WeavePace: Multiscale Wavelet Flow for Adaptive Action Pacing in Vision-Language-Action Models**|Weiqi Li et.al.|[2612.33332v1](http://arxiv.org/abs/2612.33332v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33332)|
 |**2026-12-20**|**An Empirical Study of Nonparametric Replay for Few-Shot Robot Manipulation**|Sanghwan Jang et.al.|[2612.33305v1](http://arxiv.org/abs/2612.33305v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33305)|
 |**2026-12-20**|**MatVLA: Material Knowledge to Action in Vision-Language-Action Models**|Minjoo Kim et.al.|[2612.33271v1](http://arxiv.org/abs/2612.33271v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33271)|
-|**2026-12-20**|**NoteVLA: Vision Language Models That Take Notes for Non-Markovian Manipulation Tasks**|Yaxin Zhao et.al.|[2612.33253v1](http://arxiv.org/abs/2612.33253v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33253)|
+|**2026-12-20**|**NoteVLA: Vision Language Models That Take Notes for Non-Markovian Manipulation Tasks**|Yaxin Zhao et.al.|[2612.33253v1](http://arxiv.org/abs/2612.33253v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.33253)|
 |**2026-12-19**|**Which Embodied Reasoning Fields Matter? An Intervention-Guided Compact Textual Interface for VLAs**|Junyi Zhao et.al.|[2612.32213v1](http://arxiv.org/abs/2612.32213v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.32213)|
 |**2026-12-19**|**Ego-LAM: Learning Action-Grounded Latent Actions from Egocentric Human Videos for Robot Manipulation**|Xiang Liu et.al.|[2612.32128v1](http://arxiv.org/abs/2612.32128v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.32128)|
 |**2026-12-19**|**Does Reasoning Autonomously Drive? Enforcing Reasoning In VLAs with REnF**|Anh Dung Dinh et.al.|[2612.31971v1](http://arxiv.org/abs/2612.31971v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31971)|
@@ -46,7 +46,7 @@
 |**2026-12-18**|**CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models**|Wei Chai et.al.|[2612.30283v1](http://arxiv.org/abs/2612.30283v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30283)|
 |**2026-12-18**|**CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies**|Zhengxian Huang et.al.|[2612.30271v1](http://arxiv.org/abs/2612.30271v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30271)|
 |**2026-12-18**|**R $^2$ -VLA: From Post-training to Representation Repair for Driving VLAs**|Tian Zhang et.al.|[2612.30211v1](http://arxiv.org/abs/2612.30211v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.30211)|
-|**2026-12-18**|**Harnessing Frontier Models for Closed-Loop Driving**|Rodrigue de Schaetzen et.al.|[2612.30158v1](http://arxiv.org/abs/2612.30158v1)|[link](https://github.com/torc-ai/DriveTutor)|[αX↑0](https://alphaxiv.org/abs/2612.30158)|
+|**2026-12-18**|**Harnessing Frontier Models for Closed-Loop Driving**|Rodrigue de Schaetzen et.al.|[2612.30158v1](http://arxiv.org/abs/2612.30158v1)|[link](https://github.com/torc-ai/DriveTutor)|[αX↑1](https://alphaxiv.org/abs/2612.30158)|
 |**2026-12-18**|**RelVerify: Detecting VLA Execution Failures via Task-Critical Relational State Specifications**|Hui Li et.al.|[2612.30140v1](http://arxiv.org/abs/2612.30140v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30140)|
 |**2026-12-18**|**RoLT: Robot Learning with Text**|Zhipeng Cai et.al.|[2612.30082v1](http://arxiv.org/abs/2612.30082v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.30082)|
 |**2026-12-18**|**TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models**|Chaoyi Liu et.al.|[2612.30045v1](http://arxiv.org/abs/2612.30045v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.30045)|
