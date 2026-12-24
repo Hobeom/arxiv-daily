@@ -1,9 +1,18 @@
 ## Embodied Navigation & Driving
 
-### Updated on 2026.12.23
+### Updated on 2026.12.24
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-23**|**CPS-Aware Robustness Evaluation of Camera Perception in Autonomous Driving**|Cheng Chen et.al.|[2612.39590v1](http://arxiv.org/abs/2612.39590v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.39590)|
+|**2026-12-23**|**DG-BevGAN: Domain-Generalized BEV Image Synthesis via Multi-Task Adversarial Learning**|Rania Benaissa et.al.|[2612.38838v1](http://arxiv.org/abs/2612.38838v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38838)|
+|**2026-12-23**|**GoForward: Geometry- and Observation-Grounded Feed-Forward 4D Gaussian Reconstruction for Autonomous Driving**|Rui Yang et.al.|[2612.38685v1](http://arxiv.org/abs/2612.38685v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38685)|
+|**2026-12-23**|**ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving**|Rongjing Wang et.al.|[2612.38559v1](http://arxiv.org/abs/2612.38559v1)|[link](https://github.com/AFARI-Research/ReTranDrive)|[αX↑0](https://alphaxiv.org/abs/2612.38559)|
+|**2026-12-23**|**AutoSandbox: Driving Logs as Sandboxes for Efficient Reinforcement Learning of End-to-End Driving**|Zhidong Wang et.al.|[2612.38555v1](http://arxiv.org/abs/2612.38555v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38555)|
+|**2026-12-23**|**Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation**|Zhiqi Xia et.al.|[2612.38396v1](http://arxiv.org/abs/2612.38396v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38396)|
+|**2026-12-23**|**ResetGuard: Preparing Context Resets Ahead of Demand in On-Device Streaming Vision-Language Navigation**|Seungtae Hong et.al.|[2612.38133v1](http://arxiv.org/abs/2612.38133v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38133)|
+|**2026-12-23**|**VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning**|Anjali Parashar et.al.|[2612.38122v1](http://arxiv.org/abs/2612.38122v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38122)|
+|**2026-12-22**|**Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making**|Ali Salamati et.al.|[2612.37891v1](http://arxiv.org/abs/2612.37891v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37891)|
 |**2026-12-22**|**CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication**|Bo Wu et.al.|[2612.37560v1](http://arxiv.org/abs/2612.37560v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37560)|
 |**2026-12-22**|**Multimodal Unstructured Drive (MUDrive)**|Tim Ross et.al.|[2612.37446v1](http://arxiv.org/abs/2612.37446v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37446)|
 |**2026-12-22**|**Multi-BF: Multi-candidate Beyond-View Vectorized Map Generation**|Clara Gomez et.al.|[2612.37314v1](http://arxiv.org/abs/2612.37314v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37314)|
@@ -14,9 +23,9 @@
 |**2026-12-21**|**Interaction-Aware Diffusion for Safety-Critical Scenario Generation via Latent World Models**|Huiwen Yang et.al.|[2612.36025v1](http://arxiv.org/abs/2612.36025v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36025)|
 |**2026-12-21**|**RT-Glance: Context-Aware Adaptive Reasoning for Driving VLAs**|Bimal Thapa Magar et.al.|[2612.35707v1](http://arxiv.org/abs/2612.35707v1)|[link](https://github.com/bimalmagar10/rt-glance)|[αX↑0](https://alphaxiv.org/abs/2612.35707)|
 |**2026-12-21**|**Reactive Control for Discrete Action Vision-Language Navigation: Bridging CoT-VLN Planners and Safe Execution**|Lakmina Gamage et.al.|[2612.35640v1](http://arxiv.org/abs/2612.35640v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35640)|
-|**2026-12-21**|**Driving-LRM: 4D Large Reconstruction Model for Driving Scenes**|Junge Zhang et.al.|[2612.35513v1](http://arxiv.org/abs/2612.35513v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35513)|
+|**2026-12-21**|**Driving-LRM: 4D Large Reconstruction Model for Driving Scenes**|Junge Zhang et.al.|[2612.35513v1](http://arxiv.org/abs/2612.35513v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.35513)|
 |**2026-12-21**|**RoaDSaVe: A Robust Lane Detection Method Based on Validity Borrowing From Reliable Lines**|Hossein Maghsoumi et.al.|[2612.35290v1](http://arxiv.org/abs/2612.35290v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35290)|
-|**2026-12-21**|**ConfluxNav: Unifying RL Specialists via On-Policy Distillation for Generalist Embodied Navigation**|Aocheng Luo et.al.|[2612.34907v1](http://arxiv.org/abs/2612.34907v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34907)|
+|**2026-12-21**|**ConfluxNav: Unifying RL Specialists via On-Policy Distillation for Generalist Embodied Navigation**|Aocheng Luo et.al.|[2612.34907v1](http://arxiv.org/abs/2612.34907v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.34907)|
 |**2026-12-21**|**AutoRSI: Recursive Self-Improvement for End-to-End Autonomous Driving**|Jiwei Yang et.al.|[2612.34776v1](http://arxiv.org/abs/2612.34776v1)|[link](https://github.com/NoctYang/AutoRSI)|[αX↑0](https://alphaxiv.org/abs/2612.34776)|
 |**2026-12-21**|**Benchmarking Multimodal-Language Models for Autonomous Driving in Real-World Conditions**|Daniel Feijoo et.al.|[2612.34399v1](http://arxiv.org/abs/2612.34399v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34399)|
 |**2026-12-21**|**A Recursive Self-Improving Harness for Training-Free Generalist Navigation**|Zeyu Jiang et.al.|[2612.34244v1](http://arxiv.org/abs/2612.34244v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34244)|

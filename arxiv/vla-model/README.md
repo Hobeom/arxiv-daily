@@ -1,9 +1,12 @@
 ## Vision Language Action Model
 
-### Updated on 2026.12.23
+### Updated on 2026.12.24
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-23**|**MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking**|Qiulin Ding et.al.|[2612.39048v1](http://arxiv.org/abs/2612.39048v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.39048)|
+|**2026-12-23**|**NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency**|Youngjin Hong et.al.|[2612.38437v1](http://arxiv.org/abs/2612.38437v1)|[link](https://github.com/Hongyoungjin/nudge)|[αX↑0](https://alphaxiv.org/abs/2612.38437)|
+|**2026-12-23**|**Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation**|Zhiqi Xia et.al.|[2612.38396v1](http://arxiv.org/abs/2612.38396v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38396)|
 |**2026-12-22**|**Ordered Action Transport for Generative Robot Policies**|Guanting Ye et.al.|[2612.37738v1](http://arxiv.org/abs/2612.37738v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37738)|
 |**2026-12-22**|**Learning to Generalize across Visual Domains for Vision-Language-Action Models**|Haoyu Zhang et.al.|[2612.37227v1](http://arxiv.org/abs/2612.37227v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37227)|
 |**2026-12-22**|**InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification**|Wei Yao et.al.|[2612.37219v1](http://arxiv.org/abs/2612.37219v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37219)|
@@ -17,12 +20,12 @@
 |**2026-12-21**|**Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge**|Huawei Noah EAI Team et.al.|[2612.35965v1](http://arxiv.org/abs/2612.35965v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35965)|
 |**2026-12-21**|**RT-Glance: Context-Aware Adaptive Reasoning for Driving VLAs**|Bimal Thapa Magar et.al.|[2612.35707v1](http://arxiv.org/abs/2612.35707v1)|[link](https://github.com/bimalmagar10/rt-glance)|[αX↑0](https://alphaxiv.org/abs/2612.35707)|
 |**2026-12-21**|**CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models**|Qipeng Liu et.al.|[2612.35237v1](http://arxiv.org/abs/2612.35237v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35237)|
-|**2026-12-21**|**DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision**|Yonghao Wang et.al.|[2612.35193v1](http://arxiv.org/abs/2612.35193v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35193)|
+|**2026-12-21**|**DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision**|Yonghao Wang et.al.|[2612.35193v1](http://arxiv.org/abs/2612.35193v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.35193)|
 |**2026-12-21**|**When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models**|Xutao Wen et.al.|[2612.35168v1](http://arxiv.org/abs/2612.35168v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.35168)|
-|**2026-12-21**|**DyFlow: Learning Motion-aware Representations for Vision-Language-Action Flow Policies**|Qiyu Sun et.al.|[2612.35065v1](http://arxiv.org/abs/2612.35065v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35065)|
+|**2026-12-21**|**DyFlow: Learning Motion-aware Representations for Vision-Language-Action Flow Policies**|Qiyu Sun et.al.|[2612.35065v1](http://arxiv.org/abs/2612.35065v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.35065)|
 |**2026-12-21**|**When Does Looking Help? Measuring Visuomotor Policies Against a Blind Floor**|Zhenghan Song et.al.|[2612.34519v1](http://arxiv.org/abs/2612.34519v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34519)|
 |**2026-12-21**|**QH Align: Pre-Adaptation Selection of Vision Language Action Models via First-Step Noise-Representation Alignment**|Zheyu Lin et.al.|[2612.34418v1](http://arxiv.org/abs/2612.34418v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34418)|
-|**2026-12-21**|**StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models**|Wenhao Li et.al.|[2612.34336v1](http://arxiv.org/abs/2612.34336v1)|[link](https://github.com/peacelwh/StateVLA)|[αX↑0](https://alphaxiv.org/abs/2612.34336)|
+|**2026-12-23**|**StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models**|Wenhao Li et.al.|[2612.34336v2](http://arxiv.org/abs/2612.34336v2)|[link](https://github.com/peacelwh/StateVLA)|[αX↑0](https://alphaxiv.org/abs/2612.34336)|
 |**2026-12-21**|**PLATO: A Unified World-State Representation for VLA Perception and Prediction**|Yuyin Yang et.al.|[2612.34276v1](http://arxiv.org/abs/2612.34276v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34276)|
 |**2026-12-21**|**Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence**|Haoxiang Ren et.al.|[2612.34257v1](http://arxiv.org/abs/2612.34257v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34257)|
 |**2026-12-21**|**VLA-PIM: LPDDR-PIM Architecture-Dataflow Co-Design for Heterogeneous Acceleration of Edge VLA Inference**|Xinyao Wang et.al.|[2612.34230v1](http://arxiv.org/abs/2612.34230v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34230)|
