@@ -1,17 +1,28 @@
 ## Vision Language Action Model
 
-### Updated on 2026.12.24
+### Updated on 2026.12.25
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-24**|**WAM Beats VLA on Most Tasks in a Controlled Comparison**|Ying Wu et.al.|[2612.41454v1](http://arxiv.org/abs/2612.41454v1)|[link](https://github.com/iPPLab/WAM-vs-VLA)|[αX↑3](https://alphaxiv.org/abs/2612.41454)|
+|**2026-12-24**|**MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs**|Yifan Chang et.al.|[2612.41128v1](http://arxiv.org/abs/2612.41128v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41128)|
+|**2026-12-24**|**WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models**|Hankyeol Kim et.al.|[2612.41035v1](http://arxiv.org/abs/2612.41035v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41035)|
+|**2026-12-24**|**$η_0$ : On the Emergence of Robot Use Capabilities in Agentic Models**|Yifei Zhang et.al.|[2612.40976v1](http://arxiv.org/abs/2612.40976v1)|[link](https://github.com/OpenMOSS/OpenETA)|[αX↑0](https://alphaxiv.org/abs/2612.40976)|
+|**2026-12-24**|**SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation**|Wenzhi He et.al.|[2612.40948v1](http://arxiv.org/abs/2612.40948v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40948)|
+|**2026-12-24**|**ORIGIN-0: Embracing Action-Centric Physical AI Pretraining**|Zikang Zhou et.al.|[2612.40796v1](http://arxiv.org/abs/2612.40796v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40796)|
+|**2026-12-24**|**GRAM: Geometric Relational Action Model for Robotic Manipulation**|Yingji Zhong et.al.|[2612.40603v1](http://arxiv.org/abs/2612.40603v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40603)|
+|**2026-12-24**|**EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation**|Zhian Su et.al.|[2612.40587v1](http://arxiv.org/abs/2612.40587v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40587)|
+|**2026-12-24**|**SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models**|Bo Yin et.al.|[2612.40558v1](http://arxiv.org/abs/2612.40558v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40558)|
+|**2026-12-24**|**Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving**|Xin Li et.al.|[2612.40282v1](http://arxiv.org/abs/2612.40282v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40282)|
+|**2026-12-23**|**What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing**|Xinyuan Liu et.al.|[2612.39999v1](http://arxiv.org/abs/2612.39999v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.39999)|
 |**2026-12-23**|**MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking**|Qiulin Ding et.al.|[2612.39048v1](http://arxiv.org/abs/2612.39048v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.39048)|
-|**2026-12-23**|**NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency**|Youngjin Hong et.al.|[2612.38437v1](http://arxiv.org/abs/2612.38437v1)|[link](https://github.com/Hongyoungjin/nudge)|[αX↑0](https://alphaxiv.org/abs/2612.38437)|
-|**2026-12-23**|**Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation**|Zhiqi Xia et.al.|[2612.38396v1](http://arxiv.org/abs/2612.38396v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38396)|
+|**2026-12-23**|**NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency**|Youngjin Hong et.al.|[2612.38437v1](http://arxiv.org/abs/2612.38437v1)|[link](https://github.com/Hongyoungjin/nudge)|[αX↑1](https://alphaxiv.org/abs/2612.38437)|
+|**2026-12-24**|**Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation**|Zhiqi Xia et.al.|[2612.38396v2](http://arxiv.org/abs/2612.38396v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.38396)|
 |**2026-12-22**|**Ordered Action Transport for Generative Robot Policies**|Guanting Ye et.al.|[2612.37738v1](http://arxiv.org/abs/2612.37738v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37738)|
 |**2026-12-22**|**Learning to Generalize across Visual Domains for Vision-Language-Action Models**|Haoyu Zhang et.al.|[2612.37227v1](http://arxiv.org/abs/2612.37227v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37227)|
 |**2026-12-22**|**InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification**|Wei Yao et.al.|[2612.37219v1](http://arxiv.org/abs/2612.37219v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37219)|
 |**2026-12-22**|**ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning**|Yuxuan Xiao et.al.|[2612.37085v1](http://arxiv.org/abs/2612.37085v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.37085)|
-|**2026-12-22**|**Parallelizing Flows for One-Pass Action Generation**|Kangye Ji et.al.|[2612.37079v1](http://arxiv.org/abs/2612.37079v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.37079)|
+|**2026-12-22**|**Parallelizing Flows for One-Pass Action Generation**|Kangye Ji et.al.|[2612.37079v1](http://arxiv.org/abs/2612.37079v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.37079)|
 |**2026-12-22**|**Knowing Is Not Doing: Reducing the Knowing-Doing Gap of Driving VLAs with Attention-Guided Distillation**|Shamoun Gergi et.al.|[2612.36909v1](http://arxiv.org/abs/2612.36909v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36909)|
 |**2026-12-22**|**Alignment-Keyed Replay: Retrieving by Execution Phase to Specialize Vision-Language-Action Models**|Mateo Andrés Valcárcel Ríos et.al.|[2612.36454v1](http://arxiv.org/abs/2612.36454v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36454)|
 |**2026-12-22**|**Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs**|TRI Raiden Team et.al.|[2612.36361v1](http://arxiv.org/abs/2612.36361v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36361)|
@@ -29,7 +40,7 @@
 |**2026-12-21**|**PLATO: A Unified World-State Representation for VLA Perception and Prediction**|Yuyin Yang et.al.|[2612.34276v1](http://arxiv.org/abs/2612.34276v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34276)|
 |**2026-12-21**|**Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence**|Haoxiang Ren et.al.|[2612.34257v1](http://arxiv.org/abs/2612.34257v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34257)|
 |**2026-12-21**|**VLA-PIM: LPDDR-PIM Architecture-Dataflow Co-Design for Heterogeneous Acceleration of Edge VLA Inference**|Xinyao Wang et.al.|[2612.34230v1](http://arxiv.org/abs/2612.34230v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34230)|
-|**2026-12-21**|**HATSUNE: Human-Reset-Aware Temporally Local Residual Policy for Online VLA Adaptation**|Kaneyoshi Hiratsuka et.al.|[2612.34118v1](http://arxiv.org/abs/2612.34118v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34118)|
+|**2026-12-21**|**HATSUNE: Human-Reset-Aware Temporally Local Residual Policy for Online VLA Adaptation**|Kaneyoshi Hiratsuka et.al.|[2612.34118v1](http://arxiv.org/abs/2612.34118v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.34118)|
 |**2026-12-21**|**WeaveMem: Scalable Streaming Memory with Interval Dynamics**|Duo Xu et.al.|[2612.34096v1](http://arxiv.org/abs/2612.34096v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34096)|
 |**2026-12-21**|**Let Tokens Compete Across Frames: Event-Structured Visual Memory Compression for VLN**|Weitao An et.al.|[2612.33969v1](http://arxiv.org/abs/2612.33969v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33969)|
 |**2026-12-21**|**Boosting Compositional Generalization in VLAs with World Understanding from JEPA**|Miao Jin et.al.|[2612.33834v1](http://arxiv.org/abs/2612.33834v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33834)|
