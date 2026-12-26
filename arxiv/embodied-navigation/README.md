@@ -1,6 +1,6 @@
 ## Embodied Navigation & Driving
 
-### Updated on 2026.12.25
+### Updated on 2026.12.26
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -19,7 +19,7 @@
 |**2026-12-23**|**ResetGuard: Preparing Context Resets Ahead of Demand in On-Device Streaming Vision-Language Navigation**|Seungtae Hong et.al.|[2612.38133v1](http://arxiv.org/abs/2612.38133v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38133)|
 |**2026-12-23**|**VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning**|Anjali Parashar et.al.|[2612.38122v1](http://arxiv.org/abs/2612.38122v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38122)|
 |**2026-12-22**|**Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making**|Ali Salamati et.al.|[2612.37891v1](http://arxiv.org/abs/2612.37891v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37891)|
-|**2026-12-22**|**CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication**|Bo Wu et.al.|[2612.37560v1](http://arxiv.org/abs/2612.37560v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37560)|
+|**2026-12-22**|**CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication**|Bo Wu et.al.|[2612.37560v1](http://arxiv.org/abs/2612.37560v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.37560)|
 |**2026-12-22**|**Multimodal Unstructured Drive (MUDrive)**|Tim Ross et.al.|[2612.37446v1](http://arxiv.org/abs/2612.37446v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37446)|
 |**2026-12-22**|**Multi-BF: Multi-candidate Beyond-View Vectorized Map Generation**|Clara Gomez et.al.|[2612.37314v1](http://arxiv.org/abs/2612.37314v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37314)|
 |**2026-12-22**|**Situating Memory for Embodied Navigation**|Zhaocheng Li et.al.|[2612.37020v1](http://arxiv.org/abs/2612.37020v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37020)|
@@ -632,6 +632,7 @@
 |**2026-09-27**|**FlyMirage: A Fully Automated Generation Pipeline for Diverse and Scalable UAV Flight Data via Generative World Model**|Jinhan Li et.al.|[2605.19600v2](http://arxiv.org/abs/2605.19600v2)|null|[αX↑6](https://alphaxiv.org/abs/2605.19600)|
 |**2026-05-18**|**Bench2Drive-Robust: Benchmarking Closed-Loop Autonomous Driving under Deployment Perturbations**|Zhiyuan Zhang et.al.|[2605.18059v1](http://arxiv.org/abs/2605.18059v1)|null|[αX↑10](https://alphaxiv.org/abs/2605.18059)|
 |**2026-05-15**|**WorldVLN: Autoregressive World Action Model for Aerial Vision-Language Navigation**|Baining Zhao et.al.|[2605.15964v1](http://arxiv.org/abs/2605.15964v1)|[link](https://github.com/EmbodiedCity/WorldVLN.code)|[αX↑18](https://alphaxiv.org/abs/2605.15964)|
+|**2026-05-15**|**CLOVER: Closed-Loop Value Estimation and Ranking for End-to-End Autonomous Driving Planning**|Sining Ang et.al.|[2605.15120v2](http://arxiv.org/abs/2605.15120v2)|[link](https://github.com/WilliamXuanYu/CLOVER)|[αX↑26](https://alphaxiv.org/abs/2605.15120)|
 |**2026-05-14**|**EponaV2: Driving World Model with Comprehensive Future Reasoning**|Jiawei Xu et.al.|[2605.14696v1](http://arxiv.org/abs/2605.14696v1)|[link](https://github.com/JiaweiXu8/EponaV2)|[αX↑36](https://alphaxiv.org/abs/2605.14696)|
 |**2026-05-12**|**The DAWN of World-Action Interactive Models**|Hongbo Lu et.al.|[2605.11550v1](http://arxiv.org/abs/2605.11550v1)|[link](https://github.com/COOWAI/DAWN)|[🤗👍27](https://huggingface.co/papers/2605.11550) [αX↑36](https://alphaxiv.org/abs/2605.11550)|
 |**2026-05-10**|**DriveFuture: Future-Aware Latent World Models for Autonomous Driving**|Yufeng Hong et.al.|[2605.09701v1](http://arxiv.org/abs/2605.09701v1)|null|[αX↑27](https://alphaxiv.org/abs/2605.09701)|

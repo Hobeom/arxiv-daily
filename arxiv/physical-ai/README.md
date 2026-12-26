@@ -1,6 +1,6 @@
 ## Physical AI
 
-### Updated on 2026.12.25
+### Updated on 2026.12.26
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -608,6 +608,7 @@
 |**2026-03-24**|**VTAM: Video-Tactile-Action Models for Complex Physical Interaction Beyond VLAs**|Haoran Yuan et.al.|[2603.23481v1](http://arxiv.org/abs/2603.23481v1)|[link](https://github.com/nktkt/paper-2026-03-25-vtam-video-tactile-action-models-for-complex-physi)|[🤗👍7](https://huggingface.co/papers/2603.23481) [αX↑40](https://alphaxiv.org/abs/2603.23481)|
 |**2026-03-24**|**SIMART: Decomposing Monolithic Meshes into Sim-ready Articulated Assets via MLLM**|Chuanrui Zhang et.al.|[2603.23386v1](http://arxiv.org/abs/2603.23386v1)|[link](https://github.com/nktkt/paper-2026-03-25-simart-decomposing-monolithic-meshes-into-sim-read)|[🤗👍40](https://huggingface.co/papers/2603.23386) [αX↑19](https://alphaxiv.org/abs/2603.23386)|
 |**2026-04-02**|**PAM: A Pose-Appearance-Motion Engine for Sim-to-Real HOI Video Generation**|Mingju Gao et.al.|[2603.22193v3](http://arxiv.org/abs/2603.22193v3)|[link](https://github.com/GasaiYU/PAM)|[αX↑8](https://alphaxiv.org/abs/2603.22193)|
+|**2026-03-19**|**GHOST: Fast Category-agnostic Hand-Object Interaction Reconstruction from RGB Videos using Gaussian Splatting**|Ahmed Tawfik Aboukhadra et.al.|[2603.18912v1](http://arxiv.org/abs/2603.18912v1)|[link](https://github.com/ATAboukhadra/GHOST)|[αX↑10](https://alphaxiv.org/abs/2603.18912)|
 |**2026-03-19**|**NymeriaPlus: Enriching Nymeria Dataset with Additional Annotations and Data**|Daniel DeTone et.al.|[2603.18496v1](http://arxiv.org/abs/2603.18496v1)|[link](https://github.com/facebookresearch/nymeria_dataset)|[αX↑19](https://alphaxiv.org/abs/2603.18496)|
 |**2026-03-18**|**Offload or Overload: A Platform Measurement Study of Mobile Robotic Manipulation Workloads**|Sara Pohland et.al.|[2603.18284v1](http://arxiv.org/abs/2603.18284v1)|null|[αX↑8](https://alphaxiv.org/abs/2603.18284)|
 |**2026-03-17**|**Kinema4D: Kinematic 4D World Modeling for Spatiotemporal Embodied Simulation**|Mutian Xu et.al.|[2603.16669v1](http://arxiv.org/abs/2603.16669v1)|[link](https://github.com/mutianxu/Kinema4D)|[🤗👍70](https://huggingface.co/papers/2603.16669) [αX↑35](https://alphaxiv.org/abs/2603.16669)|
@@ -619,6 +620,7 @@
 |**2026-02-11**|**WorldArena: A Unified Benchmark for Evaluating Perception and Functional Utility of Embodied World Models**|Yu Shang et.al.|[2602.08971v2](http://arxiv.org/abs/2602.08971v2)|[link](https://github.com/tsinghua-fib-lab/WorldArena)|[αX↑62](https://alphaxiv.org/abs/2602.08971)|
 |**2026-02-06**|**DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos**|Shenyuan Gao et.al.|[2602.06949v1](http://arxiv.org/abs/2602.06949v1)|[link](https://github.com/dreamdojo-world/dreamdojo-world.github.io)|[🤗👍36](https://huggingface.co/papers/2602.06949) [αX↑272](https://alphaxiv.org/abs/2602.06949)|
 |**2026-02-03**|**Modular Safety Guardrails Are Necessary for Foundation-Model-Enabled Robots in the Real World**|Joonkyung Kim et.al.|[2602.04056v1](http://arxiv.org/abs/2602.04056v1)|null|[αX↑5](https://alphaxiv.org/abs/2602.04056)|
+|**2026-01-31**|**APEX: A Decoupled Memory-based Explorer for Asynchronous Aerial Object Goal Navigation**|Daoxuan Zhang et.al.|[2602.00551v1](http://arxiv.org/abs/2602.00551v1)|[link](https://github.com/4amGodvzx/apex}{GitHub})|[αX↑9](https://alphaxiv.org/abs/2602.00551)|
 |**2026-01-21**|**Rethinking Video Generation Model for the Embodied World**|Yufan Deng et.al.|[2601.15282v1](http://arxiv.org/abs/2601.15282v1)|[link](https://github.com/DAGroup-PKU/ReVidgen/)|[🤗👍44](https://huggingface.co/papers/2601.15282) [αX↑87](https://alphaxiv.org/abs/2601.15282)|
 |**2026-01-20**|**RoboBrain 2.5: Depth in Sight, Time in Mind**|Huajie Tan et.al.|[2601.14352v1](http://arxiv.org/abs/2601.14352v1)|[link](https://github.com/FlagOpen/RoboBrain2.5)|[🤗👍11](https://huggingface.co/papers/2601.14352) [αX↑60](https://alphaxiv.org/abs/2601.14352)|
 |**2026-03-13**|**EgoGrasp: World-Space Hand-Object Interaction Estimation from Egocentric Videos**|Hongming Fu et.al.|[2601.01050v2](http://arxiv.org/abs/2601.01050v2)|[link](https://github.com/MINT-SJTU/EgoGrasp)|[αX↑30](https://alphaxiv.org/abs/2601.01050)|

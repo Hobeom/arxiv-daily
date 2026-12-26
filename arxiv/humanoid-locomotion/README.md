@@ -1,6 +1,6 @@
 ## Humanoid & Locomotion
 
-### Updated on 2026.12.25
+### Updated on 2026.12.26
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -27,15 +27,15 @@
 |**2026-12-23**|**Analytical Differentiation of Rigid-Body Dynamics: A Tutorial with Articulus**|Konstantinos Chatzilygeroudis et.al.|[2612.38728v1](http://arxiv.org/abs/2612.38728v1)|[link](https://github.com/upatras-lar/articulus)|[αX↑0](https://alphaxiv.org/abs/2612.38728)|
 |**2026-12-23**|**ReTone: Adapting Joint Impedance Beneath Frozen Humanoid Motion Trackers**|Junyu Shi et.al.|[2612.38709v1](http://arxiv.org/abs/2612.38709v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38709)|
 |**2026-12-22**|**Anytime Spatio-Semantic 3D Grounding for Online Navigation**|Andrew Jong et.al.|[2612.38041v1](http://arxiv.org/abs/2612.38041v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38041)|
-|**2026-12-22**|**Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video**|Hojune Kim et.al.|[2612.37691v1](http://arxiv.org/abs/2612.37691v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.37691)|
+|**2026-12-22**|**Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video**|Hojune Kim et.al.|[2612.37691v1](http://arxiv.org/abs/2612.37691v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.37691)|
 |**2026-12-22**|**Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning**|Bowen Li et.al.|[2612.37604v1](http://arxiv.org/abs/2612.37604v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.37604)|
-|**2026-12-22**|**Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?**|Douyu Wu et.al.|[2612.37522v1](http://arxiv.org/abs/2612.37522v1)|[link](https://github.com/captain-robotics/mobile-manipulation-survey)|[🤗👍29](https://huggingface.co/papers/2612.37522) [αX↑18](https://alphaxiv.org/abs/2612.37522)|
+|**2026-12-22**|**Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?**|Douyu Wu et.al.|[2612.37522v1](http://arxiv.org/abs/2612.37522v1)|[link](https://github.com/captain-robotics/mobile-manipulation-survey)|[🤗👍29](https://huggingface.co/papers/2612.37522) [αX↑24](https://alphaxiv.org/abs/2612.37522)|
 |**2026-12-22**|**A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery**|Jordan Dowdy et.al.|[2612.37229v1](http://arxiv.org/abs/2612.37229v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37229)|
 |**2026-12-22**|**Robust Proprioceptive Multi-Contact Detection and Estimation via Physically Plausible Distal-to-Proximal Recursion**|Jonathan Vorndamme et.al.|[2612.36878v1](http://arxiv.org/abs/2612.36878v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36878)|
 |**2026-12-22**|**CoMeBench: A Contract-Structured Benchmark for Memory-Dependent Humanoid Loco-Manipulation**|Tianjiao Liang et.al.|[2612.36576v1](http://arxiv.org/abs/2612.36576v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36576)|
 |**2026-12-22**|**Beyond Incremental Trajectory: Diffusion Policy for Visual Navigation Centered on Absolute Trajectory Representations**|Yuan Ding et.al.|[2612.36216v1](http://arxiv.org/abs/2612.36216v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36216)|
 |**2026-12-22**|**MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs**|Daesol Cho et.al.|[2612.36166v1](http://arxiv.org/abs/2612.36166v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36166)|
-|**2026-12-22**|**HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own**|Gio Huh et.al.|[2612.36163v1](http://arxiv.org/abs/2612.36163v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.36163)|
+|**2026-12-22**|**HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own**|Gio Huh et.al.|[2612.36163v1](http://arxiv.org/abs/2612.36163v1)|null|[αX↑4](https://alphaxiv.org/abs/2612.36163)|
 |**2026-12-21**|**FOVI-Dex: Foveation enables efficient perceptive learning of dexterous manipulation in simulation**|Nicholas M. Blauch et.al.|[2612.35975v1](http://arxiv.org/abs/2612.35975v1)|[link](https://github.com/nblauch/fovi)|[αX↑1](https://alphaxiv.org/abs/2612.35975)|
 |**2026-12-21**|**Exploration of a New Inter-Limb Coordination Training Paradigm using Socially Assistive Aerial Robots and Humanoid Synthetic Agents**|Georgia Kouvoutsakis et.al.|[2612.35882v1](http://arxiv.org/abs/2612.35882v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.35882)|
 |**2026-12-21**|**Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots**|Runpei Dong et.al.|[2612.35514v1](http://arxiv.org/abs/2612.35514v1)|null|[🤗👍60](https://huggingface.co/papers/2612.35514) [αX↑3](https://alphaxiv.org/abs/2612.35514)|
@@ -890,6 +890,7 @@
 |**2026-07-07**|**HumanoidUMI: Bridging Robot-Free Demonstrations and Humanoid Whole-Body Manipulation**|Hongwu Wang et.al.|[2606.27239v2](http://arxiv.org/abs/2606.27239v2)|null|[αX↑21](https://alphaxiv.org/abs/2606.27239)|
 |**2026-06-24**|**TaskNPoint: How to Teach Your Humanoid to Hit a Backhand in Minutes**|Blake Werner et.al.|[2606.26215v1](http://arxiv.org/abs/2606.26215v1)|null|[αX↑14](https://alphaxiv.org/abs/2606.26215)|
 |**2026-06-24**|**OmniContact: Chaining Meta-Skills via Contact Flow for Generalizable Humanoid Loco-Manipulation**|Runyi Yu et.al.|[2606.26201v1](http://arxiv.org/abs/2606.26201v1)|null|[αX↑48](https://alphaxiv.org/abs/2606.26201)|
+|**2026-06-22**|**CoorDex: Coordinating Body and Hand Priors for Continuous Dexterous Humanoid Loco-Manipulation**|Sikai Li et.al.|[2606.23680v1](http://arxiv.org/abs/2606.23680v1)|[link](https://github.com/Skevinci/coordex)|[αX↑25](https://alphaxiv.org/abs/2606.23680)|
 |**2026-06-23**|**TEXEDO : Test Time Scaling for Controller-aware Language-conditioned Humanoid Motion Generation**|Jianuo Cao et.al.|[2606.22998v2](http://arxiv.org/abs/2606.22998v2)|null|[αX↑9](https://alphaxiv.org/abs/2606.22998)|
 |**2026-12-15**|**MotionPyramid: Decide Slowly, Track Fast with Coarse-to-Fine Humanoid Motion Tokens**|Gao Zhu et.al.|[2606.20705v3](http://arxiv.org/abs/2606.20705v3)|null|[αX↑5](https://alphaxiv.org/abs/2606.20705)|
 |**2026-06-17**|**HALOMI: Learning Humanoid Loco-Manipulation with Active Perception from Human Demonstrations**|Zehui Zhao et.al.|[2606.18772v1](http://arxiv.org/abs/2606.18772v1)|null|[αX↑45](https://alphaxiv.org/abs/2606.18772)|
@@ -940,6 +941,7 @@
 |**2026-03-09**|**TeamHOI: Learning a Unified Policy for Cooperative Human-Object Interactions with Any Team Size**|Stefan Lionar et.al.|[2603.07988v1](http://arxiv.org/abs/2603.07988v1)|[link](https://github.com/sail-sg/TeamHOI)|[🤗👍2](https://huggingface.co/papers/2603.07988) [αX↑27](https://alphaxiv.org/abs/2603.07988)|
 |**2026-04-16**|**cuRoboV2: Dynamics-Aware Motion Generation with Depth-Fused Distance Fields for High-DoF Robots**|Balakumar Sundaralingam et.al.|[2603.05493v2](http://arxiv.org/abs/2603.05493v2)|[link](https://github.com/NVlabs/curobo)|[αX↑25](https://alphaxiv.org/abs/2603.05493)|
 |**2026-10-17**|**ULTRA: Unified Multimodal Control for Autonomous Humanoid Whole-Body Loco-Manipulation**|Xialin He et.al.|[2603.03279v3](http://arxiv.org/abs/2603.03279v3)|[link](https://github.com/eliahuhorwitz/Academic-project-page-template)|[αX↑54](https://alphaxiv.org/abs/2603.03279)|
+|**2026-09-10**|**Rhythm: Learning Interactive Whole-Body Control for Dual Humanoids**|Hongjin Chen et.al.|[2603.02856v3](http://arxiv.org/abs/2603.02856v3)|[link](https://github.com/Hoshi-No-Ai/Rhythm)|[αX↑30](https://alphaxiv.org/abs/2603.02856)|
 |**2026-03-01**|**Minimalist Compliance Control**|Haochen Shi et.al.|[2603.00913v1](http://arxiv.org/abs/2603.00913v1)|[link](https://github.com/real-stanford/minimalist_compliance_control)|[αX↑36](https://alphaxiv.org/abs/2603.00913)|
 |**2026-02-27**|**OmniXtreme: Breaking the Generality Barrier in High-Dynamic Humanoid Control**|Yunshen Wang et.al.|[2602.23843v1](http://arxiv.org/abs/2602.23843v1)|[link](https://github.com/Perkins729/OmniXtreme)|[αX↑89](https://alphaxiv.org/abs/2602.23843)|
 |**2026-02-27**|**OmniTrack: General Motion Tracking via Physics-Consistent Reference**|Yuhan Li et.al.|[2602.23832v1](http://arxiv.org/abs/2602.23832v1)|[link](https://github.com/OmniTrack-Humanoid/OmniTrack)|[αX↑15](https://alphaxiv.org/abs/2602.23832)|

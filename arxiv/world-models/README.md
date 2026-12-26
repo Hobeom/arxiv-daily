@@ -1,6 +1,6 @@
 ## World Models
 
-### Updated on 2026.12.25
+### Updated on 2026.12.26
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -128,6 +128,7 @@
 |**2026-12-19**|**I Feel How You See: A Dynamics Model for Predicting Forces and Kinematics for High-Touch Robotic Manipulation**|Shivani Kamtikar et.al.|[2612.31969v1](http://arxiv.org/abs/2612.31969v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31969)|
 |**2026-12-18**|**Learning Action-Conditioned World Model through Point Trajectory Forecasting**|Yuanbin Man et.al.|[2612.31674v1](http://arxiv.org/abs/2612.31674v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31674)|
 |**2026-12-22**|**StateFlow: Modeling Out-of-Sight State Evolution of Video World Model**|Sihui Ji et.al.|[2612.31529v2](http://arxiv.org/abs/2612.31529v2)|[link](https://github.com/SihuiJi/StateFlow.github.io)|[🤗👍8](https://huggingface.co/papers/2612.31529) [αX↑1](https://alphaxiv.org/abs/2612.31529)|
+|**2026-12-18**|**UniTra: Learning Unified Transition Representations for Latent World Models**|Chensheng Wang et.al.|[2612.31430v1](http://arxiv.org/abs/2612.31430v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31430)|
 |**2026-12-18**|**WorldZero: Mastering Camera Control from Its Own Dreams**|Pinze Ren et.al.|[2612.31390v1](http://arxiv.org/abs/2612.31390v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31390)|
 |**2026-12-18**|**Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges**|Shengqiong Wu et.al.|[2612.31362v1](http://arxiv.org/abs/2612.31362v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31362)|
 |**2026-12-18**|**SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions**|Ethan Mendes et.al.|[2612.31328v1](http://arxiv.org/abs/2612.31328v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.31328)|
@@ -1521,6 +1522,7 @@
 |**2026-08-31**|**CAER: Causal Action Effect Reweighting for World Model Training**|Jianjie Fang et.al.|[2608.30897v1](http://arxiv.org/abs/2608.30897v1)|null|[αX↑12](https://alphaxiv.org/abs/2608.30897)|
 |**2026-09-28**|**Can Video World Models Track Unobserved World States?**|Joonghyuk Shin et.al.|[2608.30692v2](http://arxiv.org/abs/2608.30692v2)|null|[αX↑31](https://alphaxiv.org/abs/2608.30692)|
 |**2026-08-30**|**The Intervention Gap in Latent World Models**|Donna Vakalis et.al.|[2608.29998v1](http://arxiv.org/abs/2608.29998v1)|null|[αX↑6](https://alphaxiv.org/abs/2608.29998)|
+|**2026-09-29**|**Flow-JEPA: Robust Latent Dynamics for JEPA World Models via Flow Matching**|Yanchen Huo et.al.|[2608.29029v3](http://arxiv.org/abs/2608.29029v3)|[link](https://github.com/HuoYanchen/Flow-JEPA)|[αX↑38](https://alphaxiv.org/abs/2608.29029)|
 |**2026-09-28**|**Hydra: A Navigation World Action Model with Discrete Latent Planning and Continuous Flow-Matching Execution**|Mohammad Nazeri et.al.|[2608.28995v2](http://arxiv.org/abs/2608.28995v2)|null|[αX↑12](https://alphaxiv.org/abs/2608.28995)|
 |**2026-08-28**|**RoboPhys-3D: A Comprehensive Embodied World Model Evaluation via 3D Reconstruction**|Tianyi Wang et.al.|[2608.28718v1](http://arxiv.org/abs/2608.28718v1)|null|[αX↑3](https://alphaxiv.org/abs/2608.28718)|
 |**2026-09-11**|**CLAP: Cross-Embodiment Video World Models are Zero-Shot Physical Simulators**|Kechen Liu et.al.|[2608.27406v2](http://arxiv.org/abs/2608.27406v2)|[link](https://github.com/omni-CLAP/clap)|[αX↑35](https://alphaxiv.org/abs/2608.27406)|
@@ -1606,6 +1608,7 @@
 |**2026-08-03**|**MoWorld: A Flash World Model**|Team Moxin et.al.|[2607.06216v2](http://arxiv.org/abs/2607.06216v2)|null|[αX↑28](https://alphaxiv.org/abs/2607.06216)|
 |**2026-07-06**|**Deform360: A Massive Multi-view Visuotactile Dataset for Deformable World Models**|Hongyu Li et.al.|[2607.05390v1](http://arxiv.org/abs/2607.05390v1)|[link](https://github.com/lhy0807/deform360)|[🤗👍11](https://huggingface.co/papers/2607.05390) [αX↑27](https://alphaxiv.org/abs/2607.05390)|
 |**2026-07-07**|**Multiplayer Interactive World Models with Representation Autoencoders**|Anthony Hu et.al.|[2607.05352v2](http://arxiv.org/abs/2607.05352v2)|[link](https://github.com/mira-wm/mira)|[🤗👍28](https://huggingface.co/papers/2607.05352) [αX↑65](https://alphaxiv.org/abs/2607.05352)|
+|**2026-10-10**|**Qantara: Bridge-Flow Training for Multi-Paradigm JEPA Inference**|Ruslan Rakhimov et.al.|[2607.04978v2](http://arxiv.org/abs/2607.04978v2)|null|[αX↑24](https://alphaxiv.org/abs/2607.04978)|
 |**2026-07-04**|**Worldscape-MoE: A Unified Mixture-of-Experts World Model for Scalable Heterogeneous Action Control**|Jianjie Fang et.al.|[2607.03964v1](http://arxiv.org/abs/2607.03964v1)|null|[αX↑26](https://alphaxiv.org/abs/2607.03964)|
 |**2026-07-03**|**Embodied Operators and Benchmarking: Toward Reusable and Deployable Embodied Intelligence Systems**|Junwu Xiong et.al.|[2607.03283v1](http://arxiv.org/abs/2607.03283v1)|null|[αX↑14](https://alphaxiv.org/abs/2607.03283)|
 |**2026-07-03**|**DREAMSTEER: Latent World Models Can Steer VLA Policies During Deployment Without Any Finetuning**|Hanchen Cui et.al.|[2607.02865v1](http://arxiv.org/abs/2607.02865v1)|null|[αX↑5](https://alphaxiv.org/abs/2607.02865)|

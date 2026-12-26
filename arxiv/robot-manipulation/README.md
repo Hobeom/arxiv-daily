@@ -1,6 +1,6 @@
 ## Robot Manipulation
 
-### Updated on 2026.12.25
+### Updated on 2026.12.26
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -47,7 +47,7 @@
 |**2026-12-23**|**Spatially Grounded Affordance Conditioning for Instruction-Guided 6-DoF Grasping**|Xiaodong Li et.al.|[2612.38184v1](http://arxiv.org/abs/2612.38184v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38184)|
 |**2026-12-23**|**VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning**|Anjali Parashar et.al.|[2612.38122v1](http://arxiv.org/abs/2612.38122v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38122)|
 |**2026-12-22**|**Towards Generalist 6-DoF Grasp Quality Estimation via Equivariant Heterogeneous Graph Networks**|Jibao Yuan et.al.|[2612.38039v1](http://arxiv.org/abs/2612.38039v1)|[link](https://github.com/Minakanmi-Yuki/GenRe)|[αX↑0](https://alphaxiv.org/abs/2612.38039)|
-|**2026-12-22**|**Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video**|Hojune Kim et.al.|[2612.37691v1](http://arxiv.org/abs/2612.37691v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.37691)|
+|**2026-12-22**|**Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video**|Hojune Kim et.al.|[2612.37691v1](http://arxiv.org/abs/2612.37691v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.37691)|
 |**2026-12-22**|**PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh**|Di Wu et.al.|[2612.37657v1](http://arxiv.org/abs/2612.37657v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.37657)|
 |**2026-12-22**|**Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning**|Bowen Li et.al.|[2612.37604v1](http://arxiv.org/abs/2612.37604v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.37604)|
 |**2026-12-23**|**Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model**|Ciem Cornelissen et.al.|[2612.37544v2](http://arxiv.org/abs/2612.37544v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.37544)|
@@ -1516,6 +1516,7 @@
 |**2026-08-20**|**Planning-Oriented End-to-End Autonomous Driving: Architectures, Evaluation, and Emerging Paradigms**|Yanchen Guan et.al.|[2608.20111v1](http://arxiv.org/abs/2608.20111v1)|null|[αX↑18](https://alphaxiv.org/abs/2608.20111)|
 |**2026-08-20**|**HiTac-WAM: A Hierarchical Tactile World Action Model for Contact-Rich Robot Manipulation**|Chao Xue et.al.|[2608.19574v1](http://arxiv.org/abs/2608.19574v1)|null|[αX↑20](https://alphaxiv.org/abs/2608.19574)|
 |**2026-08-18**|**Revisiting the "Push-T" Robot Manipulation Task with Agentic Robotics**|Shuangyu Xie et.al.|[2608.18227v1](http://arxiv.org/abs/2608.18227v1)|null|[αX↑17](https://alphaxiv.org/abs/2608.18227)|
+|**2026-08-18**|**UniReflex: Plug-and-Play Force Control for Pretrained Generative Policies via Fast-Slow Reflex**|Yan Huang et.al.|[2608.17432v1](http://arxiv.org/abs/2608.17432v1)|null|[αX↑5](https://alphaxiv.org/abs/2608.17432)|
 |**2026-08-18**|**MANIGUARD: A Benchmark and Data Suite for Specification-Grounded Safety Evaluation and Improvement of Robotic Manipulation**|Yiyan Peng et.al.|[2608.17386v1](http://arxiv.org/abs/2608.17386v1)|null|[αX↑9](https://alphaxiv.org/abs/2608.17386)|
 |**2026-08-30**|**ORPA: Online Residual Policy Adaptation for Robot Manipulation Control with Human Feedback**|Muhammad A. Muttaqien et.al.|[2608.17323v2](http://arxiv.org/abs/2608.17323v2)|null|[αX↑9](https://alphaxiv.org/abs/2608.17323)|
 |**2026-08-19**|**Revisiting Open-Loop Execution in Robotics: Toward Reactive, Higher-Performing Policies**|Michael Zeng et.al.|[2608.15938v2](http://arxiv.org/abs/2608.15938v2)|null|[αX↑39](https://alphaxiv.org/abs/2608.15938)|
@@ -1551,6 +1552,7 @@
 |**2026-07-09**|**DexVerse: A Modular Benchmark for Multi-Task, Multi-Embodiment Dexterous Manipulation**|Yunchao Yao et.al.|[2607.08751v1](http://arxiv.org/abs/2607.08751v1)|null|[αX↑49](https://alphaxiv.org/abs/2607.08751)|
 |**2026-07-09**|**TouchWorld: A Predictive and Reactive Tactile Foundation Model for Dexterous Manipulation**|Jianyi Zhou et.al.|[2607.07287v2](http://arxiv.org/abs/2607.07287v2)|null|[αX↑44](https://alphaxiv.org/abs/2607.07287)|
 |**2026-09-29**|**RynnWorld-4D: 4D Embodied World Models for Robotic Manipulation**|Haoyu Zhao et.al.|[2607.06559v2](http://arxiv.org/abs/2607.06559v2)|[link](https://github.com/alibaba-damo-academy/RynnWorld-4D)|[🤗👍95](https://huggingface.co/papers/2607.06559) [αX↑59](https://alphaxiv.org/abs/2607.06559)|
+|**2026-07-15**|**Diagnosing Semantic Handoff Failures in Agent-Orchestrated Vision-Language-Action Skill Composition**|Ke Rui et.al.|[2607.06256v2](http://arxiv.org/abs/2607.06256v2)|null|[αX↑9](https://alphaxiv.org/abs/2607.06256)|
 |**2026-07-06**|**Learning 4D Geometric Priors for Inference-Efficient World Action Models**|Jianjun Zhang et.al.|[2607.05468v1](http://arxiv.org/abs/2607.05468v1)|null|[αX↑29](https://alphaxiv.org/abs/2607.05468)|
 |**2026-07-06**|**Deform360: A Massive Multi-view Visuotactile Dataset for Deformable World Models**|Hongyu Li et.al.|[2607.05390v1](http://arxiv.org/abs/2607.05390v1)|[link](https://github.com/lhy0807/deform360)|[🤗👍11](https://huggingface.co/papers/2607.05390) [αX↑27](https://alphaxiv.org/abs/2607.05390)|
 |**2026-09-21**|**HALO-WA: Hybrid-Attention Latent-Guided Online Reinforcement Learning for World-Action Models**|Angen Ye et.al.|[2607.04265v2](http://arxiv.org/abs/2607.04265v2)|[link](https://github.com/YeanRoot/HALO-WA)|[αX↑12](https://alphaxiv.org/abs/2607.04265)|
@@ -1571,6 +1573,7 @@
 |**2026-10-15**|**Play2Perfect: What Matters in Dexterous Play Pretraining for Precise Assembly?**|Tyler Ga Wei Lum et.al.|[2606.26428v4](http://arxiv.org/abs/2606.26428v4)|[link](https://github.com/kushal2000/play2perfect)|[🤗👍17](https://huggingface.co/papers/2606.26428) [αX↑25](https://alphaxiv.org/abs/2606.26428)|
 |**2026-06-23**|**Memory Retrieval in Visuomotor Policies for Long-Horizon Robot Control**|Rutav Shah et.al.|[2606.25136v1](http://arxiv.org/abs/2606.25136v1)|null|[αX↑21](https://alphaxiv.org/abs/2606.25136)|
 |**2026-07-06**|**Beyond Monotonic Progress: Retry-Supervised Value Learning for Robot Imitation**|Xinyao Qin et.al.|[2606.24633v2](http://arxiv.org/abs/2606.24633v2)|null|[αX↑10](https://alphaxiv.org/abs/2606.24633)|
+|**2026-06-22**|**CoorDex: Coordinating Body and Hand Priors for Continuous Dexterous Humanoid Loco-Manipulation**|Sikai Li et.al.|[2606.23680v1](http://arxiv.org/abs/2606.23680v1)|[link](https://github.com/Skevinci/coordex)|[αX↑25](https://alphaxiv.org/abs/2606.23680)|
 |**2026-06-22**|**Foresight: Failure Detection for Long-Horizon Robotic Manipulation with Action-Conditioned World Model Latents**|Haoran Zhang et.al.|[2606.23085v1](http://arxiv.org/abs/2606.23085v1)|null|[🤗👍15](https://huggingface.co/papers/2606.23085) [αX↑15](https://alphaxiv.org/abs/2606.23085)|
 |**2026-06-19**|**MV-WAM: Manifold-Aware World Action Model with Value Augmentation**|Jintao Chen et.al.|[2606.21088v1](http://arxiv.org/abs/2606.21088v1)|null|[αX↑27](https://alphaxiv.org/abs/2606.21088)|
 |**2026-06-18**|**MemoryWAM: Efficient World Action Modeling with Persistent Memory**|Sizhe Yang et.al.|[2606.20562v1](http://arxiv.org/abs/2606.20562v1)|null|[αX↑162](https://alphaxiv.org/abs/2606.20562)|
