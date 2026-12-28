@@ -1,6 +1,6 @@
 ## Robot Manipulation
 
-### Updated on 2026.12.27
+### Updated on 2026.12.28
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
