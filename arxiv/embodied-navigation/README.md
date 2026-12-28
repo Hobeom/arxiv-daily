@@ -5,14 +5,14 @@
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
 |**2026-12-24**|**Applications of world models in autonomous driving**|Zhengxian Chen et.al.|[2612.40879v1](http://arxiv.org/abs/2612.40879v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.40879)|
-|**2026-12-24**|**ORIGIN-0: Embracing Action-Centric Physical AI Pretraining**|Zikang Zhou et.al.|[2612.40796v1](http://arxiv.org/abs/2612.40796v1)|null|[αX↑5](https://alphaxiv.org/abs/2612.40796)|
-|**2026-12-24**|**Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model**|Jipu Li et.al.|[2612.40652v1](http://arxiv.org/abs/2612.40652v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40652)|
+|**2026-12-24**|**ORIGIN-0: Embracing Action-Centric Physical AI Pretraining**|Zikang Zhou et.al.|[2612.40796v1](http://arxiv.org/abs/2612.40796v1)|null|[αX↑9](https://alphaxiv.org/abs/2612.40796)|
+|**2026-12-24**|**Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model**|Jipu Li et.al.|[2612.40652v1](http://arxiv.org/abs/2612.40652v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.40652)|
 |**2026-12-24**|**MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing**|Li Wang et.al.|[2612.40565v1](http://arxiv.org/abs/2612.40565v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40565)|
 |**2026-12-24**|**Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving**|Xin Li et.al.|[2612.40282v1](http://arxiv.org/abs/2612.40282v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.40282)|
 |**2026-12-24**|**Mobility General Intelligence: A Conceptual Exploration**|Xingyi He et.al.|[2612.40144v1](http://arxiv.org/abs/2612.40144v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40144)|
 |**2026-12-23**|**CPS-Aware Robustness Evaluation of Camera Perception in Autonomous Driving**|Cheng Chen et.al.|[2612.39590v1](http://arxiv.org/abs/2612.39590v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.39590)|
 |**2026-12-23**|**DG-BevGAN: Domain-Generalized BEV Image Synthesis via Multi-Task Adversarial Learning**|Rania Benaissa et.al.|[2612.38838v1](http://arxiv.org/abs/2612.38838v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38838)|
-|**2026-12-23**|**GoForward: Geometry- and Observation-Grounded Feed-Forward 4D Gaussian Reconstruction for Autonomous Driving**|Rui Yang et.al.|[2612.38685v1](http://arxiv.org/abs/2612.38685v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38685)|
+|**2026-12-23**|**GoForward: Geometry- and Observation-Grounded Feed-Forward 4D Gaussian Reconstruction for Autonomous Driving**|Rui Yang et.al.|[2612.38685v1](http://arxiv.org/abs/2612.38685v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.38685)|
 |**2026-12-23**|**ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving**|Rongjing Wang et.al.|[2612.38559v1](http://arxiv.org/abs/2612.38559v1)|[link](https://github.com/AFARI-Research/ReTranDrive)|[αX↑0](https://alphaxiv.org/abs/2612.38559)|
 |**2026-12-23**|**AutoSandbox: Driving Logs as Sandboxes for Efficient Reinforcement Learning of End-to-End Driving**|Zhidong Wang et.al.|[2612.38555v1](http://arxiv.org/abs/2612.38555v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.38555)|
 |**2026-12-24**|**Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation**|Zhiqi Xia et.al.|[2612.38396v2](http://arxiv.org/abs/2612.38396v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.38396)|
@@ -32,7 +32,7 @@
 |**2026-12-21**|**Driving-LRM: 4D Large Reconstruction Model for Driving Scenes**|Junge Zhang et.al.|[2612.35513v1](http://arxiv.org/abs/2612.35513v1)|null|[αX↑6](https://alphaxiv.org/abs/2612.35513)|
 |**2026-12-21**|**RoaDSaVe: A Robust Lane Detection Method Based on Validity Borrowing From Reliable Lines**|Hossein Maghsoumi et.al.|[2612.35290v1](http://arxiv.org/abs/2612.35290v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.35290)|
 |**2026-12-21**|**ConfluxNav: Unifying RL Specialists via On-Policy Distillation for Generalist Embodied Navigation**|Aocheng Luo et.al.|[2612.34907v1](http://arxiv.org/abs/2612.34907v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.34907)|
-|**2026-12-21**|**AutoRSI: Recursive Self-Improvement for End-to-End Autonomous Driving**|Jiwei Yang et.al.|[2612.34776v1](http://arxiv.org/abs/2612.34776v1)|[link](https://github.com/NoctYang/AutoRSI)|[αX↑4](https://alphaxiv.org/abs/2612.34776)|
+|**2026-12-21**|**AutoRSI: Recursive Self-Improvement for End-to-End Autonomous Driving**|Jiwei Yang et.al.|[2612.34776v1](http://arxiv.org/abs/2612.34776v1)|[link](https://github.com/NoctYang/AutoRSI)|[αX↑5](https://alphaxiv.org/abs/2612.34776)|
 |**2026-12-21**|**Benchmarking Multimodal-Language Models for Autonomous Driving in Real-World Conditions**|Daniel Feijoo et.al.|[2612.34399v1](http://arxiv.org/abs/2612.34399v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34399)|
 |**2026-12-21**|**A Recursive Self-Improving Harness for Training-Free Generalist Navigation**|Zeyu Jiang et.al.|[2612.34244v1](http://arxiv.org/abs/2612.34244v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.34244)|
 |**2026-12-21**|**Stable but Wrong: Revisiting Flow Matching Uncertainty in Autonomous Driving**|Zhiguo Zhao et.al.|[2612.34088v1](http://arxiv.org/abs/2612.34088v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.34088)|
