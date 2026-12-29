@@ -4,6 +4,9 @@
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-28**|**Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation**|Yu-Yang Sheng et.al.|[2612.45387v1](http://arxiv.org/abs/2612.45387v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45387)|
+|**2026-12-28**|**ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation**|Yumin Liu et.al.|[2612.45318v1](http://arxiv.org/abs/2612.45318v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45318)|
+|**2026-12-28**|**Comparative Performance Analysis of Classical and AI-Based Launch Adapter Ring Detection for Robotic On-Orbit Servicing**|Kirimamuni Supuni Kaveendya et.al.|[2612.45295v1](http://arxiv.org/abs/2612.45295v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45295)|
 |**2026-12-28**|**ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents**|Yuanbo Yang et.al.|[2612.45193v1](http://arxiv.org/abs/2612.45193v1)|[link](https://github.com/fast-rua/ORA)|[αX↑0](https://alphaxiv.org/abs/2612.45193)|
 |**2026-12-28**|**In-Space Servicer Reinforcement Learning Locomanipulation: Simulation Training and Ground Testing**|Samantha Chapin et.al.|[2612.45080v1](http://arxiv.org/abs/2612.45080v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45080)|
 |**2026-12-28**|**VLMotion: Geometry-Grounded Foundation-Model Planning for Training-Free Robotic Manipulation**|Yichen Liu et.al.|[2612.44968v1](http://arxiv.org/abs/2612.44968v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44968)|
@@ -55,7 +58,7 @@
 |**2026-12-24**|**COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback**|Xing Liu et.al.|[2612.41132v1](http://arxiv.org/abs/2612.41132v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41132)|
 |**2026-12-24**|**SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation**|Wenzhi He et.al.|[2612.40948v1](http://arxiv.org/abs/2612.40948v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.40948)|
 |**2026-12-24**|**DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos**|Haoxuan Xu et.al.|[2612.40788v1](http://arxiv.org/abs/2612.40788v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40788)|
-|**2026-12-24**|**Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback**|Weiyao Zhang et.al.|[2612.40783v1](http://arxiv.org/abs/2612.40783v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40783)|
+|**2026-12-24**|**Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback**|Weiyao Zhang et.al.|[2612.40783v1](http://arxiv.org/abs/2612.40783v1)|null|[🤗👍12](https://huggingface.co/papers/2612.40783) [αX↑0](https://alphaxiv.org/abs/2612.40783)|
 |**2026-12-24**|**R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation**|Yiqi Deng et.al.|[2612.40741v1](http://arxiv.org/abs/2612.40741v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.40741)|
 |**2026-12-24**|**Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation**|Chengcheng Wang et.al.|[2612.40608v1](http://arxiv.org/abs/2612.40608v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40608)|
 |**2026-12-24**|**GRAM: Geometric Relational Action Model for Robotic Manipulation**|Yingji Zhong et.al.|[2612.40603v1](http://arxiv.org/abs/2612.40603v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40603)|

@@ -4,6 +4,9 @@
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-28**|**Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation**|Shangzhe Di et.al.|[2612.45392v1](http://arxiv.org/abs/2612.45392v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45392)|
+|**2026-12-28**|**MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes**|Yufei Jia et.al.|[2612.45358v1](http://arxiv.org/abs/2612.45358v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.45358)|
+|**2026-12-28**|**Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models**|Aniruddha Chattopadhyay et.al.|[2612.45303v1](http://arxiv.org/abs/2612.45303v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45303)|
 |**2026-12-28**|**Gamification Is All You Need**|Bill X. Huang et.al.|[2612.45075v1](http://arxiv.org/abs/2612.45075v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45075)|
 |**2026-12-28**|**The Shipwrecked Sailor's Challenge: 15 Questions that Spatial Mapping Theories Should Support**|Paria Mehrani et.al.|[2612.44923v1](http://arxiv.org/abs/2612.44923v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44923)|
 |**2026-12-28**|**MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents**|Yang Li et.al.|[2612.44851v1](http://arxiv.org/abs/2612.44851v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44851)|
@@ -530,6 +533,7 @@
 |**2026-11-30**|**Which Configuration Can Do the Job? Certified Capability Prediction for Modular Robots That Split and Merge**|Liam Bray et.al.|[2611.41702v1](http://arxiv.org/abs/2611.41702v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.41702)|
 |**2026-11-30**|**Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data**|Randall Balestriero et.al.|[2611.41696v1](http://arxiv.org/abs/2611.41696v1)|[link](https://github.com/galilai-group/platonic-reasoning)|[αX↑444](https://alphaxiv.org/abs/2611.41696)|
 |**2026-11-30**|**Multi-Modal Trajectory Optimization via Training-Free Reverse Diffusion**|Tianyu Liu et.al.|[2611.41370v1](http://arxiv.org/abs/2611.41370v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.41370)|
+|**2026-11-30**|**ForeSay: Reading World-Model Predictions with Language**|Yanshen Xie et.al.|[2611.41120v1](http://arxiv.org/abs/2611.41120v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.41120)|
 |**2026-11-30**|**Evolving Loop Programs: Discovering How Frozen Transformers Should Loop**|Yang Chen et.al.|[2611.41108v1](http://arxiv.org/abs/2611.41108v1)|[link](https://github.com/vibe-hust/elp_code)|[αX↑0](https://alphaxiv.org/abs/2611.41108)|
 |**2026-11-30**|**GOALPOST: Where Does the Planning Gain from Test-Time Adaptation Come From?**|Peng Zou et.al.|[2611.41101v1](http://arxiv.org/abs/2611.41101v1)|null|[αX↑0](https://alphaxiv.org/abs/2611.41101)|
 |**2026-11-30**|**Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model**|Tenghui Wang et.al.|[2611.41056v1](http://arxiv.org/abs/2611.41056v1)|null|[αX↑4](https://alphaxiv.org/abs/2611.41056)|

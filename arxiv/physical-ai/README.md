@@ -4,6 +4,7 @@
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-28**|**$η_0$ -RL Towards General Embodied Intelligence**|OpenETA Team et.al.|[2612.45317v1](http://arxiv.org/abs/2612.45317v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.45317)|
 |**2026-12-28**|**AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control**|AI2 Robotics XLab Team et.al.|[2612.45040v1](http://arxiv.org/abs/2612.45040v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45040)|
 |**2026-12-28**|**Motion Retargeting for Physical AI: The Data Translation Layer from Biological Motion to Robot Skill**|Chengxu Zhou et.al.|[2612.44714v1](http://arxiv.org/abs/2612.44714v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44714)|
 |**2026-12-28**|**RoboFlywheel: Towards a Data-Centric Foundation for Embodied AI**|Bo Zhao et.al.|[2612.44705v1](http://arxiv.org/abs/2612.44705v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44705)|

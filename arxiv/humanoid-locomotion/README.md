@@ -4,6 +4,7 @@
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-28**|**MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes**|Yufei Jia et.al.|[2612.45358v1](http://arxiv.org/abs/2612.45358v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.45358)|
 |**2026-12-28**|**Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion**|Yoonyoung Cho et.al.|[2612.45000v1](http://arxiv.org/abs/2612.45000v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45000)|
 |**2026-12-28**|**PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition**|Yoontae Cho et.al.|[2612.44993v1](http://arxiv.org/abs/2612.44993v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44993)|
 |**2026-12-28**|**HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation**|Puyue Wang et.al.|[2612.44790v1](http://arxiv.org/abs/2612.44790v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44790)|
