@@ -1,9 +1,33 @@
 ## Humanoid & Locomotion
 
-### Updated on 2026.12.28
+### Updated on 2026.12.29
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-28**|**Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion**|Yoonyoung Cho et.al.|[2612.45000v1](http://arxiv.org/abs/2612.45000v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45000)|
+|**2026-12-28**|**PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition**|Yoontae Cho et.al.|[2612.44993v1](http://arxiv.org/abs/2612.44993v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44993)|
+|**2026-12-28**|**HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation**|Puyue Wang et.al.|[2612.44790v1](http://arxiv.org/abs/2612.44790v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44790)|
+|**2026-12-28**|**Motion Retargeting for Physical AI: The Data Translation Layer from Biological Motion to Robot Skill**|Chengxu Zhou et.al.|[2612.44714v1](http://arxiv.org/abs/2612.44714v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44714)|
+|**2026-12-28**|**Autonomous Guiding of Crane-Suspended Loads Using a General-Purpose Mobile Robot during Transport and Placement**|Seongju Jang et.al.|[2612.44533v1](http://arxiv.org/abs/2612.44533v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44533)|
+|**2026-12-28**|**Learning Decision-Aware Forward Dynamics with Path-Conditioned Risk for Humanoid Navigation**|Hanjun Kim et.al.|[2612.44446v1](http://arxiv.org/abs/2612.44446v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44446)|
+|**2026-12-28**|**Hi-AM: Efficient World-Action Modeling for Humanoid Loco-Manipulation**|Zhaowei Lu et.al.|[2612.44425v1](http://arxiv.org/abs/2612.44425v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44425)|
+|**2026-12-28**|**XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation**|Guodong Zhang et.al.|[2612.44350v1](http://arxiv.org/abs/2612.44350v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44350)|
+|**2026-12-28**|**DM1-Flash: Towards Dexterous Intelligence**|Dexmal Team et.al.|[2612.44337v1](http://arxiv.org/abs/2612.44337v1)|[link](https://github.com/dexmal/opendm)|[αX↑0](https://alphaxiv.org/abs/2612.44337)|
+|**2026-12-28**|**Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting**|Juhan Park et.al.|[2612.44305v1](http://arxiv.org/abs/2612.44305v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44305)|
+|**2026-12-28**|**Gamma-Zero ( $γ_0$ ): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation**|Jiakun Zheng et.al.|[2612.44265v1](http://arxiv.org/abs/2612.44265v1)|[link](https://github.com/Gamma-Robot/Gamma-Zero)|[αX↑0](https://alphaxiv.org/abs/2612.44265)|
+|**2026-12-28**|**A Quadrupedal Guide Robot for Multi-Floor Indoor Navigation with Blind and Low-Vision Users**|Davide Plozza et.al.|[2612.44241v1](http://arxiv.org/abs/2612.44241v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44241)|
+|**2026-12-28**|**EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid**|Junhang Wei et.al.|[2612.44148v1](http://arxiv.org/abs/2612.44148v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44148)|
+|**2026-12-28**|**BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence**|Pengyu Mo et.al.|[2612.44088v1](http://arxiv.org/abs/2612.44088v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44088)|
+|**2026-12-27**|**Slope-Aware Resistive Force Theory for Learning Quadruped Locomotion on Loose Granular Slopes**|Ashutosh Mishra et.al.|[2612.43811v1](http://arxiv.org/abs/2612.43811v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.43811)|
+|**2026-12-27**|**Sizing Humanoid Actuators from Constraint Activity in Torque-Conditioned Whole-Body Policies**|Filippo Luca Ferretti et.al.|[2612.43538v1](http://arxiv.org/abs/2612.43538v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.43538)|
+|**2026-12-27**|**The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots**|Huichan Seo et.al.|[2612.43528v1](http://arxiv.org/abs/2612.43528v1)|[link](https://github.com/seochan99/RobotEtiquette)|[αX↑0](https://alphaxiv.org/abs/2612.43528)|
+|**2026-12-27**|**TurnMimic: Preserving Hand Trajectories During Humanoid Turns**|Mingyu Ma et.al.|[2612.43292v1](http://arxiv.org/abs/2612.43292v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.43292)|
+|**2026-12-27**|**Giving LLM Agents a Body: Zero-Shot Whole-Body Operation of Humanoid Robots**|Yan Gong et.al.|[2612.43096v1](http://arxiv.org/abs/2612.43096v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.43096)|
+|**2026-12-26**|**POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation**|Hongming Chen et.al.|[2612.42774v1](http://arxiv.org/abs/2612.42774v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.42774)|
+|**2026-12-26**|**Bringing $π_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation**|Zhenchen Dong et.al.|[2612.42549v1](http://arxiv.org/abs/2612.42549v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.42549)|
+|**2026-12-25**|**AtomBFM: A Humanoid Behavior Foundation Model with Composable and Extensible Control Atoms**|Chao Yang et.al.|[2612.42238v1](http://arxiv.org/abs/2612.42238v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.42238)|
+|**2026-12-25**|**WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids**|Lingjun Zhao et.al.|[2612.41737v1](http://arxiv.org/abs/2612.41737v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41737)|
+|**2026-12-25**|**Swinging Like Tarzan: Learning Coordinated Continuous Bar-Skipping Brachiation for Humanoids**|Yuebo Tan et.al.|[2612.41686v1](http://arxiv.org/abs/2612.41686v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41686)|
 |**2026-12-24**|**PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction**|Wenxuan Ma et.al.|[2612.41247v1](http://arxiv.org/abs/2612.41247v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41247)|
 |**2026-12-24**|**YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations**|Minghua Liu et.al.|[2612.41243v1](http://arxiv.org/abs/2612.41243v1)|[link](https://github.com/ForgeAI-Robotics/YanLing)|[αX↑0](https://alphaxiv.org/abs/2612.41243)|
 |**2026-12-24**|**AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation**|Haoyin Fan et.al.|[2612.41209v1](http://arxiv.org/abs/2612.41209v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41209)|

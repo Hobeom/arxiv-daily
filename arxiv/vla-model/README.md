@@ -1,15 +1,32 @@
 ## Vision Language Action Model
 
-### Updated on 2026.12.28
+### Updated on 2026.12.29
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-28**|**CAPO: Real-World Reinforcement Learning for VLA via Corrective Adjoint Policy Optimization**|Guojin Zhong et.al.|[2612.44465v1](http://arxiv.org/abs/2612.44465v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44465)|
+|**2026-12-28**|**XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation**|Guodong Zhang et.al.|[2612.44350v1](http://arxiv.org/abs/2612.44350v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44350)|
+|**2026-12-28**|**Depth-Only Adaptation of a Pretrained Vision-Language-Action Model via Paired RGB-Depth Images**|Yechan Seo et.al.|[2612.44319v1](http://arxiv.org/abs/2612.44319v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44319)|
+|**2026-12-28**|**Paidex: Dense Interaction Caption is All You Need**|Primotion Team et.al.|[2612.44304v1](http://arxiv.org/abs/2612.44304v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44304)|
+|**2026-12-27**|**PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps**|Dongyoon Hwang et.al.|[2612.43639v1](http://arxiv.org/abs/2612.43639v1)|[link](https://github.com/godnpeter/PointmapVLA-projectpage)|[αX↑0](https://alphaxiv.org/abs/2612.43639)|
+|**2026-12-27**|**FARVLA: A Force-Aligned Real2Sim2Real Pipeline with Residual Reinforcement Learning for Force-Aware VLA Models**|Jiawei Gu et.al.|[2612.43532v1](http://arxiv.org/abs/2612.43532v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.43532)|
+|**2026-12-27**|**From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI**|Zeyu Guo et.al.|[2612.43411v1](http://arxiv.org/abs/2612.43411v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.43411)|
+|**2026-12-27**|**Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games**|Benedikt Schink et.al.|[2612.43281v1](http://arxiv.org/abs/2612.43281v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.43281)|
+|**2026-12-27**|**Giving LLM Agents a Body: Zero-Shot Whole-Body Operation of Humanoid Robots**|Yan Gong et.al.|[2612.43096v1](http://arxiv.org/abs/2612.43096v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.43096)|
+|**2026-12-26**|**MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents**|Hengyu Shi et.al.|[2612.43021v1](http://arxiv.org/abs/2612.43021v1)|[link](https://github.com/HumyuShi/MidRobo)|[αX↑0](https://alphaxiv.org/abs/2612.43021)|
+|**2026-12-26**|**CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object**|Sunny Raj et.al.|[2612.42946v1](http://arxiv.org/abs/2612.42946v1)|[link](https://github.com/sunnyraj10411/CRANE)|[αX↑0](https://alphaxiv.org/abs/2612.42946)|
+|**2026-12-26**|**POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation**|Hongming Chen et.al.|[2612.42774v1](http://arxiv.org/abs/2612.42774v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.42774)|
+|**2026-12-26**|**LIBERO-Lens: Benchmarking Vision-Language-Action Models under Lens Contamination**|Shangquan Sun et.al.|[2612.42555v1](http://arxiv.org/abs/2612.42555v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.42555)|
+|**2026-12-26**|**Bringing $π_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation**|Zhenchen Dong et.al.|[2612.42549v1](http://arxiv.org/abs/2612.42549v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.42549)|
+|**2026-12-26**|**Narua-0: An Agentic-Native Model for Embodied Navigation**|Xiao Liu et.al.|[2612.42510v1](http://arxiv.org/abs/2612.42510v1)|[link](https://github.com/Evoverse-Lab/Narua-0)|[αX↑0](https://alphaxiv.org/abs/2612.42510)|
+|**2026-12-25**|**TrajScale-VLA: Trajectory Aligned Scale Autoregressive Action Generation for Vision-Language-Action Models**|Feihong Zhang et.al.|[2612.42222v1](http://arxiv.org/abs/2612.42222v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.42222)|
+|**2026-12-25**|**Decoupled Counterfactual Action Distillation: Resolving the Debiasing-Manipulation Conflict in Vision-Language-Action Models**|Jinyi Li et.al.|[2612.41990v1](http://arxiv.org/abs/2612.41990v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41990)|
 |**2026-12-24**|**WAM Beats VLA on Most Tasks in a Controlled Comparison**|Ying Wu et.al.|[2612.41454v1](http://arxiv.org/abs/2612.41454v1)|[link](https://github.com/iPPLab/WAM-vs-VLA)|[🤗👍15](https://huggingface.co/papers/2612.41454) [αX↑16](https://alphaxiv.org/abs/2612.41454)|
 |**2026-12-24**|**MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs**|Yifan Chang et.al.|[2612.41128v1](http://arxiv.org/abs/2612.41128v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.41128)|
 |**2026-12-24**|**WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models**|Hankyeol Kim et.al.|[2612.41035v1](http://arxiv.org/abs/2612.41035v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41035)|
 |**2026-12-24**|**$η_0$ : On the Emergence of Robot Use Capabilities in Agentic Models**|Yifei Zhang et.al.|[2612.40976v1](http://arxiv.org/abs/2612.40976v1)|[link](https://github.com/OpenMOSS/OpenETA)|[αX↑2](https://alphaxiv.org/abs/2612.40976)|
 |**2026-12-24**|**SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation**|Wenzhi He et.al.|[2612.40948v1](http://arxiv.org/abs/2612.40948v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.40948)|
-|**2026-12-24**|**ORIGIN-0: Embracing Action-Centric Physical AI Pretraining**|Zikang Zhou et.al.|[2612.40796v1](http://arxiv.org/abs/2612.40796v1)|null|[αX↑9](https://alphaxiv.org/abs/2612.40796)|
+|**2026-12-25**|**ORIGIN-0: Embracing Action-Centric Physical AI Pretraining**|Zikang Zhou et.al.|[2612.40796v2](http://arxiv.org/abs/2612.40796v2)|null|[αX↑9](https://alphaxiv.org/abs/2612.40796)|
 |**2026-12-24**|**GRAM: Geometric Relational Action Model for Robotic Manipulation**|Yingji Zhong et.al.|[2612.40603v1](http://arxiv.org/abs/2612.40603v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40603)|
 |**2026-12-24**|**EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation**|Zhian Su et.al.|[2612.40587v1](http://arxiv.org/abs/2612.40587v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40587)|
 |**2026-12-24**|**SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models**|Bo Yin et.al.|[2612.40558v1](http://arxiv.org/abs/2612.40558v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40558)|

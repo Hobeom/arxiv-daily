@@ -1,12 +1,26 @@
 ## Sim-to-Real
 
-### Updated on 2026.12.28
+### Updated on 2026.12.29
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-28**|**Gamification Is All You Need**|Bill X. Huang et.al.|[2612.45075v1](http://arxiv.org/abs/2612.45075v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45075)|
+|**2026-12-28**|**Physical Gym: Co-designing computation and control for physical systems**|Kairui Feng et.al.|[2612.44726v1](http://arxiv.org/abs/2612.44726v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44726)|
+|**2026-12-28**|**BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence**|Pengyu Mo et.al.|[2612.44088v1](http://arxiv.org/abs/2612.44088v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44088)|
+|**2026-12-24**|**The Laboratory as a World Model: An Agentic Physical AI Platform for Science**|Kaize Wu et.al.|[2612.43759v1](http://arxiv.org/abs/2612.43759v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.43759)|
+|**2026-12-27**|**Next-Gen Car Manufacturing: Optimizing with Deep Reinforcement Learning and Digital Twins**|Timo P. Gros et.al.|[2612.43745v1](http://arxiv.org/abs/2612.43745v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.43745)|
+|**2026-12-27**|**Value Sim-to-Real: Simulation Values for Efficient Real-World RL**|Weijun Dong et.al.|[2612.43279v1](http://arxiv.org/abs/2612.43279v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.43279)|
+|**2026-12-26**|**Coordinated Multi-Arm Action Chunks with Factorized Actors and Joint Critics**|Abderraouf Maoudj et.al.|[2612.42910v1](http://arxiv.org/abs/2612.42910v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.42910)|
+|**2026-12-26**|**FakeVLA: A Probe for Analyzing Visual Representations for Robot Actions**|Yaman Yeşilnur et.al.|[2612.42822v1](http://arxiv.org/abs/2612.42822v1)|[link](https://github.com/romerhomerobotics/FakeVLA)|[αX↑0](https://alphaxiv.org/abs/2612.42822)|
+|**2026-12-26**|**MELT: Multiscale Point Tokens for Zero-Shot Sim-to-Real Pick-and-Place**|Wenjing Qiu et.al.|[2612.42819v1](http://arxiv.org/abs/2612.42819v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.42819)|
+|**2026-12-26**|**Actuator Digital Twins for High-Speed Robot Trajectory Optimization**|Qingyun Chen et.al.|[2612.42644v1](http://arxiv.org/abs/2612.42644v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.42644)|
+|**2026-12-26**|**Physics-Based Actuator Digital Twins for Predicting Joint Motion and Drive Current Across Payloads**|Qingyun Chen et.al.|[2612.42625v1](http://arxiv.org/abs/2612.42625v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.42625)|
+|**2026-12-26**|**RoboTisan: Robotic English-Wheel Forming with Vision-Language Planning and Online Adaptation**|Xiangyu Shi et.al.|[2612.42508v1](http://arxiv.org/abs/2612.42508v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.42508)|
+|**2026-12-25**|**Data-Efficient Sim-to-Real Transfer for Multi-Agent Trajectory Generation in Professional Soccer**|Takayuki Mizuno et.al.|[2612.42244v1](http://arxiv.org/abs/2612.42244v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.42244)|
+|**2026-12-25**|**WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids**|Lingjun Zhao et.al.|[2612.41737v1](http://arxiv.org/abs/2612.41737v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41737)|
 |**2026-12-24**|**AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation**|Haoyin Fan et.al.|[2612.41209v1](http://arxiv.org/abs/2612.41209v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41209)|
 |**2026-12-24**|**COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback**|Xing Liu et.al.|[2612.41132v1](http://arxiv.org/abs/2612.41132v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41132)|
-|**2026-12-24**|**LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning**|Jiankun Zhong et.al.|[2612.40699v1](http://arxiv.org/abs/2612.40699v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.40699)|
+|**2026-12-28**|**LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning**|Jiankun Zhong et.al.|[2612.40699v2](http://arxiv.org/abs/2612.40699v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.40699)|
 |**2026-12-24**|**A Scalable Deep Graph Generative Framework for Digital Twin Networks**|Resul Tugay et.al.|[2612.40400v1](http://arxiv.org/abs/2612.40400v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40400)|
 |**2026-12-23**|**Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion**|Kai Pei et.al.|[2612.40013v1](http://arxiv.org/abs/2612.40013v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40013)|
 |**2026-12-23**|**From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets**|Xinyu Lian et.al.|[2612.39800v1](http://arxiv.org/abs/2612.39800v1)|null|[🤗👍11](https://huggingface.co/papers/2612.39800) [αX↑1](https://alphaxiv.org/abs/2612.39800)|
@@ -30,7 +44,7 @@
 |**2026-12-21**|**CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation**|Yongwei Chen et.al.|[2612.34071v1](http://arxiv.org/abs/2612.34071v1)|[link](https://github.com/cyw-3d/CoSiT)|[🤗👍39](https://huggingface.co/papers/2612.34071) [αX↑2](https://alphaxiv.org/abs/2612.34071)|
 |**2026-12-21**|**Twin-DAgger: Synergizing Digital Twins and Human Corrections for Efficient Robot Manipulation**|Jiahang Li et.al.|[2612.33920v1](http://arxiv.org/abs/2612.33920v1)|null|[αX↑8](https://alphaxiv.org/abs/2612.33920)|
 |**2026-12-20**|**Deformable Fabric State Estimation for Composite Forming via Physics-Informed Data Assimilation**|Joel Janek Dabrowski et.al.|[2612.33648v1](http://arxiv.org/abs/2612.33648v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33648)|
-|**2026-12-20**|**Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation**|Kaifeng Zheng et.al.|[2612.33436v1](http://arxiv.org/abs/2612.33436v1)|[link](https://github.com/SII-LiuLab/Demo2Eval)|[αX↑2](https://alphaxiv.org/abs/2612.33436)|
+|**2026-12-28**|**Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation**|Kaifeng Zheng et.al.|[2612.33436v2](http://arxiv.org/abs/2612.33436v2)|[link](https://github.com/OpenManiHub/Demo2Eval)|[αX↑2](https://alphaxiv.org/abs/2612.33436)|
 |**2026-12-20**|**Certified Exciting Trajectories to Identify the Limbs of a Full-Size Humanoid for Sim-to-Real Imitation**|Constant Roux et.al.|[2612.33252v1](http://arxiv.org/abs/2612.33252v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.33252)|
 |**2026-12-22**|**Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation**|Yu Chan et.al.|[2612.32909v2](http://arxiv.org/abs/2612.32909v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.32909)|
 |**2026-12-19**|**DANCER: Learning Agile Visual Flight through Clutter**|Xin Guan et.al.|[2612.32090v1](http://arxiv.org/abs/2612.32090v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.32090)|
