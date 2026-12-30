@@ -1,9 +1,15 @@
 ## Embodied Navigation & Driving
 
-### Updated on 2026.12.29
+### Updated on 2026.12.30
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-29**|**DriveSys $^2$ : How General-Purpose Agents Share Control with Driving Models**|Zhiliu Liu et.al.|[2612.46665v1](http://arxiv.org/abs/2612.46665v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46665)|
+|**2026-12-29**|**OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving**|Bohan Li et.al.|[2612.46525v1](http://arxiv.org/abs/2612.46525v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46525)|
+|**2026-12-29**|**Event-based Optical Flow Using Spatio-temporal Registration**|Zhichao Li et.al.|[2612.46195v1](http://arxiv.org/abs/2612.46195v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46195)|
+|**2026-12-29**|**SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving**|Xiaoyu Li et.al.|[2612.46121v1](http://arxiv.org/abs/2612.46121v1)|[link](https://github.com/lixiaoyu2000/Simple-AD)|[αX↑0](https://alphaxiv.org/abs/2612.46121)|
+|**2026-12-29**|**Patch2Fly: Aligning Visual Tokens with Action Space for Aerial Vision-Language Navigation**|Yuqi Hu et.al.|[2612.46016v1](http://arxiv.org/abs/2612.46016v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46016)|
+|**2026-12-28**|**Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance**|Amol Harsh et.al.|[2612.45474v1](http://arxiv.org/abs/2612.45474v1)|[link](https://github.com/AmolHarsh/open-world-wm)|[αX↑0](https://alphaxiv.org/abs/2612.45474)|
 |**2026-12-28**|**ST-JEPA: JEPA-Enhanced Temporal Scene-Trajectory Representation Learning for End-to-End Autonomous Driving**|Cheng Chi et.al.|[2612.45081v1](http://arxiv.org/abs/2612.45081v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45081)|
 |**2026-12-28**|**Learning to Drive from the Future, Planning Trajectories in One Forward Pass**|Chengrui Dong et.al.|[2612.45006v1](http://arxiv.org/abs/2612.45006v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45006)|
 |**2026-12-28**|**GeoAct: Queryable Geometric Representations for Autonomous Driving**|Hai Yang et.al.|[2612.44652v1](http://arxiv.org/abs/2612.44652v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44652)|
@@ -23,8 +29,8 @@
 |**2026-12-25**|**FieldDrive: Field-Guided One-Step Trajectory Generation and Reward Optimization for Autonomous Driving**|Yiming Hu et.al.|[2612.41799v1](http://arxiv.org/abs/2612.41799v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.41799)|
 |**2026-12-25**|**Reliability-Aware Temporal Multimodal Fusion of LiDAR and 4D Radar for Adverse-Weather 3D Object Detection**|Weikang Gu et.al.|[2612.41717v1](http://arxiv.org/abs/2612.41717v1)|[link](https://github.com/Odyssey1217/TMF)|[αX↑0](https://alphaxiv.org/abs/2612.41717)|
 |**2026-12-25**|**SHARC-Drive: Hardware-Aware Simulation for Real-Time Autonomous Driving**|Yasin Sonmez et.al.|[2612.41626v1](http://arxiv.org/abs/2612.41626v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.41626)|
-|**2026-12-24**|**Applications of world models in autonomous driving**|Zhengxian Chen et.al.|[2612.40879v1](http://arxiv.org/abs/2612.40879v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.40879)|
-|**2026-12-25**|**ORIGIN-0: Embracing Action-Centric Physical AI Pretraining**|Zikang Zhou et.al.|[2612.40796v2](http://arxiv.org/abs/2612.40796v2)|null|[αX↑9](https://alphaxiv.org/abs/2612.40796)|
+|**2026-12-24**|**Applications of world models in autonomous driving**|Zhengxian Chen et.al.|[2612.40879v1](http://arxiv.org/abs/2612.40879v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.40879)|
+|**2026-12-25**|**ORIGIN-0: Embracing Action-Centric Physical AI Pretraining**|Zikang Zhou et.al.|[2612.40796v2](http://arxiv.org/abs/2612.40796v2)|null|[αX↑14](https://alphaxiv.org/abs/2612.40796)|
 |**2026-12-24**|**Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model**|Jipu Li et.al.|[2612.40652v1](http://arxiv.org/abs/2612.40652v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.40652)|
 |**2026-12-24**|**MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing**|Li Wang et.al.|[2612.40565v1](http://arxiv.org/abs/2612.40565v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.40565)|
 |**2026-12-24**|**Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving**|Xin Li et.al.|[2612.40282v1](http://arxiv.org/abs/2612.40282v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.40282)|
