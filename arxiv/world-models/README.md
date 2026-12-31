@@ -1,10 +1,33 @@
 ## World Models
 
-### Updated on 2026.12.30
+### Updated on 2026.12.31
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
-|**2026-12-29**|**WorldBind: Surfel-Anchored Memory for Persistent World Generation**|Zijie Wu et.al.|[2612.47186v1](http://arxiv.org/abs/2612.47186v1)|[link](https://github.com/TencentARC/WorldBind)|[αX↑0](https://alphaxiv.org/abs/2612.47186)|
+|**2026-12-30**|**QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning**|Thomas Bi et.al.|[2612.49114v1](http://arxiv.org/abs/2612.49114v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.49114)|
+|**2026-12-30**|**Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation**|Chen Gao et.al.|[2612.48815v1](http://arxiv.org/abs/2612.48815v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48815)|
+|**2026-12-30**|**Towards Consistent Joint Visual-Trajectory Prediction for Surgical World Modeling**|Weiliang Huang et.al.|[2612.48805v1](http://arxiv.org/abs/2612.48805v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48805)|
+|**2026-12-30**|**COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy**|Stefano Ferraro et.al.|[2612.48739v1](http://arxiv.org/abs/2612.48739v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48739)|
+|**2026-12-30**|**Toward Faithful Surgical World Models: Co-Evolving State and Video via Bidirectional Coupling**|Junhao Wu et.al.|[2612.48626v1](http://arxiv.org/abs/2612.48626v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48626)|
+|**2026-12-30**|**Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes**|Sida He et.al.|[2612.48625v1](http://arxiv.org/abs/2612.48625v1)|[link](https://github.com/hesd10/HetOpt)|[αX↑0](https://alphaxiv.org/abs/2612.48625)|
+|**2026-12-30**|**Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed**|Shubh Garg et.al.|[2612.48619v1](http://arxiv.org/abs/2612.48619v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48619)|
+|**2026-12-30**|**S $^2$ -JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models**|Zeqiang Zhang et.al.|[2612.48468v1](http://arxiv.org/abs/2612.48468v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48468)|
+|**2026-12-30**|**Successor Targets for Representation Alignment in Decoder-Free World Models**|Zeqiang Zhang et.al.|[2612.48464v1](http://arxiv.org/abs/2612.48464v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48464)|
+|**2026-12-30**|**Look Back, Look Ahead: Learning When to Prepare and Respond in Streaming Video**|Shiyue Zhang et.al.|[2612.48414v1](http://arxiv.org/abs/2612.48414v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48414)|
+|**2026-12-30**|**Principled generative data assimilation through interacting particle sampling**|Zhuo-Ran Liu et.al.|[2612.48399v1](http://arxiv.org/abs/2612.48399v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48399)|
+|**2026-12-30**|**Test-Time Morphology Adaptation for Shared Model-Based Control**|Bingsheng Wei et.al.|[2612.48252v1](http://arxiv.org/abs/2612.48252v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48252)|
+|**2026-12-30**|**CodeDrive: An Agentic Code World Model for Autonomous Driving**|Zengmao Wang et.al.|[2612.48247v1](http://arxiv.org/abs/2612.48247v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48247)|
+|**2026-12-30**|**ESD: Beyond Data and Model Scaling for Embodied Self-Driving**|Zixiang Ren et.al.|[2612.48132v1](http://arxiv.org/abs/2612.48132v1)|[link](https://github.com/COOWAI/ESD)|[αX↑0](https://alphaxiv.org/abs/2612.48132)|
+|**2026-12-30**|**LaGym: Optimizing Autonomous Driving through Closed-Loop Interaction with Latent World Models**|Chengen Xie et.al.|[2612.48061v1](http://arxiv.org/abs/2612.48061v1)|[link](https://github.com/ChengenXie/LaGym)|[αX↑0](https://alphaxiv.org/abs/2612.48061)|
+|**2026-12-30**|**Rethinking 4D Occupancy Forecasting as Structured Scene Evolution**|Guangfa Wang et.al.|[2612.47956v1](http://arxiv.org/abs/2612.47956v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47956)|
+|**2026-12-30**|**HighVisc-GS: Physics-Aware Simulation of Highly Viscous Materials with 3D Gaussian Splatting**|Yidan Fan et.al.|[2612.47900v1](http://arxiv.org/abs/2612.47900v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47900)|
+|**2026-12-30**|**Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation**|Jingsheng Shi et.al.|[2612.47654v1](http://arxiv.org/abs/2612.47654v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47654)|
+|**2026-12-30**|**Learning the dynamics of clinical trajectories during hospitalization**|The LYNIC Project Team et.al.|[2612.47620v1](http://arxiv.org/abs/2612.47620v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47620)|
+|**2026-12-30**|**SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models**|Guojie Wang et.al.|[2612.47561v1](http://arxiv.org/abs/2612.47561v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47561)|
+|**2026-12-29**|**Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO**|Bojun Long et.al.|[2612.47436v1](http://arxiv.org/abs/2612.47436v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47436)|
+|**2026-12-29**|**Outcome Testing and Grounding for Action-Conditioned Video World Models**|Sajib Acharjee Dip et.al.|[2612.47408v1](http://arxiv.org/abs/2612.47408v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47408)|
+|**2026-12-29**|**G-Inverse: Generative Neural Inverse Dynamics for Deformable Objects**|Qiuyi Ding et.al.|[2612.47370v1](http://arxiv.org/abs/2612.47370v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47370)|
+|**2026-12-30**|**WorldBind: Surfel-Anchored Memory for Persistent World Generation**|Zijie Wu et.al.|[2612.47186v2](http://arxiv.org/abs/2612.47186v2)|[link](https://github.com/TencentARC/WorldBind)|[αX↑0](https://alphaxiv.org/abs/2612.47186)|
 |**2026-12-29**|**PixelWorld: Physically Consistent Video Generation with Pixel Programming**|Siyuan Ma et.al.|[2612.47147v1](http://arxiv.org/abs/2612.47147v1)|[link](https://github.com/Sphere-AI-Lab/PixelWorld)|[αX↑0](https://alphaxiv.org/abs/2612.47147)|
 |**2026-12-29**|**PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State**|Haowen Sun et.al.|[2612.47118v1](http://arxiv.org/abs/2612.47118v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47118)|
 |**2026-12-29**|**MixWorld: Sim-and-Real Co-Training for Robotic World Models**|Lei Huang et.al.|[2612.47093v1](http://arxiv.org/abs/2612.47093v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47093)|
@@ -27,7 +50,7 @@
 |**2026-12-28**|**Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance**|Amol Harsh et.al.|[2612.45474v1](http://arxiv.org/abs/2612.45474v1)|[link](https://github.com/AmolHarsh/open-world-wm)|[αX↑0](https://alphaxiv.org/abs/2612.45474)|
 |**2026-12-28**|**GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction**|Dianyi Wang et.al.|[2612.45408v1](http://arxiv.org/abs/2612.45408v1)|[link](https://github.com/OpenGWM/GWM-Elysium)|[🤗👍80](https://huggingface.co/papers/2612.45408) [αX↑1](https://alphaxiv.org/abs/2612.45408)|
 |**2026-12-28**|**Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation**|Shangzhe Di et.al.|[2612.45392v1](http://arxiv.org/abs/2612.45392v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45392)|
-|**2026-12-29**|**MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes**|Yufei Jia et.al.|[2612.45358v2](http://arxiv.org/abs/2612.45358v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.45358)|
+|**2026-12-29**|**MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes**|Yufei Jia et.al.|[2612.45358v2](http://arxiv.org/abs/2612.45358v2)|null|[αX↑7](https://alphaxiv.org/abs/2612.45358)|
 |**2026-12-28**|**Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models**|Aniruddha Chattopadhyay et.al.|[2612.45303v1](http://arxiv.org/abs/2612.45303v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45303)|
 |**2026-12-28**|**Gamification Is All You Need**|Bill X. Huang et.al.|[2612.45075v1](http://arxiv.org/abs/2612.45075v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.45075)|
 |**2026-12-28**|**The Shipwrecked Sailor's Challenge: 15 Questions that Spatial Mapping Theories Should Support**|Paria Mehrani et.al.|[2612.44923v1](http://arxiv.org/abs/2612.44923v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44923)|
@@ -45,6 +68,7 @@
 |**2026-12-27**|**Ananke-WorldModel via Contractive 4D Lorentz Dynamics**|Zhongping Ji et.al.|[2612.43483v1](http://arxiv.org/abs/2612.43483v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.43483)|
 |**2026-12-27**|**Sci-Universe: Scaling Verifiable Scientific Environments via Trajectory Rewinding**|Yuxuan Cai et.al.|[2612.43389v1](http://arxiv.org/abs/2612.43389v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.43389)|
 |**2026-12-27**|**DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling**|Yibiao Hu et.al.|[2612.43260v1](http://arxiv.org/abs/2612.43260v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.43260)|
+|**2026-12-24**|**Perceive, Remember, Respond: Towards Interactive Streaming Video Generation**|Haoran Jia et.al.|[2612.43209v1](http://arxiv.org/abs/2612.43209v1)|[link](https://github.com/haoran-jia/Awesome-Interactive-Streaming-Video-Generation)|[αX↑0](https://alphaxiv.org/abs/2612.43209)|
 |**2026-12-26**|**RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves**|Yunbei Zhang et.al.|[2612.43061v1](http://arxiv.org/abs/2612.43061v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.43061)|
 |**2026-12-26**|**PhyStory Technical Report: Persistent Chronological Memory and Real-Time Egocentric World Modeling**|Yijie Xu et.al.|[2612.42818v1](http://arxiv.org/abs/2612.42818v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.42818)|
 |**2026-12-26**|**POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation**|Hongming Chen et.al.|[2612.42774v1](http://arxiv.org/abs/2612.42774v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.42774)|

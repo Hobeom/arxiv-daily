@@ -1,9 +1,16 @@
 ## Sim-to-Real
 
-### Updated on 2026.12.30
+### Updated on 2026.12.31
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-30**|**DS-TFCNet: style-invariant temporal reasoning under domain shift**|Jose E. Lorenzo et.al.|[2612.48380v1](http://arxiv.org/abs/2612.48380v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48380)|
+|**2026-12-30**|**Seeing Is Not Believing: Object Permanence for Online Zero-Shot 3D Segmentation in a Changing World**|Yuanyang Zhang et.al.|[2612.47963v1](http://arxiv.org/abs/2612.47963v1)|[link](https://github.com/zhangyuanyang21/IDEM-3DIS)|[αX↑0](https://alphaxiv.org/abs/2612.47963)|
+|**2026-12-30**|**RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks**|Dooyeol Koh et.al.|[2612.47917v1](http://arxiv.org/abs/2612.47917v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47917)|
+|**2026-12-30**|**MoSt-GS: Physics-Based Monocular Reconstruction of Motion and Internal Stress with Gaussian Splatting**|Chao He et.al.|[2612.47768v1](http://arxiv.org/abs/2612.47768v1)|[link](https://github.com/ScanArk-AI/MoSt-GS)|[αX↑0](https://alphaxiv.org/abs/2612.47768)|
+|**2026-12-30**|**A Modular and Auditable Policy-to-Controller Contract for Learned Residual Motion on Industry Robot**|Yichen Jiang et.al.|[2612.47760v1](http://arxiv.org/abs/2612.47760v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47760)|
+|**2026-12-30**|**Where There's a Preference, There's a Way: Embodiment-Aware, Language-Guided Off-Road Planning**|Pranay Meshram et.al.|[2612.47557v1](http://arxiv.org/abs/2612.47557v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47557)|
+|**2026-12-29**|**Photorealism Is Overrated: Cheap 2.5D Synthesis Matches Path-Traced Rendering for SKU Recognition from Thumbnails**|Balakumaran Nandagopal et.al.|[2612.47361v1](http://arxiv.org/abs/2612.47361v1)|[link](https://github.com/snap2insight/sku-render-bench)|[αX↑0](https://alphaxiv.org/abs/2612.47361)|
 |**2026-12-29**|**MixWorld: Sim-and-Real Co-Training for Robotic World Models**|Lei Huang et.al.|[2612.47093v1](http://arxiv.org/abs/2612.47093v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47093)|
 |**2026-12-28**|**First-order propagation of subspace-induced uncertainty in parameter estimation using stochastic reduced-order models for linear steady and transient problems**|Hyeonbin Moon et.al.|[2612.46962v1](http://arxiv.org/abs/2612.46962v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46962)|
 |**2026-12-29**|**Code-Guided Policy Learning**|Yaoyutong Shen et.al.|[2612.46251v1](http://arxiv.org/abs/2612.46251v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46251)|
@@ -13,7 +20,7 @@
 |**2026-12-28**|**Agentic Interactive Real-to-Sim for Robotic Manipulation**|Jiaxin Yang et.al.|[2612.45572v1](http://arxiv.org/abs/2612.45572v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45572)|
 |**2026-12-28**|**An Interactive Self-driving Laboratory for Robot Component Discovery: Fingertip Design as a Case Study**|Johannes Ringwald et.al.|[2612.45486v1](http://arxiv.org/abs/2612.45486v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45486)|
 |**2026-12-28**|**Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin**|Simon Cowling et.al.|[2612.45470v1](http://arxiv.org/abs/2612.45470v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45470)|
-|**2026-12-28**|**Gamification Is All You Need**|Bill X. Huang et.al.|[2612.45075v1](http://arxiv.org/abs/2612.45075v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.45075)|
+|**2026-12-30**|**Gamification Is All You Need**|Bill X. Huang et.al.|[2612.45075v2](http://arxiv.org/abs/2612.45075v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.45075)|
 |**2026-12-28**|**Physical Gym: Co-designing computation and control for physical systems**|Kairui Feng et.al.|[2612.44726v1](http://arxiv.org/abs/2612.44726v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44726)|
 |**2026-12-28**|**BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence**|Pengyu Mo et.al.|[2612.44088v1](http://arxiv.org/abs/2612.44088v1)|null|[αX↑7](https://alphaxiv.org/abs/2612.44088)|
 |**2026-12-24**|**The Laboratory as a World Model: An Agentic Physical AI Platform for Science**|Kaize Wu et.al.|[2612.43759v1](http://arxiv.org/abs/2612.43759v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.43759)|

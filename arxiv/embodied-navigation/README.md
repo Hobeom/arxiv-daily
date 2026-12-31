@@ -1,11 +1,19 @@
 ## Embodied Navigation & Driving
 
-### Updated on 2026.12.30
+### Updated on 2026.12.31
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-30**|**CodeDrive: An Agentic Code World Model for Autonomous Driving**|Zengmao Wang et.al.|[2612.48247v1](http://arxiv.org/abs/2612.48247v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48247)|
+|**2026-12-30**|**GraphWorld: Motion-Attributed Relational Graphs for 4D Occupancy Forecasting**|Guangfa Wang et.al.|[2612.48192v1](http://arxiv.org/abs/2612.48192v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48192)|
+|**2026-12-30**|**ESD: Beyond Data and Model Scaling for Embodied Self-Driving**|Zixiang Ren et.al.|[2612.48132v1](http://arxiv.org/abs/2612.48132v1)|[link](https://github.com/COOWAI/ESD)|[αX↑0](https://alphaxiv.org/abs/2612.48132)|
+|**2026-12-30**|**LaGym: Optimizing Autonomous Driving through Closed-Loop Interaction with Latent World Models**|Chengen Xie et.al.|[2612.48061v1](http://arxiv.org/abs/2612.48061v1)|[link](https://github.com/ChengenXie/LaGym)|[αX↑0](https://alphaxiv.org/abs/2612.48061)|
+|**2026-12-30**|**RG-VLN: Benchmarking Underspecified Request Grounding in Vision-Language Navigation**|Jiaru Zhong et.al.|[2612.47997v1](http://arxiv.org/abs/2612.47997v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47997)|
+|**2026-12-30**|**StreetWorld: A Photorealistic Closed-Loop Simulator for Benchmarking Autonomous Driving**|Lvchang Fu et.al.|[2612.47804v1](http://arxiv.org/abs/2612.47804v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47804)|
+|**2026-12-30**|**RVWNet: Range-View Wavelet Networks for LiDAR Semantic Segmentation**|Guoping Wang et.al.|[2612.47798v1](http://arxiv.org/abs/2612.47798v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47798)|
+|**2026-12-30**|**Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback**|Raahim Arbaz et.al.|[2612.47764v1](http://arxiv.org/abs/2612.47764v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47764)|
 |**2026-12-29**|**DriveSys $^2$ : How General-Purpose Agents Share Control with Driving Models**|Zhiliu Liu et.al.|[2612.46665v1](http://arxiv.org/abs/2612.46665v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46665)|
-|**2026-12-29**|**OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving**|Bohan Li et.al.|[2612.46525v1](http://arxiv.org/abs/2612.46525v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46525)|
+|**2026-12-30**|**OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving**|Bohan Li et.al.|[2612.46525v2](http://arxiv.org/abs/2612.46525v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.46525)|
 |**2026-12-29**|**Event-based Optical Flow Using Spatio-temporal Registration**|Zhichao Li et.al.|[2612.46195v1](http://arxiv.org/abs/2612.46195v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46195)|
 |**2026-12-29**|**SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving**|Xiaoyu Li et.al.|[2612.46121v1](http://arxiv.org/abs/2612.46121v1)|[link](https://github.com/lixiaoyu2000/Simple-AD)|[αX↑0](https://alphaxiv.org/abs/2612.46121)|
 |**2026-12-29**|**Patch2Fly: Aligning Visual Tokens with Action Space for Aerial Vision-Language Navigation**|Yuqi Hu et.al.|[2612.46016v1](http://arxiv.org/abs/2612.46016v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46016)|
@@ -47,7 +55,7 @@
 |**2026-12-22**|**CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication**|Bo Wu et.al.|[2612.37560v1](http://arxiv.org/abs/2612.37560v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.37560)|
 |**2026-12-22**|**Multimodal Unstructured Drive (MUDrive)**|Tim Ross et.al.|[2612.37446v1](http://arxiv.org/abs/2612.37446v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.37446)|
 |**2026-12-22**|**Multi-BF: Multi-candidate Beyond-View Vectorized Map Generation**|Clara Gomez et.al.|[2612.37314v1](http://arxiv.org/abs/2612.37314v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37314)|
-|**2026-12-22**|**Situating Memory for Embodied Navigation**|Zhaocheng Li et.al.|[2612.37020v1](http://arxiv.org/abs/2612.37020v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.37020)|
+|**2026-12-30**|**Situating Memory for Embodied Navigation**|Zhaocheng Li et.al.|[2612.37020v2](http://arxiv.org/abs/2612.37020v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.37020)|
 |**2026-12-22**|**DARS: Risk-Calibrated Trajectory Switching for Frozen Scorers in End-to-End Autonomous Driving**|Xinyu Wang et.al.|[2612.36469v1](http://arxiv.org/abs/2612.36469v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36469)|
 |**2026-12-22**|**Geo-Omni: Global Context-Awareness for Geometrically Consistent Omnidirectional Stereo Matching**|Yuzhou Wang et.al.|[2612.36254v1](http://arxiv.org/abs/2612.36254v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36254)|
 |**2026-12-22**|**SkyWard: Learning Visual Lookahead Risk When Local Geometry Fails in UAV-VLN**|Xiaoyu Zhai et.al.|[2612.36200v1](http://arxiv.org/abs/2612.36200v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.36200)|

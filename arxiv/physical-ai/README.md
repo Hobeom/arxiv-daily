@@ -1,21 +1,29 @@
 ## Physical AI
 
-### Updated on 2026.12.30
+### Updated on 2026.12.31
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
-|**2026-12-29**|**Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI**|Hiroki Ishizuka et.al.|[2612.46877v1](http://arxiv.org/abs/2612.46877v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46877)|
+|**2026-12-30**|**Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation**|Liwei Zhu et.al.|[2612.49133v1](http://arxiv.org/abs/2612.49133v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.49133)|
+|**2026-12-30**|**SPINE: A 3D-Stacked, Private Near-Memory Architecture for On-Robot Multi-Rate VLA Inference**|Weikai Xu et.al.|[2612.48608v1](http://arxiv.org/abs/2612.48608v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48608)|
+|**2026-12-30**|**When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models**|Xiyue Xu et.al.|[2612.48454v1](http://arxiv.org/abs/2612.48454v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48454)|
+|**2026-12-30**|**AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI**|Rongkang Chen et.al.|[2612.48312v1](http://arxiv.org/abs/2612.48312v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.48312)|
+|**2026-12-30**|**HyPhAICC v1.0: A Hybrid Physics-AI approach for probability fields advection, application to cloud cover nowcasting**|Rachid El Montassir et.al.|[2612.48250v1](http://arxiv.org/abs/2612.48250v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48250)|
+|**2026-12-30**|**TetrisDog XR: Evidence-Based Human Supervision for Physical AI and Embodied Robots**|Zoe Li et.al.|[2612.48208v1](http://arxiv.org/abs/2612.48208v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48208)|
+|**2026-12-30**|**Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback**|Raahim Arbaz et.al.|[2612.47764v1](http://arxiv.org/abs/2612.47764v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47764)|
+|**2026-12-29**|**Zero-shot Puncture Detection for Soft Robots with a Single IMU**|Tejonidhi R. Deshpande et.al.|[2612.47452v1](http://arxiv.org/abs/2612.47452v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47452)|
+|**2026-12-30**|**Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI**|Hiroki Ishizuka et.al.|[2612.46877v2](http://arxiv.org/abs/2612.46877v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.46877)|
 |**2026-12-29**|**BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications**|Dahui Gao et.al.|[2612.46224v1](http://arxiv.org/abs/2612.46224v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.46224)|
 |**2026-12-29**|**HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes**|Zhuowen Yin et.al.|[2612.46049v1](http://arxiv.org/abs/2612.46049v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46049)|
 |**2026-12-29**|**One Action Protocol for All Robots**|Fengxiaoxiao Li et.al.|[2612.45982v1](http://arxiv.org/abs/2612.45982v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45982)|
 |**2026-12-29**|**ActRehearse: Training-Free Robot Manipulation Video Generation via Simulated Action Replay**|Yilu Sun et.al.|[2612.45857v1](http://arxiv.org/abs/2612.45857v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45857)|
 |**2026-12-29**|**Capacity Limits of Embodied Communication via Coherent Sensing**|Runxin Zhang et.al.|[2612.45809v1](http://arxiv.org/abs/2612.45809v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45809)|
-|**2026-12-28**|**$η_0$ -RL Towards General Embodied Intelligence**|OpenETA Team et.al.|[2612.45317v1](http://arxiv.org/abs/2612.45317v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.45317)|
+|**2026-12-28**|**$η_0$ -RL Towards General Embodied Intelligence**|OpenETA Team et.al.|[2612.45317v1](http://arxiv.org/abs/2612.45317v1)|null|[αX↑7](https://alphaxiv.org/abs/2612.45317)|
 |**2026-12-28**|**AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control**|AI2 Robotics XLab Team et.al.|[2612.45040v1](http://arxiv.org/abs/2612.45040v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.45040)|
 |**2026-12-28**|**Motion Retargeting for Physical AI: The Data Translation Layer from Biological Motion to Robot Skill**|Chengxu Zhou et.al.|[2612.44714v1](http://arxiv.org/abs/2612.44714v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44714)|
 |**2026-12-28**|**RoboFlywheel: Towards a Data-Centric Foundation for Embodied AI**|Bo Zhao et.al.|[2612.44705v1](http://arxiv.org/abs/2612.44705v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44705)|
-|**2026-12-28**|**Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence**|Genmo Team et.al.|[2612.44398v1](http://arxiv.org/abs/2612.44398v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.44398)|
-|**2026-12-28**|**DM1-Flash: Towards Dexterous Intelligence**|Dexmal Team et.al.|[2612.44337v1](http://arxiv.org/abs/2612.44337v1)|[link](https://github.com/dexmal/opendm)|[αX↑1](https://alphaxiv.org/abs/2612.44337)|
+|**2026-12-30**|**Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence**|Genmo Team et.al.|[2612.44398v2](http://arxiv.org/abs/2612.44398v2)|null|[αX↑2](https://alphaxiv.org/abs/2612.44398)|
+|**2026-12-30**|**DM1-Flash: Towards Dexterous Intelligence**|Dexmal Team et.al.|[2612.44337v2](http://arxiv.org/abs/2612.44337v2)|[link](https://github.com/dexmal/opendm)|[αX↑1](https://alphaxiv.org/abs/2612.44337)|
 |**2026-12-27**|**Connected Physical AI Systems: Why Robots at Scale Need Beyond 6G Wireless**|Haris Gacanin et.al.|[2612.43990v1](http://arxiv.org/abs/2612.43990v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.43990)|
 |**2026-12-27**|**REGAIN: Understanding Failure Handling in Robot Foundation Models**|Jiajun Liu et.al.|[2612.43849v1](http://arxiv.org/abs/2612.43849v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.43849)|
 |**2026-12-24**|**The Laboratory as a World Model: An Agentic Physical AI Platform for Science**|Kaize Wu et.al.|[2612.43759v1](http://arxiv.org/abs/2612.43759v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.43759)|
