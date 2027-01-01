@@ -1,14 +1,25 @@
 ## Humanoid & Locomotion
 
-### Updated on 2026.12.31
+### Updated on 2027.01.01
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-31**|**CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation**|Ruturaj S. Sambhus et.al.|[2612.51062v1](http://arxiv.org/abs/2612.51062v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.51062)|
+|**2026-12-31**|**AutoStriking: Agile and Autonomous Robot Tennis with Onboard Perception**|Pengfei Guo et.al.|[2612.50881v1](http://arxiv.org/abs/2612.50881v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50881)|
+|**2026-12-31**|**SafeRuna: A Benchmark for Safe Robot Motion Execution under Dynamic Human Intrusions**|Sen Peng et.al.|[2612.50642v1](http://arxiv.org/abs/2612.50642v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50642)|
+|**2026-12-31**|**Where to Touch to Grasp a Partially Occluded Part: Touching Where the Grasp Success Probability Rises Most**|Naoshi Nishihashi et.al.|[2612.50477v1](http://arxiv.org/abs/2612.50477v1)|[link](https://github.com/Nishina-N/Physics-Informed-Touch-Selection)|[αX↑0](https://alphaxiv.org/abs/2612.50477)|
+|**2026-12-31**|**Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots**|Yuzhe Gu et.al.|[2612.50307v1](http://arxiv.org/abs/2612.50307v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.50307)|
+|**2026-12-31**|**ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies**|Jianyu Chen et.al.|[2612.50263v1](http://arxiv.org/abs/2612.50263v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50263)|
+|**2026-12-31**|**KalmanAgent: Prediction and Update for Autonomous Dynamic Robotic Manipulation**|Qijin Song et.al.|[2612.50234v1](http://arxiv.org/abs/2612.50234v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50234)|
+|**2026-12-31**|**Beyond Task Routing: Conditional Feasible Motion Families for Humanoid Locomotion**|Xiaoyu Xu et.al.|[2612.50214v1](http://arxiv.org/abs/2612.50214v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50214)|
+|**2026-12-31**|**EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers**|Siyuan Fan et.al.|[2612.50194v1](http://arxiv.org/abs/2612.50194v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50194)|
+|**2026-12-31**|**StickRUA: From Mind to Humanoid Motion with Stick Figures**|Liang Qin et.al.|[2612.50021v1](http://arxiv.org/abs/2612.50021v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50021)|
+|**2026-12-31**|**DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions**|Haecheol Park et.al.|[2612.49972v1](http://arxiv.org/abs/2612.49972v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.49972)|
 |**2026-12-30**|**AnthroVLA: Towards Human-Like Whole-Body Intelligence**|Xuchuan Chen et.al.|[2612.49157v1](http://arxiv.org/abs/2612.49157v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.49157)|
 |**2026-12-30**|**Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation**|Liwei Zhu et.al.|[2612.49133v1](http://arxiv.org/abs/2612.49133v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.49133)|
 |**2026-12-30**|**QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning**|Thomas Bi et.al.|[2612.49114v1](http://arxiv.org/abs/2612.49114v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.49114)|
 |**2026-12-30**|**More is different: Asymmetric kinematics unlocks scaling law of agile multi-legged locomotion**|Jackson Habala et.al.|[2612.48841v1](http://arxiv.org/abs/2612.48841v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48841)|
-|**2026-12-30**|**Test-Time Morphology Adaptation for Shared Model-Based Control**|Bingsheng Wei et.al.|[2612.48252v1](http://arxiv.org/abs/2612.48252v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48252)|
+|**2026-12-31**|**Test-Time Morphology Adaptation for Shared Model-Based Control**|Bingsheng Wei et.al.|[2612.48252v2](http://arxiv.org/abs/2612.48252v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.48252)|
 |**2026-12-30**|**Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation**|Jingsheng Shi et.al.|[2612.47654v1](http://arxiv.org/abs/2612.47654v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47654)|
 |**2026-12-30**|**Signal-MPC: Entropy-Constrained Sampling MPC via Natural Gradients**|Jianghan Zhang et.al.|[2612.47591v1](http://arxiv.org/abs/2612.47591v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47591)|
 |**2026-12-30**|**Where There's a Preference, There's a Way: Embodiment-Aware, Language-Guided Off-Road Planning**|Pranay Meshram et.al.|[2612.47557v1](http://arxiv.org/abs/2612.47557v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47557)|
@@ -25,7 +36,7 @@
 |**2026-12-29**|**SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents**|Dongze He et.al.|[2612.45878v1](http://arxiv.org/abs/2612.45878v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45878)|
 |**2026-12-29**|**Which Parts of a Dance Must Change? Event-Preserving Whole-Body Control for Humanoid Dancing**|Zheng Pan et.al.|[2612.45721v1](http://arxiv.org/abs/2612.45721v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45721)|
 |**2026-12-28**|**FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL**|Zhanxiang Cao et.al.|[2612.45543v1](http://arxiv.org/abs/2612.45543v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.45543)|
-|**2026-12-29**|**MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes**|Yufei Jia et.al.|[2612.45358v2](http://arxiv.org/abs/2612.45358v2)|null|[αX↑7](https://alphaxiv.org/abs/2612.45358)|
+|**2026-12-29**|**MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes**|Yufei Jia et.al.|[2612.45358v2](http://arxiv.org/abs/2612.45358v2)|null|[αX↑8](https://alphaxiv.org/abs/2612.45358)|
 |**2026-12-28**|**Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion**|Yoonyoung Cho et.al.|[2612.45000v1](http://arxiv.org/abs/2612.45000v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.45000)|
 |**2026-12-28**|**PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition**|Yoontae Cho et.al.|[2612.44993v1](http://arxiv.org/abs/2612.44993v1)|null|[αX↑4](https://alphaxiv.org/abs/2612.44993)|
 |**2026-12-30**|**HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation**|Puyue Wang et.al.|[2612.44790v2](http://arxiv.org/abs/2612.44790v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.44790)|
@@ -983,6 +994,8 @@
 |**2026-10-08**|**PhysMoDPO: Physically-Plausible Humanoid Motion with Preference Optimization**|Yangsong Zhang et.al.|[2603.13228v3](http://arxiv.org/abs/2603.13228v3)|[link](https://github.com/Mael-zys/PhysMoDPO)|[αX↑28](https://alphaxiv.org/abs/2603.13228)|
 |**2026-03-13**|**Learning Athletic Humanoid Tennis Skills from Imperfect Human Motion Data**|Zhikai Zhang et.al.|[2603.12686v1](http://arxiv.org/abs/2603.12686v1)|[link](https://github.com/GalaxyGeneralRobotics/LATENT)|[αX↑51](https://alphaxiv.org/abs/2603.12686)|
 |**2026-03-13**|**HumDex: Humanoid Dexterous Manipulation Made Easy**|Liang Heng et.al.|[2603.12260v2](http://arxiv.org/abs/2603.12260v2)|[link](https://github.com/physical-superintelligence-lab/humdex)|[αX↑29](https://alphaxiv.org/abs/2603.12260)|
+|**2026-03-12**|**SPARK: Skeleton-Parameter Aligned Retargeting on Humanoid Robots with Kinodynamic Trajectory Optimization**|Hanwen Wang et.al.|[2603.11480v1](http://arxiv.org/abs/2603.11480v1)|null|[αX↑12](https://alphaxiv.org/abs/2603.11480)|
+|**2026-07-30**|**Kinodynamic Motion Retargeting for Humanoid Locomotion via Multi-Contact Whole-Body Trajectory Optimization**|Xiaoyu Zhang et.al.|[2603.09956v2](http://arxiv.org/abs/2603.09956v2)|null|[αX↑17](https://alphaxiv.org/abs/2603.09956)|
 |**2026-06-24**|**ZeroWBC: Learning Natural Whole-Body Humanoid Interaction from Human Egocentric Data**|Haoran Yang et.al.|[2603.09170v3](http://arxiv.org/abs/2603.09170v3)|null|[αX↑31](https://alphaxiv.org/abs/2603.09170)|
 |**2026-03-09**|**TeamHOI: Learning a Unified Policy for Cooperative Human-Object Interactions with Any Team Size**|Stefan Lionar et.al.|[2603.07988v1](http://arxiv.org/abs/2603.07988v1)|[link](https://github.com/sail-sg/TeamHOI)|[🤗👍2](https://huggingface.co/papers/2603.07988) [αX↑27](https://alphaxiv.org/abs/2603.07988)|
 |**2026-04-16**|**cuRoboV2: Dynamics-Aware Motion Generation with Depth-Fused Distance Fields for High-DoF Robots**|Balakumar Sundaralingam et.al.|[2603.05493v2](http://arxiv.org/abs/2603.05493v2)|[link](https://github.com/NVlabs/curobo)|[αX↑25](https://alphaxiv.org/abs/2603.05493)|

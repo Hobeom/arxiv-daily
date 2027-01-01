@@ -1,13 +1,21 @@
 ## Embodied Navigation & Driving
 
-### Updated on 2026.12.31
+### Updated on 2027.01.01
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-31**|**PHAME: Polar Hierarchical Adaptive Multi-task Encoder for Joint 3D Detection and Occupancy Prediction**|Yong Du et.al.|[2612.50817v1](http://arxiv.org/abs/2612.50817v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50817)|
+|**2026-12-31**|**PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies**|Yuhao Wei et.al.|[2612.50734v1](http://arxiv.org/abs/2612.50734v1)|[link](https://github.com/wyh-autonomy/PolarFlow)|[αX↑0](https://alphaxiv.org/abs/2612.50734)|
+|**2026-12-31**|**SnakeVLA: A Vision-Language-Action Model for Snake Robots**|Yongdong Wang et.al.|[2612.50583v1](http://arxiv.org/abs/2612.50583v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50583)|
+|**2026-12-31**|**Real-Time Minimal Risk Maneuver Planning for Autonomous Driving on Embedded Hardware**|Korbinian Moller et.al.|[2612.50522v1](http://arxiv.org/abs/2612.50522v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50522)|
+|**2026-12-31**|**ZYT-MoBoT-0.5: A Generalist Robot Mobility System**|ZYT AI Team et.al.|[2612.50262v1](http://arxiv.org/abs/2612.50262v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50262)|
+|**2026-12-31**|**STGSD: Street Gaussians with DIFIX for High-Quality Novel View Synthesis**|Wenhao Chen et.al.|[2612.50024v1](http://arxiv.org/abs/2612.50024v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50024)|
+|**2026-12-31**|**Driving Through Wildfire Smoke: Closed-Loop Benchmarking and Failure Diagnosis of Vision-Language-Action Models for Autonomous Driving**|Parthib Roy et.al.|[2612.49912v1](http://arxiv.org/abs/2612.49912v1)|[link](https://github.com/Mi3-Lab/driving-through-weather)|[αX↑0](https://alphaxiv.org/abs/2612.49912)|
+|**2026-12-31**|**DriveOPD: Multi-Teacher On-Policy Distillation for Closed-Loop Autonomous Driving**|Yubing Gao et.al.|[2612.49845v1](http://arxiv.org/abs/2612.49845v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.49845)|
 |**2026-12-30**|**CodeDrive: An Agentic Code World Model for Autonomous Driving**|Zengmao Wang et.al.|[2612.48247v1](http://arxiv.org/abs/2612.48247v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48247)|
 |**2026-12-30**|**GraphWorld: Motion-Attributed Relational Graphs for 4D Occupancy Forecasting**|Guangfa Wang et.al.|[2612.48192v1](http://arxiv.org/abs/2612.48192v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48192)|
 |**2026-12-30**|**ESD: Beyond Data and Model Scaling for Embodied Self-Driving**|Zixiang Ren et.al.|[2612.48132v1](http://arxiv.org/abs/2612.48132v1)|[link](https://github.com/COOWAI/ESD)|[αX↑0](https://alphaxiv.org/abs/2612.48132)|
-|**2026-12-30**|**LaGym: Optimizing Autonomous Driving through Closed-Loop Interaction with Latent World Models**|Chengen Xie et.al.|[2612.48061v1](http://arxiv.org/abs/2612.48061v1)|[link](https://github.com/ChengenXie/LaGym)|[αX↑0](https://alphaxiv.org/abs/2612.48061)|
+|**2026-12-31**|**LaGym: Optimizing Autonomous Driving through Closed-Loop Interaction with Latent World Models**|Chengen Xie et.al.|[2612.48061v2](http://arxiv.org/abs/2612.48061v2)|[link](https://github.com/OpenDriveLab/LaGym)|[αX↑0](https://alphaxiv.org/abs/2612.48061)|
 |**2026-12-30**|**RG-VLN: Benchmarking Underspecified Request Grounding in Vision-Language Navigation**|Jiaru Zhong et.al.|[2612.47997v1](http://arxiv.org/abs/2612.47997v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47997)|
 |**2026-12-30**|**StreetWorld: A Photorealistic Closed-Loop Simulator for Benchmarking Autonomous Driving**|Lvchang Fu et.al.|[2612.47804v1](http://arxiv.org/abs/2612.47804v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47804)|
 |**2026-12-30**|**RVWNet: Range-View Wavelet Networks for LiDAR Semantic Segmentation**|Guoping Wang et.al.|[2612.47798v1](http://arxiv.org/abs/2612.47798v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47798)|

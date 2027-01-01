@@ -1,9 +1,12 @@
 ## Physical AI
 
-### Updated on 2026.12.31
+### Updated on 2027.01.01
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-31**|**ZYT-MoBoT-0.5: A Generalist Robot Mobility System**|ZYT AI Team et.al.|[2612.50262v1](http://arxiv.org/abs/2612.50262v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50262)|
+|**2026-12-31**|**From Actions to Consequences: Consequence-Grounded Action Latents with Test-Time Alignment for Robot Policies**|Chupeng Liu et.al.|[2612.49918v1](http://arxiv.org/abs/2612.49918v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.49918)|
+|**2026-12-30**|**Ora: Real-Time, Long-Context Robot Intelligence**|Haoru Xue et.al.|[2612.49210v1](http://arxiv.org/abs/2612.49210v1)|null|[αX↑3](https://alphaxiv.org/abs/2612.49210)|
 |**2026-12-30**|**Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation**|Liwei Zhu et.al.|[2612.49133v1](http://arxiv.org/abs/2612.49133v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.49133)|
 |**2026-12-30**|**SPINE: A 3D-Stacked, Private Near-Memory Architecture for On-Robot Multi-Rate VLA Inference**|Weikai Xu et.al.|[2612.48608v1](http://arxiv.org/abs/2612.48608v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48608)|
 |**2026-12-30**|**When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models**|Xiyue Xu et.al.|[2612.48454v1](http://arxiv.org/abs/2612.48454v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48454)|
@@ -18,7 +21,7 @@
 |**2026-12-29**|**One Action Protocol for All Robots**|Fengxiaoxiao Li et.al.|[2612.45982v1](http://arxiv.org/abs/2612.45982v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45982)|
 |**2026-12-29**|**ActRehearse: Training-Free Robot Manipulation Video Generation via Simulated Action Replay**|Yilu Sun et.al.|[2612.45857v1](http://arxiv.org/abs/2612.45857v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45857)|
 |**2026-12-29**|**Capacity Limits of Embodied Communication via Coherent Sensing**|Runxin Zhang et.al.|[2612.45809v1](http://arxiv.org/abs/2612.45809v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45809)|
-|**2026-12-28**|**$η_0$ -RL Towards General Embodied Intelligence**|OpenETA Team et.al.|[2612.45317v1](http://arxiv.org/abs/2612.45317v1)|null|[αX↑7](https://alphaxiv.org/abs/2612.45317)|
+|**2026-12-28**|**$η_0$ -RL Towards General Embodied Intelligence**|OpenETA Team et.al.|[2612.45317v1](http://arxiv.org/abs/2612.45317v1)|null|[αX↑8](https://alphaxiv.org/abs/2612.45317)|
 |**2026-12-28**|**AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control**|AI2 Robotics XLab Team et.al.|[2612.45040v1](http://arxiv.org/abs/2612.45040v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.45040)|
 |**2026-12-28**|**Motion Retargeting for Physical AI: The Data Translation Layer from Biological Motion to Robot Skill**|Chengxu Zhou et.al.|[2612.44714v1](http://arxiv.org/abs/2612.44714v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44714)|
 |**2026-12-28**|**RoboFlywheel: Towards a Data-Centric Foundation for Embodied AI**|Bo Zhao et.al.|[2612.44705v1](http://arxiv.org/abs/2612.44705v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44705)|

@@ -1,9 +1,16 @@
 ## Vision Language Action Model
 
-### Updated on 2026.12.31
+### Updated on 2027.01.01
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-31**|**LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees**|Yoshihiro Sato et.al.|[2612.50728v1](http://arxiv.org/abs/2612.50728v1)|[link](https://github.com/katsushi-ikeuchi/LFO-BTG)|[αX↑0](https://alphaxiv.org/abs/2612.50728)|
+|**2026-12-31**|**SnakeVLA: A Vision-Language-Action Model for Snake Robots**|Yongdong Wang et.al.|[2612.50583v1](http://arxiv.org/abs/2612.50583v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50583)|
+|**2026-12-31**|**FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift**|Jingliang Gu et.al.|[2612.50536v1](http://arxiv.org/abs/2612.50536v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50536)|
+|**2026-12-31**|**Driving Through Wildfire Smoke: Closed-Loop Benchmarking and Failure Diagnosis of Vision-Language-Action Models for Autonomous Driving**|Parthib Roy et.al.|[2612.49912v1](http://arxiv.org/abs/2612.49912v1)|[link](https://github.com/Mi3-Lab/driving-through-weather)|[αX↑0](https://alphaxiv.org/abs/2612.49912)|
+|**2026-12-31**|**A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision**|Seongjin Yun et.al.|[2612.49644v1](http://arxiv.org/abs/2612.49644v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.49644)|
+|**2026-12-30**|**Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control**|Zakaria Lemhaouri et.al.|[2612.49425v1](http://arxiv.org/abs/2612.49425v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.49425)|
+|**2026-12-30**|**PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation**|Hongyu Lan et.al.|[2612.49205v1](http://arxiv.org/abs/2612.49205v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.49205)|
 |**2026-12-30**|**When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models**|Xiyue Xu et.al.|[2612.48454v1](http://arxiv.org/abs/2612.48454v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48454)|
 |**2026-12-30**|**CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment**|Chang Wu et.al.|[2612.48262v1](http://arxiv.org/abs/2612.48262v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48262)|
 |**2026-12-30**|**Why does $π_0$ forget to speak? Model stitching locates different captioning failures in $π_0$ and $π_{0.5}$**|Raahim Arbaz et.al.|[2612.47722v1](http://arxiv.org/abs/2612.47722v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47722)|
@@ -19,7 +26,7 @@
 |**2026-12-29**|**LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining**|Guozhong Luo et.al.|[2612.45830v1](http://arxiv.org/abs/2612.45830v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45830)|
 |**2026-12-28**|**PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents**|Chongyu Fan et.al.|[2612.45377v1](http://arxiv.org/abs/2612.45377v1)|null|[🤗👍4](https://huggingface.co/papers/2612.45377) [αX↑5](https://alphaxiv.org/abs/2612.45377)|
 |**2026-12-28**|**CAPO: Real-World Reinforcement Learning for VLA via Corrective Adjoint Policy Optimization**|Guojin Zhong et.al.|[2612.44465v1](http://arxiv.org/abs/2612.44465v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.44465)|
-|**2026-12-28**|**XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation**|Guodong Zhang et.al.|[2612.44350v1](http://arxiv.org/abs/2612.44350v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.44350)|
+|**2026-12-31**|**XMan-VLA: Training and Execution Recipes for Everyday Humanoid Manipulation**|Guodong Zhang et.al.|[2612.44350v2](http://arxiv.org/abs/2612.44350v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.44350)|
 |**2026-12-28**|**Depth-Only Adaptation of a Pretrained Vision-Language-Action Model via Paired RGB-Depth Images**|Yechan Seo et.al.|[2612.44319v1](http://arxiv.org/abs/2612.44319v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44319)|
 |**2026-12-28**|**Paidex: Dense Interaction Caption is All You Need**|Primotion Team et.al.|[2612.44304v1](http://arxiv.org/abs/2612.44304v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44304)|
 |**2026-12-27**|**PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps**|Dongyoon Hwang et.al.|[2612.43639v1](http://arxiv.org/abs/2612.43639v1)|[link](https://github.com/DAVIAN-Robotics/PointmapVLA)|[🤗👍2](https://huggingface.co/papers/2612.43639) [αX↑2](https://alphaxiv.org/abs/2612.43639)|

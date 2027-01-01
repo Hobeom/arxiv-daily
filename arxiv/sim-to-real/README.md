@@ -1,9 +1,11 @@
 ## Sim-to-Real
 
-### Updated on 2026.12.31
+### Updated on 2027.01.01
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-31**|**FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins**|Gyeongrak Choe et.al.|[2612.51199v1](http://arxiv.org/abs/2612.51199v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.51199)|
+|**2026-12-31**|**Turning Aerial LiDAR Surveys into Digital Twins for Model Training with Racine-Lidar-F**|Racine AI Team et.al.|[2612.50694v1](http://arxiv.org/abs/2612.50694v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50694)|
 |**2026-12-30**|**DS-TFCNet: style-invariant temporal reasoning under domain shift**|Jose E. Lorenzo et.al.|[2612.48380v1](http://arxiv.org/abs/2612.48380v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48380)|
 |**2026-12-30**|**Seeing Is Not Believing: Object Permanence for Online Zero-Shot 3D Segmentation in a Changing World**|Yuanyang Zhang et.al.|[2612.47963v1](http://arxiv.org/abs/2612.47963v1)|[link](https://github.com/zhangyuanyang21/IDEM-3DIS)|[αX↑0](https://alphaxiv.org/abs/2612.47963)|
 |**2026-12-30**|**RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks**|Dooyeol Koh et.al.|[2612.47917v1](http://arxiv.org/abs/2612.47917v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47917)|
@@ -11,7 +13,7 @@
 |**2026-12-30**|**A Modular and Auditable Policy-to-Controller Contract for Learned Residual Motion on Industry Robot**|Yichen Jiang et.al.|[2612.47760v1](http://arxiv.org/abs/2612.47760v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47760)|
 |**2026-12-30**|**Where There's a Preference, There's a Way: Embodiment-Aware, Language-Guided Off-Road Planning**|Pranay Meshram et.al.|[2612.47557v1](http://arxiv.org/abs/2612.47557v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.47557)|
 |**2026-12-29**|**Photorealism Is Overrated: Cheap 2.5D Synthesis Matches Path-Traced Rendering for SKU Recognition from Thumbnails**|Balakumaran Nandagopal et.al.|[2612.47361v1](http://arxiv.org/abs/2612.47361v1)|[link](https://github.com/snap2insight/sku-render-bench)|[αX↑0](https://alphaxiv.org/abs/2612.47361)|
-|**2026-12-29**|**MixWorld: Sim-and-Real Co-Training for Robotic World Models**|Lei Huang et.al.|[2612.47093v1](http://arxiv.org/abs/2612.47093v1)|null|[αX↑6](https://alphaxiv.org/abs/2612.47093)|
+|**2026-12-31**|**MixWorld: Sim-and-Real Co-Training for Robotic World Models**|Lei Huang et.al.|[2612.47093v2](http://arxiv.org/abs/2612.47093v2)|null|[αX↑6](https://alphaxiv.org/abs/2612.47093)|
 |**2026-12-28**|**First-order propagation of subspace-induced uncertainty in parameter estimation using stochastic reduced-order models for linear steady and transient problems**|Hyeonbin Moon et.al.|[2612.46962v1](http://arxiv.org/abs/2612.46962v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46962)|
 |**2026-12-29**|**Code-Guided Policy Learning**|Yaoyutong Shen et.al.|[2612.46251v1](http://arxiv.org/abs/2612.46251v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46251)|
 |**2026-12-29**|**Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement**|Hanjiang Hu et.al.|[2612.46234v1](http://arxiv.org/abs/2612.46234v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46234)|

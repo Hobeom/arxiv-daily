@@ -1,9 +1,18 @@
 ## Robot & Agent
 
-### Updated on 2026.12.31
+### Updated on 2027.01.01
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
+|**2026-12-31**|**docslab: human-robot interaction through documentation**|Scott C. Livingston et.al.|[2612.50845v1](http://arxiv.org/abs/2612.50845v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50845)|
+|**2026-12-31**|**RoboMME-Tempo: Benchmarking and Mitigating Temporal Shortcuts in Robotic Memory**|Xuji Zhang et.al.|[2612.50651v1](http://arxiv.org/abs/2612.50651v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50651)|
+|**2026-12-31**|**SafeRuna: A Benchmark for Safe Robot Motion Execution under Dynamic Human Intrusions**|Sen Peng et.al.|[2612.50642v1](http://arxiv.org/abs/2612.50642v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.50642)|
+|**2026-12-31**|**From Actions to Consequences: Consequence-Grounded Action Latents with Test-Time Alignment for Robot Policies**|Chupeng Liu et.al.|[2612.49918v1](http://arxiv.org/abs/2612.49918v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.49918)|
+|**2026-12-31**|**DexGenTransfer: Cross-Embodiment Dexterous Grasp Generation with Training-Free Interaction Adaptation**|Junhao Wang et.al.|[2612.49752v1](http://arxiv.org/abs/2612.49752v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.49752)|
+|**2026-12-31**|**From Reaction to Participation: Designing Embodied Social Participation in Human-Humanoid Co-viewing**|DaeHo Lee et.al.|[2612.49688v1](http://arxiv.org/abs/2612.49688v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.49688)|
+|**2026-12-30**|**OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control**|Zuojin Tang et.al.|[2612.49308v1](http://arxiv.org/abs/2612.49308v1)|[link](https://github.com/primotion-ai/OpenLAM)|[αX↑0](https://alphaxiv.org/abs/2612.49308)|
+|**2026-12-30**|**Predicting and Ranking Participant Ratings in Physical Human-Robot Interaction**|Jaeseok Kim et.al.|[2612.49294v1](http://arxiv.org/abs/2612.49294v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.49294)|
+|**2026-12-30**|**Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty**|Yeseul E. Chang et.al.|[2612.49213v1](http://arxiv.org/abs/2612.49213v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.49213)|
 |**2026-12-30**|**Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation**|Chen Gao et.al.|[2612.48815v1](http://arxiv.org/abs/2612.48815v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48815)|
 |**2026-12-30**|**ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation**|Ziyu Wei et.al.|[2612.48670v1](http://arxiv.org/abs/2612.48670v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.48670)|
 |**2026-12-30**|**Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes**|Sida He et.al.|[2612.48625v1](http://arxiv.org/abs/2612.48625v1)|[link](https://github.com/hesd10/HetOpt)|[αX↑0](https://alphaxiv.org/abs/2612.48625)|
@@ -17,7 +26,7 @@
 |**2026-12-29**|**Pain as a Common Interface Between Failure Models and Robot Policies**|Andrey Morozov et.al.|[2612.47391v1](http://arxiv.org/abs/2612.47391v1)|[link](https://github.com/SafeAutonomousIntelligence/pain-policy)|[αX↑0](https://alphaxiv.org/abs/2612.47391)|
 |**2026-12-29**|**Selection Regret: Validating Automatic Evaluators for Robot Policies**|Dongda Li et.al.|[2612.47170v1](http://arxiv.org/abs/2612.47170v1)|[link](https://github.com/dongdongbh/selection-regret)|[αX↑0](https://alphaxiv.org/abs/2612.47170)|
 |**2026-12-30**|**Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI**|Hiroki Ishizuka et.al.|[2612.46877v2](http://arxiv.org/abs/2612.46877v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.46877)|
-|**2026-12-29**|**DuoRUA: Full-Duplex Human-Robot Interaction While Acting**|Yicheng Shi et.al.|[2612.46803v1](http://arxiv.org/abs/2612.46803v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.46803)|
+|**2026-12-31**|**DuoRUA: Full-Duplex Human-Robot Interaction While Acting**|Yicheng Shi et.al.|[2612.46803v2](http://arxiv.org/abs/2612.46803v2)|null|[αX↑1](https://alphaxiv.org/abs/2612.46803)|
 |**2026-12-29**|**RegICL: In-Context Robot Learning with Region-Level Retrieval**|Ningwei Bai et.al.|[2612.46574v1](http://arxiv.org/abs/2612.46574v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.46574)|
 |**2026-12-30**|**CharmHand: Camera-Space Hand Reconstruction via Anatomical Region Modeling**|Xin Zhao et.al.|[2612.46540v2](http://arxiv.org/abs/2612.46540v2)|null|[αX↑0](https://alphaxiv.org/abs/2612.46540)|
 |**2026-12-29**|**Resume, Don't Restart: Replanning without Progress Regression in Action-Chunked Robot Policies**|Weijue Bu et.al.|[2612.46317v1](http://arxiv.org/abs/2612.46317v1)|[link](https://github.com/MuQY1818/chunkresume)|[αX↑4](https://alphaxiv.org/abs/2612.46317)|
@@ -28,8 +37,8 @@
 |**2026-12-29**|**RobotEQ 4.0: Towards Counterfactual Social Proactive Intelligence in Embodied Agents**|Xuehao Wang et.al.|[2612.45889v1](http://arxiv.org/abs/2612.45889v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.45889)|
 |**2026-12-29**|**SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents**|Dongze He et.al.|[2612.45878v1](http://arxiv.org/abs/2612.45878v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.45878)|
 |**2026-12-28**|**Can Large Language Models Directly Construct Neural Robot Policies?**|Qian Ye et.al.|[2612.45610v1](http://arxiv.org/abs/2612.45610v1)|null|[αX↑1](https://alphaxiv.org/abs/2612.45610)|
-|**2026-12-28**|**Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation**|Yu-Yang Sheng et.al.|[2612.45387v1](http://arxiv.org/abs/2612.45387v1)|[link](https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally)|[🤗👍36](https://huggingface.co/papers/2612.45387) [αX↑0](https://alphaxiv.org/abs/2612.45387)|
-|**2026-12-28**|**$η_0$ -RL Towards General Embodied Intelligence**|OpenETA Team et.al.|[2612.45317v1](http://arxiv.org/abs/2612.45317v1)|null|[αX↑7](https://alphaxiv.org/abs/2612.45317)|
+|**2026-12-28**|**Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation**|Yu-Yang Sheng et.al.|[2612.45387v1](http://arxiv.org/abs/2612.45387v1)|[link](https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally)|[🤗👍36](https://huggingface.co/papers/2612.45387) [αX↑1](https://alphaxiv.org/abs/2612.45387)|
+|**2026-12-28**|**$η_0$ -RL Towards General Embodied Intelligence**|OpenETA Team et.al.|[2612.45317v1](http://arxiv.org/abs/2612.45317v1)|null|[αX↑8](https://alphaxiv.org/abs/2612.45317)|
 |**2026-12-28**|**AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control**|AI2 Robotics XLab Team et.al.|[2612.45040v1](http://arxiv.org/abs/2612.45040v1)|null|[αX↑2](https://alphaxiv.org/abs/2612.45040)|
 |**2026-12-28**|**Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots**|Dmitrii Korotaev et.al.|[2612.44887v1](http://arxiv.org/abs/2612.44887v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44887)|
 |**2026-12-28**|**PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framework Towards Professional-Level Robot Table Tennis**|Naoya Takahashi et.al.|[2612.44575v1](http://arxiv.org/abs/2612.44575v1)|null|[αX↑0](https://alphaxiv.org/abs/2612.44575)|
