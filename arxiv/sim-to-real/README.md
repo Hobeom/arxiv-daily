@@ -1,6 +1,6 @@
 ## Sim-to-Real
 
-### Updated on 2027.01.01
+### Updated on 2027.01.02
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -562,7 +562,9 @@
 |**2026-05-15**|**FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control**|Donghu Kim et.al.|[2604.04539v2](http://arxiv.org/abs/2604.04539v2)|[link](https://github.com/Holiday-Robot/FlashSAC)|[αX↑61](https://alphaxiv.org/abs/2604.04539)|
 |**2026-07-02**|**CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation**|Letian Fu et.al.|[2603.22435v2](http://arxiv.org/abs/2603.22435v2)|null|[αX↑121](https://alphaxiv.org/abs/2603.22435)|
 |**2026-04-02**|**PAM: A Pose-Appearance-Motion Engine for Sim-to-Real HOI Video Generation**|Mingju Gao et.al.|[2603.22193v3](http://arxiv.org/abs/2603.22193v3)|[link](https://github.com/GasaiYU/PAM)|[αX↑8](https://alphaxiv.org/abs/2603.22193)|
+|**2026-09-29**|**ExpertGen: Scalable Sim-to-Real Expert Policy Learning from Imperfect Behavior Priors**|Zifan Xu et.al.|[2603.15956v4](http://arxiv.org/abs/2603.15956v4)|[link](https://github.com/google/nerfies)|[αX↑15](https://alphaxiv.org/abs/2603.15956)|
 |**2026-03-13**|**Learning Athletic Humanoid Tennis Skills from Imperfect Human Motion Data**|Zhikai Zhang et.al.|[2603.12686v1](http://arxiv.org/abs/2603.12686v1)|[link](https://github.com/GalaxyGeneralRobotics/LATENT)|[αX↑51](https://alphaxiv.org/abs/2603.12686)|
+|**2026-03-11**|**SteadyTray: Learning Object Balancing Tasks in Humanoid Tray Transport via Residual Reinforcement Learning**|Anlun Huang et.al.|[2603.10306v1](http://arxiv.org/abs/2603.10306v1)|[link](https://github.com/google/nerfies)|[αX↑10](https://alphaxiv.org/abs/2603.10306)|
 |**2026-06-18**|**PTLD: Sim-to-real Privileged Tactile Latent Distillation for Dexterous Manipulation**|Rosy Chen et.al.|[2603.04531v3](http://arxiv.org/abs/2603.04531v3)|[link](https://github.com/akashsharma02/ptld)|[αX↑16](https://alphaxiv.org/abs/2603.04531)|
 |**2026-03-01**|**D-REX: Differentiable Real-to-Sim-to-Real Engine for Learning Dexterous Grasping**|Haozhe Lou et.al.|[2603.01151v1](http://arxiv.org/abs/2603.01151v1)|[link](https://github.com/louhz/D-rex)|[αX↑12](https://alphaxiv.org/abs/2603.01151)|
 |**2026-03-01**|**Minimalist Compliance Control**|Haochen Shi et.al.|[2603.00913v1](http://arxiv.org/abs/2603.00913v1)|[link](https://github.com/real-stanford/minimalist_compliance_control)|[αX↑36](https://alphaxiv.org/abs/2603.00913)|

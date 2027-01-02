@@ -1,6 +1,6 @@
 ## Physical AI
 
-### Updated on 2027.01.01
+### Updated on 2027.01.02
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -576,6 +576,7 @@
 |**2026-10-13**|**ParallelWorld: Test-Time Scaling for Agentic Embodied Reasoning**|Min Chen et.al.|[2608.22971v2](http://arxiv.org/abs/2608.22971v2)|[link](https://github.com/AgenticEI/ParallelWorld)|[αX↑6](https://alphaxiv.org/abs/2608.22971)|
 |**2026-09-01**|**ACE-Ego-Hand: Repurposing Video Diffusion Models for Occlusion-Robust Egocentric 3D Hand Motion Recovery**|Yufei Liu et.al.|[2608.20308v3](http://arxiv.org/abs/2608.20308v3)|[link](https://github.com/ggxxii/dreamhand)|[αX↑48](https://alphaxiv.org/abs/2608.20308)|
 |**2026-08-17**|**DeepInsight II: One Trace from Benchmark to Robot**|Siyi Li et.al.|[2608.16556v1](http://arxiv.org/abs/2608.16556v1)|null|[αX↑10](https://alphaxiv.org/abs/2608.16556)|
+|**2026-09-08**|**HiPHI: A Large-Scale Benchmark for High-Precision Human Motion and Object-Interaction**|Jiahao Ji et.al.|[2608.16222v2](http://arxiv.org/abs/2608.16222v2)|[link](https://github.com/noitom-robotics/hiphi)|[αX↑51](https://alphaxiv.org/abs/2608.16222)|
 |**2026-08-14**|**PRM-as-a-Judge 1.5: A Toolkit for Robot Process Assessment**|Yuyang Liu et.al.|[2608.14284v1](http://arxiv.org/abs/2608.14284v1)|[link](https://github.com/YuyangLiu2003/PRM-as-a-Judge)|[🤗👍14](https://huggingface.co/papers/2608.14284) [αX↑50](https://alphaxiv.org/abs/2608.14284)|
 |**2026-08-14**|**AdvDex: Learning Dexterous Manipulation from Human Demonstrations via Joint-Aligned Actions and Adversarial Learning**|Zhiyue Zhao et.al.|[2608.14028v1](http://arxiv.org/abs/2608.14028v1)|null|[αX↑18](https://alphaxiv.org/abs/2608.14028)|
 |**2026-08-10**|**WorldSimProbe: Diagnosing Simulator Faithfulness in Action-Conditioned World Models for Embodied Manipulation**|Peterson Co et.al.|[2608.09298v1](http://arxiv.org/abs/2608.09298v1)|null|[αX↑34](https://alphaxiv.org/abs/2608.09298)|
@@ -649,6 +650,7 @@
 |**2026-03-18**|**Offload or Overload: A Platform Measurement Study of Mobile Robotic Manipulation Workloads**|Sara Pohland et.al.|[2603.18284v1](http://arxiv.org/abs/2603.18284v1)|null|[αX↑8](https://alphaxiv.org/abs/2603.18284)|
 |**2026-03-17**|**Kinema4D: Kinematic 4D World Modeling for Spatiotemporal Embodied Simulation**|Mutian Xu et.al.|[2603.16669v1](http://arxiv.org/abs/2603.16669v1)|[link](https://github.com/mutianxu/Kinema4D)|[🤗👍70](https://huggingface.co/papers/2603.16669) [αX↑35](https://alphaxiv.org/abs/2603.16669)|
 |**2026-03-13**|**Egocentric World Model for Photorealistic Hand-Object Interaction Synthesis**|Dayou Li et.al.|[2603.13615v1](http://arxiv.org/abs/2603.13615v1)|[link](https://github.com/phai-lab/egohoi)|[αX↑16](https://alphaxiv.org/abs/2603.13615)|
+|**2026-04-13**|**RoboStereo: Dual-Tower 4D Embodied World Models for Unified Policy Optimization**|Ruicheng Zhang et.al.|[2603.12639v2](http://arxiv.org/abs/2603.12639v2)|null|[αX↑17](https://alphaxiv.org/abs/2603.12639)|
 |**2026-02-25**|**LessMimic: Long-Horizon Humanoid Interaction with Unified Distance Field Representations**|Yutang Lin et.al.|[2602.21723v1](http://arxiv.org/abs/2602.21723v1)|[link](https://github.com/Yutang-Lin/LessMimic)|[αX↑44](https://alphaxiv.org/abs/2602.21723)|
 |**2026-11-30**|**PAct: Part-Decomposed Single-View Articulated Object Generation**|Qingming Liu et.al.|[2602.14965v2](http://arxiv.org/abs/2602.14965v2)|[link](https://github.com/PAct-project/PAct)|[αX↑10](https://alphaxiv.org/abs/2602.14965)|
 |**2026-06-03**|**LDA-1B: Scaling Latent Dynamics Action Model via Universal Embodied Data Ingestion**|Jiangran Lyu et.al.|[2602.12215v2](http://arxiv.org/abs/2602.12215v2)|[link](https://github.com/jiangranlv/latent-dynamics-action)|[αX↑63](https://alphaxiv.org/abs/2602.12215)|

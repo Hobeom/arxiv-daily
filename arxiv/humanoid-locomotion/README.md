@@ -1,6 +1,6 @@
 ## Humanoid & Locomotion
 
-### Updated on 2027.01.01
+### Updated on 2027.01.02
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -926,6 +926,7 @@
 |**2026-08-20**|**EATR-Stereo: Embodiment-Aware Token Routing of Paired Stereo Evidence for Humanoid Vision-Language-Action Control**|Songwei Wu et.al.|[2608.17453v3](http://arxiv.org/abs/2608.17453v3)|null|[αX↑5](https://alphaxiv.org/abs/2608.17453)|
 |**2026-08-29**|**FetchMan: Learning Visual Humanoid Loco-Manipulation Policies from Simulated Experiences**|Omar Rayyan et.al.|[2608.17027v2](http://arxiv.org/abs/2608.17027v2)|null|[αX↑50](https://alphaxiv.org/abs/2608.17027)|
 |**2026-08-17**|**HAF: Adapting Generalist VLAs to Humanoid Whole-Body Loco-manipulation via Hierarchical Action Flow and Spectral Latent RL**|Langzhe Gu et.al.|[2608.16837v1](http://arxiv.org/abs/2608.16837v1)|null|[αX↑36](https://alphaxiv.org/abs/2608.16837)|
+|**2026-09-08**|**HiPHI: A Large-Scale Benchmark for High-Precision Human Motion and Object-Interaction**|Jiahao Ji et.al.|[2608.16222v2](http://arxiv.org/abs/2608.16222v2)|[link](https://github.com/noitom-robotics/hiphi)|[αX↑51](https://alphaxiv.org/abs/2608.16222)|
 |**2026-08-09**|**$ω$ -0: A Latent Predictive World Action Model for Concurrent Humanoid Loco-Manipulation**|Zhe Li et.al.|[2608.06375v2](http://arxiv.org/abs/2608.06375v2)|null|[αX↑102](https://alphaxiv.org/abs/2608.06375)|
 |**2026-08-03**|**Teleopit: A Full-Embodiment Humanoid Teleoperation System**|Bingqian Wu et.al.|[2608.01834v1](http://arxiv.org/abs/2608.01834v1)|null|[αX↑23](https://alphaxiv.org/abs/2608.01834)|
 |**2026-09-29**|**PAC-MAN: Perception-Aware CBF-RL for Whole-Body Safety in Humanoid Dodgeball**|Lizhi Yang et.al.|[2607.28623v2](http://arxiv.org/abs/2607.28623v2)|null|[αX↑10](https://alphaxiv.org/abs/2607.28623)|
@@ -982,7 +983,9 @@
 |**2026-04-27**|**MotionBricks: Scalable Real-Time Motions with Modular Latent Generative Model and Smart Primitives**|Tingwu Wang et.al.|[2604.24833v1](http://arxiv.org/abs/2604.24833v1)|[link](https://github.com/NVlabs/GR00T-WholeBodyControl)|[αX↑76](https://alphaxiv.org/abs/2604.24833)|
 |**2026-10-11**|**UniT: Toward a Unified Physical Language for Human-to-Humanoid Policy Learning and World Modeling**|Boyu Chen et.al.|[2604.19734v2](http://arxiv.org/abs/2604.19734v2)|[link](https://github.com/xpeng-robotics/UniT)|[🤗👍31](https://huggingface.co/papers/2604.19734) [αX↑65](https://alphaxiv.org/abs/2604.19734)|
 |**2026-07-12**|**Learning Whole-Body Humanoid Locomotion via Motion Generation and Motion Tracking**|Zewei Zhang et.al.|[2604.17335v2](http://arxiv.org/abs/2604.17335v2)|[link](https://github.com/eliahuhorwitz/Academic-project-page-template)|[αX↑80](https://alphaxiv.org/abs/2604.17335)|
+|**2026-09-17**|**Synthesis and Deployment of Maximal Robust Control Barrier Functions through Adversarial Reinforcement Learning**|Donggeon David Oh et.al.|[2604.13192v2](http://arxiv.org/abs/2604.13192v2)|null|[αX↑1](https://alphaxiv.org/abs/2604.13192)|
 |**2026-08-17**|**Learning Versatile Humanoid Manipulation with Touch Dreaming**|Yaru Niu et.al.|[2604.13015v3](http://arxiv.org/abs/2604.13015v3)|[link](https://github.com/chrisyrniu/humanoid-touch-dream)|[🤗👍3](https://huggingface.co/papers/2604.13015) [αX↑26](https://alphaxiv.org/abs/2604.13015)|
+|**2026-08-17**|**Morphology-Conditioned World Model for Cross-Embodiment Quadrupedal Locomotion**|Mohamad H. Danesh et.al.|[2604.08780v2](http://arxiv.org/abs/2604.08780v2)|null|[αX↑5](https://alphaxiv.org/abs/2604.08780)|
 |**2026-09-09**|**Sumo: Dynamic and Generalizable Whole-Body Loco-Manipulation**|John Z. Zhang et.al.|[2604.08508v3](http://arxiv.org/abs/2604.08508v3)|[link](https://github.com/rai-opensource/sumo)|[αX↑20](https://alphaxiv.org/abs/2604.08508)|
 |**2026-05-15**|**FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control**|Donghu Kim et.al.|[2604.04539v2](http://arxiv.org/abs/2604.04539v2)|[link](https://github.com/Holiday-Robot/FlashSAC)|[αX↑61](https://alphaxiv.org/abs/2604.04539)|
 |**2026-04-01**|**SMASH: Mastering Scalable Whole-Body Skills for Humanoid Ping-Pong with Egocentric Vision**|Junli Ren et.al.|[2604.01158v1](http://arxiv.org/abs/2604.01158v1)|null|[αX↑57](https://alphaxiv.org/abs/2604.01158)|
@@ -995,6 +998,7 @@
 |**2026-03-13**|**Learning Athletic Humanoid Tennis Skills from Imperfect Human Motion Data**|Zhikai Zhang et.al.|[2603.12686v1](http://arxiv.org/abs/2603.12686v1)|[link](https://github.com/GalaxyGeneralRobotics/LATENT)|[αX↑51](https://alphaxiv.org/abs/2603.12686)|
 |**2026-03-13**|**HumDex: Humanoid Dexterous Manipulation Made Easy**|Liang Heng et.al.|[2603.12260v2](http://arxiv.org/abs/2603.12260v2)|[link](https://github.com/physical-superintelligence-lab/humdex)|[αX↑29](https://alphaxiv.org/abs/2603.12260)|
 |**2026-03-12**|**SPARK: Skeleton-Parameter Aligned Retargeting on Humanoid Robots with Kinodynamic Trajectory Optimization**|Hanwen Wang et.al.|[2603.11480v1](http://arxiv.org/abs/2603.11480v1)|null|[αX↑12](https://alphaxiv.org/abs/2603.11480)|
+|**2026-03-11**|**SteadyTray: Learning Object Balancing Tasks in Humanoid Tray Transport via Residual Reinforcement Learning**|Anlun Huang et.al.|[2603.10306v1](http://arxiv.org/abs/2603.10306v1)|[link](https://github.com/google/nerfies)|[αX↑10](https://alphaxiv.org/abs/2603.10306)|
 |**2026-07-30**|**Kinodynamic Motion Retargeting for Humanoid Locomotion via Multi-Contact Whole-Body Trajectory Optimization**|Xiaoyu Zhang et.al.|[2603.09956v2](http://arxiv.org/abs/2603.09956v2)|null|[αX↑17](https://alphaxiv.org/abs/2603.09956)|
 |**2026-06-24**|**ZeroWBC: Learning Natural Whole-Body Humanoid Interaction from Human Egocentric Data**|Haoran Yang et.al.|[2603.09170v3](http://arxiv.org/abs/2603.09170v3)|null|[αX↑31](https://alphaxiv.org/abs/2603.09170)|
 |**2026-03-09**|**TeamHOI: Learning a Unified Policy for Cooperative Human-Object Interactions with Any Team Size**|Stefan Lionar et.al.|[2603.07988v1](http://arxiv.org/abs/2603.07988v1)|[link](https://github.com/sail-sg/TeamHOI)|[🤗👍2](https://huggingface.co/papers/2603.07988) [αX↑27](https://alphaxiv.org/abs/2603.07988)|

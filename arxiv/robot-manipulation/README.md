@@ -1,6 +1,6 @@
 ## Robot Manipulation
 
-### Updated on 2027.01.01
+### Updated on 2027.01.02
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -1658,6 +1658,7 @@
 |**2026-07-09**|**DexVerse: A Modular Benchmark for Multi-Task, Multi-Embodiment Dexterous Manipulation**|Yunchao Yao et.al.|[2607.08751v1](http://arxiv.org/abs/2607.08751v1)|null|[αX↑49](https://alphaxiv.org/abs/2607.08751)|
 |**2026-07-09**|**TouchWorld: A Predictive and Reactive Tactile Foundation Model for Dexterous Manipulation**|Jianyi Zhou et.al.|[2607.07287v2](http://arxiv.org/abs/2607.07287v2)|null|[αX↑44](https://alphaxiv.org/abs/2607.07287)|
 |**2026-09-29**|**RynnWorld-4D: 4D Embodied World Models for Robotic Manipulation**|Haoyu Zhao et.al.|[2607.06559v2](http://arxiv.org/abs/2607.06559v2)|[link](https://github.com/alibaba-damo-academy/RynnWorld-4D)|[🤗👍95](https://huggingface.co/papers/2607.06559) [αX↑59](https://alphaxiv.org/abs/2607.06559)|
+|**2026-07-07**|**LAMP: Latent Motion Prior-Guided Real-World Learning for Dexterous Hand Manipulation**|Xinye Yang et.al.|[2607.06323v1](http://arxiv.org/abs/2607.06323v1)|null|[αX↑20](https://alphaxiv.org/abs/2607.06323)|
 |**2026-07-15**|**Diagnosing Semantic Handoff Failures in Agent-Orchestrated Vision-Language-Action Skill Composition**|Ke Rui et.al.|[2607.06256v2](http://arxiv.org/abs/2607.06256v2)|null|[αX↑9](https://alphaxiv.org/abs/2607.06256)|
 |**2026-07-06**|**Learning 4D Geometric Priors for Inference-Efficient World Action Models**|Jianjun Zhang et.al.|[2607.05468v1](http://arxiv.org/abs/2607.05468v1)|null|[αX↑29](https://alphaxiv.org/abs/2607.05468)|
 |**2026-07-06**|**Deform360: A Massive Multi-view Visuotactile Dataset for Deformable World Models**|Hongyu Li et.al.|[2607.05390v1](http://arxiv.org/abs/2607.05390v1)|[link](https://github.com/lhy0807/deform360)|[🤗👍11](https://huggingface.co/papers/2607.05390) [αX↑27](https://alphaxiv.org/abs/2607.05390)|
@@ -1688,6 +1689,7 @@
 |**2026-06-17**|**HALOMI: Learning Humanoid Loco-Manipulation with Active Perception from Human Demonstrations**|Zehui Zhao et.al.|[2606.18772v1](http://arxiv.org/abs/2606.18772v1)|null|[αX↑45](https://alphaxiv.org/abs/2606.18772)|
 |**2026-06-17**|**Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models**|Haoqi Yuan et.al.|[2606.17846v2](http://arxiv.org/abs/2606.17846v2)|[link](https://github.com/QwenLM/Qwen-RobotManip)|[🤗👍30](https://huggingface.co/papers/2606.17846) [αX↑242](https://alphaxiv.org/abs/2606.17846)|
 |**2026-06-15**|**Human Universal Grasping**|Kevin Yuanbo Wu et.al.|[2606.17054v1](http://arxiv.org/abs/2606.17054v1)|[link](https://github.com/KevinyWu/hug)|[🤗👍2](https://huggingface.co/papers/2606.17054) [αX↑42](https://alphaxiv.org/abs/2606.17054)|
+|**2026-06-15**|**APEX: Adaptive Policy Execution for Precise Manipulation**|Mengfei Zhao et.al.|[2606.16504v1](http://arxiv.org/abs/2606.16504v1)|null|[αX↑10](https://alphaxiv.org/abs/2606.16504)|
 |**2026-06-22**|**TopoRetarget: Interaction-Preserving Retargeting for Dexterous Manipulation**|Jielin Wu et.al.|[2606.16272v2](http://arxiv.org/abs/2606.16272v2)|null|[αX↑40](https://alphaxiv.org/abs/2606.16272)|
 |**2026-07-15**|**Perfect Demo Makes Poor Teacher: Learning Robust Alignment from Critical Motion Segments**|Mingyu Liu et.al.|[2606.15587v2](http://arxiv.org/abs/2606.15587v2)|null|[αX↑25](https://alphaxiv.org/abs/2606.15587)|
 |**2026-06-17**|**Transferring Contact, Not Just Motion: Compliant Grasping Across Dexterous Hands**|Soofiyan Atar et.al.|[2606.15516v2](http://arxiv.org/abs/2606.15516v2)|null|[αX↑16](https://alphaxiv.org/abs/2606.15516)|

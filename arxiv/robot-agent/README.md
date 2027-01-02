@@ -1,6 +1,6 @@
 ## Robot & Agent
 
-### Updated on 2027.01.01
+### Updated on 2027.01.02
 
 |Date|Title|Authors|PDF|Code|Stars|
 |---|---|---|---|---|---|
@@ -2091,6 +2091,7 @@
 |**2026-04-12**|**AffordGen: Generating Diverse Demonstrations for Generalizable Object Manipulation with Afford Correspondence**|Jiawei Zhang et.al.|[2604.10579v1](http://arxiv.org/abs/2604.10579v1)|null|[αX↑1](https://alphaxiv.org/abs/2604.10579)|
 |**2026-04-14**|**RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies**|Xuning Yang et.al.|[2604.09860v2](http://arxiv.org/abs/2604.09860v2)|[link](https://github.com/NVLabs/RoboLab)|[🤗👍2](https://huggingface.co/papers/2604.09860) [αX↑0](https://alphaxiv.org/abs/2604.09860)|
 |**2026-04-10**|**V-CAGE: Vision-Closed-Loop Agentic Generation Engine for Robotic Manipulation**|Yaru Liu et.al.|[2604.09036v1](http://arxiv.org/abs/2604.09036v1)|null|[αX↑0](https://alphaxiv.org/abs/2604.09036)|
+|**2026-08-17**|**Morphology-Conditioned World Model for Cross-Embodiment Quadrupedal Locomotion**|Mohamad H. Danesh et.al.|[2604.08780v2](http://arxiv.org/abs/2604.08780v2)|null|[αX↑5](https://alphaxiv.org/abs/2604.08780)|
 |**2026-04-09**|**AniGen: Unified $S^3$ Fields for Animatable 3D Asset Generation**|Yi-Hua Huang et.al.|[2604.08746v1](http://arxiv.org/abs/2604.08746v1)|[link](https://github.com/VAST-AI-Research/AniGen)|[αX↑0](https://alphaxiv.org/abs/2604.08746)|
 |**2026-04-09**|**3D-VCD: Hallucination Mitigation in 3D-LLM Embodied Agents through Visual Contrastive Decoding**|Makanjuola Ogunleye et.al.|[2604.08645v1](http://arxiv.org/abs/2604.08645v1)|null|[αX↑0](https://alphaxiv.org/abs/2604.08645)|
 |**2026-04-10**|**Governed Capability Evolution for Embodied Agents: Safe Upgrade, Compatibility Checking, and Runtime Rollback for Embodied Capability Modules**|Xue Qin et.al.|[2604.08059v2](http://arxiv.org/abs/2604.08059v2)|null|[αX↑2](https://alphaxiv.org/abs/2604.08059)|
